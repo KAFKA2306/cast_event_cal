@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 898,
+  "event_count": 919,
   "matched_events": 275,
   "matched_series": {
     "vrc-goita": 18,
@@ -19,7 +19,7 @@
     "vrc-fit-boxing": 34,
     "personally-match": 17
   },
-  "unmatched_events": 623,
+  "unmatched_events": 644,
   "ambiguous_events": 0,
   "matches": [
     {
@@ -3308,18 +3308,18 @@
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 898,
+    "event_count": 919,
     "category_breakdown": {
       "art": 121,
-      "community": 236,
+      "community": 241,
       "game": 106,
       "language_exchange": 34,
       "learning": 18,
-      "music": 13,
-      "other": 14,
-      "performance": 6,
-      "recruitment_deadline": 4,
-      "technology": 260,
+      "music": 14,
+      "other": 20,
+      "performance": 14,
+      "recruitment_deadline": 2,
+      "technology": 263,
       "wellness": 69,
       "world_tour": 17
     },
@@ -3327,42 +3327,61 @@
       "ai": 17,
       "application_deadline": 1,
       "cafe": 21,
-      "cast_recruitment": 1,
       "cast_service": 3,
+      "comedy": 4,
       "dance": 1,
       "dj": 1,
-      "engineering": 166,
+      "engineering": 169,
       "fitness": 34,
-      "hangout": 64,
+      "hangout": 67,
       "language_exchange": 34,
+      "live_music": 1,
       "mystery": 34,
       "photography": 121,
-      "reading": 5,
+      "reading": 6,
       "research": 68,
-      "social": 148,
+      "show": 1,
+      "social": 150,
       "tabletop": 36,
       "theater": 1,
       "workshop": 10,
       "world_tour": 17
     },
     "event_mode_breakdown": {
-      "deadline": 4,
-      "hybrid": 7,
-      "in_world": 883,
+      "deadline": 2,
+      "hybrid": 8,
+      "in_world": 905,
       "unknown": 4
     },
     "classification_source_breakdown": {
       "curated_ontology": 258,
-      "fallback": 14,
-      "keyword_rules": 408,
-      "legacy_and_keywords": 97,
+      "fallback": 20,
+      "keyword_rules": 424,
+      "legacy_and_keywords": 96,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 51,
-    "audit_event_count": 51
+    "low_confidence_event_count": 57,
+    "audit_event_count": 57
   },
   "category_review_queue": [
+    {
+      "event_id": "df8b801a32fe6471f57f",
+      "title": "< 告知 > ロケット打ち上げを観る集会 - アーカイブの部 開場 に合わせて、補給ミッションの録画上映へご参加ください🚀 🚀 Falcon 9 Block 5 | Cygnus CRS-2 …",
+      "category": "performance",
+      "label": "公演・ショー",
+      "subcategory": "show",
+      "score": 5,
+      "confidence": 0.58,
+      "source": "keyword_rules",
+      "evidence": [
+        "keyword:title:ショー"
+      ],
+      "event_mode": "in_world",
+      "ambiguous_with": [
+        "community"
+      ]
+    },
     {
       "event_id": "13cfa93c7a129da3fa49",
       "title": "🎀♡ 生誕祭 LIVE 開催決定 ♡🎤 📅 開催 日：11月30日（月） ⏰ 開演時間：21:00 START 🌐 開催 場所： VRChat 🔓 インスタンス：フレンド+ この度、 VRCh…",
@@ -3403,23 +3422,6 @@
       "evidence": [],
       "event_mode": "hybrid",
       "ambiguous_with": []
-    },
-    {
-      "event_id": "occ_7d81a7eac2f5e835827d",
-      "title": "今夜 22:30から VRChat で開演！ 「本当に大切なものは目に見えない」がテーマの朗読ミュージカル『星の王子さま』、ぜひ覗きに来てください🌟 https://t.co/Z378q8Hm…",
-      "category": "recruitment_deadline",
-      "label": "募集・締切",
-      "subcategory": null,
-      "score": 5,
-      "confidence": 0.58,
-      "source": "keyword_rules",
-      "evidence": [
-        "keyword:title:〆切"
-      ],
-      "event_mode": "deadline",
-      "ambiguous_with": [
-        "performance"
-      ]
     },
     {
       "event_id": "dc249254265080f68e90",
@@ -3482,8 +3484,47 @@
       ]
     },
     {
+      "event_id": "1a2693aff007f8c68fcf",
+      "title": "🏴‍☠️海賊シーズンついに終幕＿＿＿ 最後の宴に乗り込め！！！ ✦―――――――――― VRChat 没入型RPイベント 𝙉𝙞𝙜𝙚𝙡𝙡𝙖 -ニゲラ- ――――――――――✦ 12/4 ㈮ 22…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "573dba106f1af131a04f",
       "title": "🌌 12月、初音ミクに VRChat で会おう！ 「初音ミク 夜空プログラム PLAYBACK LIVE in VRChat 」 開催決定 ！ 2023年から2026年まで、各年のメインビジュ…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "8d48d13d8742b72b9203",
+      "title": "今日 も打ち合わせ！ ほんとにすごい人達がすごいステージを作ってくれているんだけどちゃんまりはまだ身体が上手く動きません(っ>ω･)つ)oﾟ)∵日付変わってあと4日！！！！！ひえええええ！！！…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "41a53a7725f690bd5ce8",
+      "title": "@tamshine_ vrchat @chadora3969 @SEIROOM_ VRC @alnico_ vrc @syn6661_ @NekoremiVRC @ vrc _kasbee 🌸…",
       "category": "other",
       "label": "その他",
       "subcategory": null,
@@ -3543,6 +3584,19 @@
       ]
     },
     {
+      "event_id": "9a20af2ffd6fc44f1753",
+      "title": "【 VRChatイベント告知 】 大変お待たせいたしました！ 弊主催による #FanofTwisted_ vrc の ちょっとはやいクリスマス回を実施いたします！ 日時 ：12月5日(土) 2…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "520f134915d445d9542d",
       "title": "🌸✨ 第3回プレ オープン開催決定 ！ ✨🌸 🏫 放課後Sioくらぶ - Pleiades -（#しおぷれ VRC ） 📅 12月5日（土） 🕙 営業 時間｜22:00〜23:00 🌟 アフタ…",
       "category": "other",
@@ -3600,6 +3654,19 @@
       "source": "fallback",
       "evidence": [],
       "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "bffc3b9341bf651eb492",
+      "title": "開演時間までに帰宅できそうなので VRChat で 参加 してみる！！ #いもマスよしか 「＊ASTERISK in Virtual Sanrio Puroland 【12月12日(土) 18…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
       "ambiguous_with": []
     },
     {
@@ -3726,6 +3793,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "44367263f3ba6a14abe5",
+      "title": "📢 イベント告知 📢 12/27(日)21:00より VRC 忘年会を 開催 します！ 皆さまのご参加お待ちしております！ https://t.co/mWblcfdTQG",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "bcc7082678517edfd840",
