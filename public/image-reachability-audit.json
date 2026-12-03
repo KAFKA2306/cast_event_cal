@@ -1,17 +1,21 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T22:07:57Z",
+  "generated_at": "2026-12-03T04:56:57Z",
   "policy": "fail-closed-for-unreachable-optional-image-assets",
-  "checked_url_count": 111,
-  "reachable_url_count": 89,
-  "failed_url_count": 22,
-  "events_degraded": 79,
-  "stripped_image_fields": 156,
+  "checked_url_count": 109,
+  "reachable_url_count": 90,
+  "failed_url_count": 19,
+  "events_degraded": 77,
+  "stripped_image_fields": 152,
   "failures": {
-    "http_404": 14,
+    "http_404": 11,
     "unexpected_content_type:application/octet-stream": 8
   },
   "failed_urls": [
+    {
+      "url": "https://api.vrchat.cloud/api/1/file/file_1d768524-f78a-4aa2-87c1-4e8a6f0fa978/1/file",
+      "reason": "unexpected_content_type:application/octet-stream"
+    },
     {
       "url": "https://api.vrchat.cloud/api/1/file/file_0302cb74-1aa5-42cb-acb9-9f224ab50b70/1/file",
       "reason": "unexpected_content_type:application/octet-stream"
@@ -21,19 +25,7 @@
       "reason": "unexpected_content_type:application/octet-stream"
     },
     {
-      "url": "https://api.vrchat.cloud/api/1/file/file_1d768524-f78a-4aa2-87c1-4e8a6f0fa978/1/file",
-      "reason": "unexpected_content_type:application/octet-stream"
-    },
-    {
-      "url": "https://api.vrchat.cloud/api/1/file/file_936c539d-6bd6-4fb4-87dd-78c3ffac5752/1/file",
-      "reason": "unexpected_content_type:application/octet-stream"
-    },
-    {
       "url": "https://api.vrchat.cloud/api/1/file/file_be01ea23-f2cf-4944-b1ad-054a8767f52d/1/file",
-      "reason": "unexpected_content_type:application/octet-stream"
-    },
-    {
-      "url": "https://api.vrchat.cloud/api/1/file/file_bf3b1000-7621-4662-963f-934e1a7d9eed/1/file",
       "reason": "unexpected_content_type:application/octet-stream"
     },
     {
@@ -41,23 +33,23 @@
       "reason": "unexpected_content_type:application/octet-stream"
     },
     {
+      "url": "https://api.vrchat.cloud/api/1/file/file_936c539d-6bd6-4fb4-87dd-78c3ffac5752/1/file",
+      "reason": "unexpected_content_type:application/octet-stream"
+    },
+    {
+      "url": "https://api.vrchat.cloud/api/1/file/file_bf3b1000-7621-4662-963f-934e1a7d9eed/1/file",
+      "reason": "unexpected_content_type:application/octet-stream"
+    },
+    {
       "url": "https://api.vrchat.cloud/api/1/file/file_d5d81342-2354-4db9-8a92-7cae4fa721fc/1/file",
       "reason": "unexpected_content_type:application/octet-stream"
     },
     {
-      "url": "https://pbs.twimg.com/media/HYd8JDGbEAIeNiC.jpg?format=webp&name=small",
-      "reason": "http_404"
-    },
-    {
-      "url": "https://pbs.twimg.com/profile_images/1076290770762489857/TTDAZG1L.jpg?format=webp&name=200x200",
+      "url": "https://pbs.twimg.com/profile_images/1349323790363213825/PomOulno.jpg?format=webp&name=200x200",
       "reason": "http_404"
     },
     {
       "url": "https://pbs.twimg.com/profile_images/1522760913996025856/RtpWyyKM.jpg?format=webp&name=200x200",
-      "reason": "http_404"
-    },
-    {
-      "url": "https://pbs.twimg.com/profile_images/1349323790363213825/PomOulno.jpg?format=webp&name=200x200",
       "reason": "http_404"
     },
     {
@@ -69,27 +61,11 @@
       "reason": "http_404"
     },
     {
-      "url": "https://pbs.twimg.com/profile_images/2006373877623214080/0WzjoDBQ.jpg?format=webp&name=200x200",
+      "url": "https://pbs.twimg.com/profile_images/1076290770762489857/TTDAZG1L.jpg?format=webp&name=200x200",
       "reason": "http_404"
     },
     {
-      "url": "https://pbs.twimg.com/profile_images/1992998392084185088/yXmdFG4F.jpg?format=webp&name=200x200",
-      "reason": "http_404"
-    },
-    {
-      "url": "https://pbs.twimg.com/profile_images/2038199816883458048/nKlwdMKg.jpg?format=webp&name=200x200",
-      "reason": "http_404"
-    },
-    {
-      "url": "https://pbs.twimg.com/profile_images/2094737656680955904/k-wNScvN.jpg?format=webp&name=200x200",
-      "reason": "http_404"
-    },
-    {
-      "url": "https://pbs.twimg.com/profile_images/2098672999612432384/eS95YVCY.jpg?format=webp&name=200x200",
-      "reason": "http_404"
-    },
-    {
-      "url": "https://pbs.twimg.com/profile_images/2119391739781992448/tirpLltM.jpg?format=webp&name=200x200",
+      "url": "https://pbs.twimg.com/profile_images/1955111028926320641/TND-Zook.jpg?format=webp&name=200x200",
       "reason": "http_404"
     },
     {
@@ -97,7 +73,19 @@
       "reason": "http_404"
     },
     {
-      "url": "https://pbs.twimg.com/profile_images/1955111028926320641/TND-Zook.jpg?format=webp&name=200x200",
+      "url": "https://pbs.twimg.com/profile_images/2038199816883458048/nKlwdMKg.jpg?format=webp&name=200x200",
+      "reason": "http_404"
+    },
+    {
+      "url": "https://pbs.twimg.com/profile_images/2098672999612432384/eS95YVCY.jpg?format=webp&name=200x200",
+      "reason": "http_404"
+    },
+    {
+      "url": "https://pbs.twimg.com/profile_images/2094737656680955904/k-wNScvN.jpg?format=webp&name=200x200",
+      "reason": "http_404"
+    },
+    {
+      "url": "https://pbs.twimg.com/profile_images/2119391739781992448/tirpLltM.jpg?format=webp&name=200x200",
       "reason": "http_404"
     }
   ]
