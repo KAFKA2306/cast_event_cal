@@ -1,26 +1,29 @@
 {
   "delta_healthy": true,
-  "generated_at": "2026-12-03T04:56:16Z",
+  "generated_at": "2026-12-03T21:52:59Z",
   "schema_version": "1.0",
-  "semantic_snapshot_sha256": "aea095990fac5ca29f1f61ae318246ec71664a2e3c2f8347db0335eb2b2bc585",
-  "source_revision": "6b5f3ca61aa2b9f35b3593ee0b8f38810fd78586",
+  "semantic_snapshot_sha256": "d21e41dd496887c5be04b81e55e10b64395842b97d2ec823ed7b6c521b04becd",
+  "source_revision": "ce98bf551804d07bb3dcc9c6ab3cebbcf288117e",
   "yahoo": {
-    "added": 5,
+    "added": 16,
     "added_reasons": {
-      "new_discovery": 5
+      "new_discovery": 15,
+      "other": 1
     },
-    "after": 64,
-    "before": 66,
+    "after": 62,
+    "before": 64,
     "interpretation": "new_since_previous_snapshot is not verified first-ever publication; accepted candidates and search hits are not published events",
-    "material_changes": 0,
-    "new_since_previous_snapshot": 5,
+    "material_changes": 1,
+    "new_since_previous_snapshot": 15,
     "promoted_datetime_resolution": 0,
-    "removed": 7,
+    "removed": 18,
     "removed_reasons": {
-      "unknown": 7
+      "dedup_merged": 1,
+      "expired": 9,
+      "unknown": 8
     },
     "source": "yahoo_realtime_events",
-    "unknown_removals": 7,
+    "unknown_removals": 8,
     "yahoo_attribution_gained_on_existing_occurrences": 0
   }
 }
