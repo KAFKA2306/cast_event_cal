@@ -1,40 +1,16 @@
 {
   "schema_version": "1.0",
   "policy_version": "canonical-occurrence.v1",
-  "event_count_before": 935,
-  "event_count_after": 929,
-  "candidate_cluster_count": 5,
-  "duplicate_cluster_count": 5,
-  "duplicate_occurrence_count": 6,
-  "duplicate_post_count": 6,
-  "duplicate_rate": 0.006417,
+  "event_count_before": 940,
+  "event_count_after": 932,
+  "candidate_cluster_count": 6,
+  "duplicate_cluster_count": 6,
+  "duplicate_occurrence_count": 8,
+  "duplicate_post_count": 8,
+  "duplicate_rate": 0.008511,
   "exact_source_duplicate_count": 0,
   "unresolved_ambiguous_cluster_count": 2,
   "clusters": [
-    {
-      "cluster_id": "occ_1a1e9fd8af7ee3449ad6",
-      "starts_at": "2026-12-06T12:50:00Z",
-      "title": "❄️ YSSストリートライブ in Vket 2026 Winter｜#YSS_ VRC ━━━━━━━━━━━━━━ 📅 12/6(日) 🕙 21:50 OPEN / 22:00 START…",
-      "member_count": 3,
-      "member_ids": [
-        "3a6bcf97a88d50057925",
-        "552dcdaa1d9b6022b999",
-        "c787c27a0f921fd0ad44"
-      ],
-      "source_record_ids": [
-        "src_33fbd36f545ab1d61692",
-        "src_9b80a18ea49186291bf8",
-        "src_e38099555e7e5bd152de"
-      ],
-      "sources": [
-        "yahoo_realtime_events"
-      ],
-      "reasons": [
-        "same_organizer_same_start_high_similarity"
-      ],
-      "confidence": 0.9396,
-      "representative_source_record_id": "src_e38099555e7e5bd152de"
-    },
     {
       "cluster_id": "occ_321ee923f65dff6c202a",
       "starts_at": "2026-12-05T00:00:00Z",
@@ -60,7 +36,7 @@
     {
       "cluster_id": "occ_74e84e3ae19b14df49ad",
       "starts_at": "2026-12-04T13:00:00Z",
-      "title": "／ 📢 会社 説明会 を # VRChat で 開催 ！ ＼ ピクシブの会社 説明会 を VRChat で 開催 します✨ 会社説明だけでなく、 VRChat ユーザーの社員によるLTや交流会…",
+      "title": "／ 📢 会社説明会を # VRChat で 開催 ！ ＼ ピクシブの会社説明会を VRChat で 開催 します✨ 会社説明だけでなく、 VRChat ユーザーの社員によるLTや 交流会 も！…",
       "member_count": 2,
       "member_ids": [
         "7b4994b0143d632f8a7b",
@@ -78,6 +54,28 @@
       ],
       "confidence": 0.9391,
       "representative_source_record_id": "src_06e35815b50750ab6b43"
+    },
+    {
+      "cluster_id": "occ_77d21a86790ed8af7a50",
+      "starts_at": "2026-12-07T13:00:00Z",
+      "title": "【 イベント告知 ⚾】 野球好きあつまれ！ 野球がお休みの毎週月曜日、野球談議で盛り上がりませんか？ご来店お待ちしております。 プロ野球集会「FullCount」 月曜22:00 Group …",
+      "member_count": 2,
+      "member_ids": [
+        "526503c8b45bf86d4713",
+        "5364fa3d7c15e2bf8d8e"
+      ],
+      "source_record_ids": [
+        "src_1e286d04c8b1c43bb5fa",
+        "src_8aa2c303311a6bc52de5"
+      ],
+      "sources": [
+        "yahoo_realtime_events"
+      ],
+      "reasons": [
+        "same_canonical_url"
+      ],
+      "confidence": 1.0,
+      "representative_source_record_id": "src_8aa2c303311a6bc52de5"
     },
     {
       "cluster_id": "occ_b74e733f382f761b7943",
@@ -122,6 +120,32 @@
       ],
       "confidence": 1.0,
       "representative_source_record_id": "src_f719b5d450b48bba370d"
+    },
+    {
+      "cluster_id": "occ_e55c49bc42bf9562af0d",
+      "starts_at": "2026-12-06T12:50:00Z",
+      "title": "❄️ YSSストリート ライブ in Vket 2026 Winter ━━━━━━━━━━━━━━ #YSS_ VRC 📅 12/6(日) 🕙 21:50 OPEN / 22:00 STAR…",
+      "member_count": 4,
+      "member_ids": [
+        "3a6bcf97a88d50057925",
+        "552dcdaa1d9b6022b999",
+        "86ae4b0a7cbf9f47f216",
+        "c787c27a0f921fd0ad44"
+      ],
+      "source_record_ids": [
+        "src_33fbd36f545ab1d61692",
+        "src_4df743d58d30ad18bae2",
+        "src_9b80a18ea49186291bf8",
+        "src_e38099555e7e5bd152de"
+      ],
+      "sources": [
+        "yahoo_realtime_events"
+      ],
+      "reasons": [
+        "same_organizer_same_start_high_similarity"
+      ],
+      "confidence": 0.9378,
+      "representative_source_record_id": "src_4df743d58d30ad18bae2"
     }
   ],
   "ambiguous_candidates": [
@@ -237,14 +261,14 @@
     },
     {
       "left_id": "dd3fd2bf7d3bcec45acc",
-      "right_id": "cb6ac696b22ebd6c30a2",
+      "right_id": "3c9888c109302075d3f3",
       "starts_at": "2026-12-04T13:00:00Z",
       "left_organizer": "ASMR集会",
-      "right_organizer": "@pixiv_corp",
-      "similarity": 0.1006,
+      "right_organizer": null,
+      "similarity": 0.0556,
       "left_title": "ASMR集会 本営業",
-      "right_title": "イベント 開催 のお知らせ📢 ピクシブの会社 説明会 を VRChat で 開催 します🎉 https://t.co/E4IQVKfsUq 「エンジニア集会」様のワールドにて 開催 ！ 会社説…"
+      "right_title": "エンジニア集会"
     }
   ],
-  "generated_at": "2026-12-05T02:43:02Z"
+  "generated_at": "2026-12-05T04:19:15Z"
 }
