@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-05T04:19:15Z",
+  "generated_at": "2026-12-05T13:25:32Z",
   "status": "degraded",
   "enabled_sources": 5,
   "successful_sources": 3,
   "failed_sources": 0,
-  "event_count": 932,
+  "event_count": 930,
   "sources": [
     {
       "name": "repository_manual_events",
@@ -18,7 +18,7 @@
       "status": "skipped",
       "count": 0,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-05T04:17:46Z",
+      "collection_generated_at": "2026-12-05T13:23:58Z",
       "reason": "VRCHAT_AUTH_COOKIE is not configured",
       "collection_event_count": 0
     },
@@ -27,91 +27,95 @@
       "status": "skipped",
       "count": 2,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-05T04:17:46Z",
+      "collection_generated_at": "2026-12-05T13:23:58Z",
       "reason": "X_BEARER_TOKEN is not configured; retained existing cache",
       "collection_event_count": 2
     },
     {
       "name": "yahoo_realtime_events",
       "status": "ok",
-      "count": 84,
+      "count": 86,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-05T04:19:12Z",
-      "collection_event_count": 84
+      "collection_generated_at": "2026-12-05T13:25:30Z",
+      "collection_event_count": 86
     },
     {
       "name": "external_calendar_events",
       "status": "ok",
-      "count": 379,
+      "count": 377,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-05T04:18:46Z",
-      "collection_event_count": 379
+      "collection_generated_at": "2026-12-05T13:25:09Z",
+      "collection_event_count": 377
     }
   ],
   "ontology": {
     "schema_version": "2.0",
     "curation_mode": "human_only",
     "entries": 15,
-    "matched_events": 278,
+    "matched_events": 277,
     "matched_series": 13,
-    "unmatched_events": 654,
+    "unmatched_events": 653,
     "ambiguous_events": 0,
     "status": "ok"
   },
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 932,
+    "event_count": 930,
     "category_breakdown": {
       "art": 122,
-      "community": 260,
-      "game": 102,
-      "language_exchange": 35,
+      "community": 252,
+      "game": 103,
+      "language_exchange": 36,
       "learning": 22,
-      "music": 20,
-      "other": 18,
-      "performance": 1,
-      "recruitment_deadline": 2,
-      "technology": 264,
-      "wellness": 69,
-      "world_tour": 17
+      "music": 17,
+      "other": 21,
+      "performance": 3,
+      "recruitment_deadline": 4,
+      "technology": 261,
+      "wellness": 70,
+      "world_tour": 19
     },
     "subcategory_breakdown": {
       "ai": 17,
-      "cafe": 19,
+      "bar": 1,
+      "cafe": 20,
+      "cast_recruitment": 2,
       "class": 4,
       "dance": 2,
       "dj": 4,
-      "engineering": 170,
-      "fitness": 35,
-      "hangout": 73,
-      "language_exchange": 35,
+      "engineering": 167,
+      "fitness": 36,
+      "hangout": 70,
+      "language_exchange": 36,
       "live_music": 1,
       "mystery": 34,
       "photography": 122,
+      "quiz": 1,
       "research": 69,
-      "social": 168,
+      "sightseeing": 1,
+      "social": 161,
       "tabletop": 34,
       "workshop": 10,
-      "world_tour": 17
+      "world_tour": 18
     },
     "event_mode_breakdown": {
-      "deadline": 2,
-      "hybrid": 2,
-      "in_world": 924,
+      "deadline": 4,
+      "hybrid": 5,
+      "in_world": 917,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 261,
-      "fallback": 18,
-      "keyword_rules": 437,
-      "legacy_and_keywords": 95,
+      "curated_ontology": 260,
+      "fallback": 21,
+      "keyword_rules": 431,
+      "legacy_and_keywords": 97,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 55,
-    "audit_event_count": 55
+    "low_confidence_event_count": 58,
+    "audit_event_count": 58
   },
-  "normalized_event_count": 940,
+  "normalized_event_count": 938,
   "occurrence_dedup_policy": "canonical-occurrence.v1",
   "skipped_sources": 2,
   "degraded_sources": 0

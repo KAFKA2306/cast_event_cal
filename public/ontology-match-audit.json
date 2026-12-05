@@ -2,13 +2,11 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 932,
-  "matched_events": 278,
+  "event_count": 930,
+  "matched_events": 277,
   "matched_series": {
-    "asmr-gathering": 36,
-    "vrc-petting-zoo": 18,
-    "en-jp-language-exchange": 35,
-    "vrc-fit-boxing": 35,
+    "en-jp-language-exchange": 36,
+    "vrc-fit-boxing": 36,
     "personally-match": 18,
     "vrc-goita": 17,
     "vrc-game-world-club": 17,
@@ -17,47 +15,13 @@
     "wednesday-quest-beginners": 17,
     "ml-gathering": 17,
     "vrc-idle-gathering": 17,
-    "vrc-beginner-world-tour": 17
+    "vrc-beginner-world-tour": 17,
+    "asmr-gathering": 34,
+    "vrc-petting-zoo": 17
   },
-  "unmatched_events": 654,
+  "unmatched_events": 653,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "b40b3f9f3acec693adfa",
-      "title": "ASMR集会 初心者説明会",
-      "status": "matched",
-      "ontology_id": "asmr-gathering",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "dd3fd2bf7d3bcec45acc",
-      "title": "ASMR集会 本営業",
-      "status": "matched",
-      "ontology_id": "asmr-gathering",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "157db7487dd5197fbcb6",
-      "title": "VRCふれあい動物園",
-      "status": "matched",
-      "ontology_id": "vrc-petting-zoo",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "fa4ad9cde7e0f7ac3990",
       "title": "EN-JP Language Exchange（土曜）",
@@ -3340,75 +3304,90 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "ea947cd40c27e2e860ca",
+      "title": "EN-JP Language Exchange（日曜）",
+      "status": "matched",
+      "ontology_id": "en-jp-language-exchange",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "13af37a37e6606149924",
+      "title": "VRCフィットボクシング集会（日曜）",
+      "status": "matched",
+      "ontology_id": "vrc-fit-boxing",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 932,
+    "event_count": 930,
     "category_breakdown": {
       "art": 122,
-      "community": 260,
-      "game": 102,
-      "language_exchange": 35,
+      "community": 252,
+      "game": 103,
+      "language_exchange": 36,
       "learning": 22,
-      "music": 20,
-      "other": 18,
-      "performance": 1,
-      "recruitment_deadline": 2,
-      "technology": 264,
-      "wellness": 69,
-      "world_tour": 17
+      "music": 17,
+      "other": 21,
+      "performance": 3,
+      "recruitment_deadline": 4,
+      "technology": 261,
+      "wellness": 70,
+      "world_tour": 19
     },
     "subcategory_breakdown": {
       "ai": 17,
-      "cafe": 19,
+      "bar": 1,
+      "cafe": 20,
+      "cast_recruitment": 2,
       "class": 4,
       "dance": 2,
       "dj": 4,
-      "engineering": 170,
-      "fitness": 35,
-      "hangout": 73,
-      "language_exchange": 35,
+      "engineering": 167,
+      "fitness": 36,
+      "hangout": 70,
+      "language_exchange": 36,
       "live_music": 1,
       "mystery": 34,
       "photography": 122,
+      "quiz": 1,
       "research": 69,
-      "social": 168,
+      "sightseeing": 1,
+      "social": 161,
       "tabletop": 34,
       "workshop": 10,
-      "world_tour": 17
+      "world_tour": 18
     },
     "event_mode_breakdown": {
-      "deadline": 2,
-      "hybrid": 2,
-      "in_world": 924,
+      "deadline": 4,
+      "hybrid": 5,
+      "in_world": 917,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 261,
-      "fallback": 18,
-      "keyword_rules": 437,
-      "legacy_and_keywords": 95,
+      "curated_ontology": 260,
+      "fallback": 21,
+      "keyword_rules": 431,
+      "legacy_and_keywords": 97,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 55,
-    "audit_event_count": 55
+    "low_confidence_event_count": 58,
+    "audit_event_count": 58
   },
   "category_review_queue": [
-    {
-      "event_id": "65cfdc28edd25b1c06da",
-      "title": "☆ 本日 ２１時から！ VRchat の イベント ・Vketの先行 体験会 にご招待いただきました！！ VRchat 初心者だけどいろいろみてまわるぞー！！ 【# VRchat 】Vket2…",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 0,
-      "confidence": 0.25,
-      "source": "fallback",
-      "evidence": [],
-      "event_mode": "in_world",
-      "ambiguous_with": []
-    },
     {
       "event_id": "573dba106f1af131a04f",
       "title": "🌌 12月、初音ミクに VRChat で会おう！ 「初音ミク 夜空プログラム PLAYBACK LIVE in VRChat 」 開催決定 ！ 2023年から2026年まで、各年のメインビジュ…",
@@ -3436,17 +3415,21 @@
       "ambiguous_with": []
     },
     {
-      "event_id": "occ_cee84d5c063ad5adb0e0",
-      "title": "【 告知 】 RESONARK 非公式定期イベント『Reunison』 開催決定 ！ 日時 ：毎月 第1・第3土曜 21:00~ （初回 開催 26/12/05） 場所： VRChat （ G…",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 0,
-      "confidence": 0.25,
-      "source": "fallback",
-      "evidence": [],
+      "event_id": "9711c3fa101db8949d09",
+      "title": "🎵 第1回ボーカロイド早押しクイズ 集会 ×夜空プログラム PLAYBACK LIVE in VRChat 一緒に見に行こう！ 📅 12/5（土）20:00〜21:00頃 📍 グループパブリッ…",
+      "category": "game",
+      "label": "ゲーム・参加型",
+      "subcategory": "quiz",
+      "score": 5,
+      "confidence": 0.58,
+      "source": "keyword_rules",
+      "evidence": [
+        "keyword:title:クイズ"
+      ],
       "event_mode": "in_world",
-      "ambiguous_with": []
+      "ambiguous_with": [
+        "community"
+      ]
     },
     {
       "event_id": "f8d6a8d323dff3a8b350",
@@ -3525,6 +3508,32 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "9b5254850bc25f1d3340",
+      "title": "おはよう、お薬飲んだ？ 今夜は VRChat のお祭りこと、Vketに行くぞー！！🦭三 VRゴーグルの充電を忘れずに！ ◆日時：12/5 ( 土 ) 22:00 - ◆場所：YouTube ※…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "35719f3a2a70a97a6ab5",
+      "title": "仕上げの再 告知 ！ こはだちゃんのお誕生日、今晩 開催 予定です！ 日本時間22時から VRChat で！ こはだちゃん、たまごまごさん、おはぎさん、damakokoさん、毒虎さん、Ruさん…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "520f134915d445d9542d",
       "title": "🌸✨ 第3回プレ オープン開催決定 ！ ✨🌸 🏫 放課後Sioくらぶ - Pleiades -（#しおぷれ VRC ） 📅 12月5日（土） 🕙 営業 時間｜22:00〜23:00 🌟 アフタ…",
       "category": "other",
@@ -3539,7 +3548,7 @@
     },
     {
       "event_id": "f7dbe505d9bf5a1ca89f",
-      "title": "【📣 VRC イベント 告知 】 12/05(土)22:45より 笑点風大喜利イベント 第179回 #にぎやか大喜利宴会 を 開催 します。 観るだけ・聴くだけ・笑うだけ歓迎！ 回答したい人大…",
+      "title": "【📣 VRCイベント告知 】 12/05(土)22:45より 笑点風大喜利イベント 第179回 #にぎやか大喜利宴会 を開催します。 観るだけ・聴くだけ・笑うだけ歓迎！ 回答したい人大歓迎！ …",
       "category": "other",
       "label": "その他",
       "subcategory": null,
@@ -3577,6 +3586,32 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "c6470e695a40af7204c9",
+      "title": "明日 の13:00~しりとり系ワールドを楽しもう！というイベントを 開催 致します！ 無言勢も､観戦だけという方も､実力問わず誰でも参加大歓迎です！ 参加方法 グループ: VRC しりとり協会…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "occ_07768acf26f42b2ba2ad",
+      "title": "🎤 YSS_HomeLive 34｜#YSS_ VRC YSS Street Live in Vket2026 Winter 🔥 📅 12/6(日) 🕙 21：50 Open / 22：00 …",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "f7b26ddef23f14972ea3",
       "title": "SW_Arch ソフトウェアアーキテクチャ集会",
       "category": "technology",
@@ -3611,32 +3646,6 @@
       ]
     },
     {
-      "event_id": "3a6af86b19f140fd4efe",
-      "title": "【# VRC 餌場 開催告知！】 VRC の雑魚のイベント 餌場《Kamonegi》 12月7日（ 月曜日 ）22時～開催！！ 事前申し込み制になりますので下記のフォームにご記入ください！ 締…",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 2,
-      "confidence": 0.35,
-      "source": "fallback",
-      "evidence": [],
-      "event_mode": "in_world",
-      "ambiguous_with": []
-    },
-    {
-      "event_id": "471501a2197bb4db6eb5",
-      "title": "【お知らせ】 改めてイベント詳細をお知らせします！✨ 開催日時 ：隔週月曜日23:15～ 参加方法：インスタンスリーダーへ23:10より リクイン ・インスタンスリーダー https://t.…",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 0,
-      "confidence": 0.25,
-      "source": "fallback",
-      "evidence": [],
-      "event_mode": "in_world",
-      "ambiguous_with": []
-    },
-    {
       "event_id": "2d4ea962d912ef0ea349",
       "title": "C# Tokyo VRもくもく会",
       "category": "other",
@@ -3650,25 +3659,21 @@
       "ambiguous_with": []
     },
     {
-      "event_id": "098e1df4d9e56ef5339f",
-      "title": "第78回「アバター改変なんもわからん集会」 日時 ：12月09日(水) 22:00 開場 内容：改変なんでも質問会 想定技術Lv：なんもわからん 参加方法： VRC グループへ JOIN ※講…",
-      "category": "technology",
-      "label": "技術・研究",
-      "subcategory": "engineering",
-      "score": 5,
-      "confidence": 0.58,
-      "source": "keyword_rules",
-      "evidence": [
-        "keyword:title:技術"
-      ],
+      "event_id": "d2123fbf1c780da8f167",
+      "title": "VRC 吟行句会 第96回 開催 します。 Android対応ワールド。Quest・スマホ可です。 ■ 日時 12/8（火）21:30～24:00 ■参加方法 ・「 VRC 吟行句会」グループ…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
       "event_mode": "in_world",
-      "ambiguous_with": [
-        "community"
-      ]
+      "ambiguous_with": []
     },
     {
-      "event_id": "a1f3d8a89ad66930015f",
-      "title": "【 開催日時 】 12月9日 (水) 22:30〜23:45 【参加方法】 下記の VRC アカウントに フレンド申請 の上、22:30になりましたら リクイン お願いします。 「https:…",
+      "event_id": "1748a357e781fed10fb1",
+      "title": "💫 YSS イベント 出演のお知らせ！✨ #YSS_ VRC 🎤 PARACROSS WINTER ━━━━━━━━━━━━━━ #PARACROSS #PARACROSS2026Winter…",
       "category": "other",
       "label": "その他",
       "subcategory": null,
@@ -3727,7 +3732,7 @@
       "ambiguous_with": []
     },
     {
-      "event_id": "f20fd9dbc5e3b82cae89",
+      "event_id": "occ_2c9f9df249f0402c5c96",
       "title": "【 告知 】 RESONARK 非公式定期イベント『Reunison』 開催決定 ！ 日時 ：毎月 第1・第3土曜 21:00~ （初回 開催 26/12/05） 場所： VRChat （ G…",
       "category": "other",
       "label": "その他",
@@ -3790,6 +3795,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "2baa0563eafd50ec1d04",
+      "title": "【クリスマスパーティーお知らせ】 開催 ：12月23日 (水) 22:00～23:00 参加方法： VRC グループ「White Rabbits」に参加 時間になりましたら、 グループインスタ…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "bcc7082678517edfd840",
@@ -4005,6 +4023,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "db25a087e51d8248b48a",
+      "title": "【 告知 】 RESONARK 非公式定期イベント『Reunison』 開催決定 ！ 日時 ：毎月 第1・第3土曜 21:00~ （初回 開催 26/12/05） 場所： VRChat （ G…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "ac879a779717a26eaf43",
