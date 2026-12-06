@@ -2,14 +2,15 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 921,
+  "event_count": 922,
   "matched_events": 277,
   "matched_series": {
-    "en-jp-language-exchange": 36,
     "vrc-fit-boxing": 36,
     "personally-match": 18,
+    "en-jp-language-exchange": 35,
     "vrc-goita": 17,
     "vrc-game-world-club": 17,
+    "zerozoku-auction": 1,
     "exploit-club": 17,
     "yuruge-meet": 17,
     "wednesday-quest-beginners": 17,
@@ -19,21 +20,9 @@
     "asmr-gathering": 34,
     "vrc-petting-zoo": 17
   },
-  "unmatched_events": 644,
+  "unmatched_events": 645,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "fa4ad9cde7e0f7ac3990",
-      "title": "EN-JP Language Exchange（土曜）",
-      "status": "matched",
-      "ontology_id": "en-jp-language-exchange",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "1b940b4aab9161c4fbca",
       "title": "VRCフィットボクシング集会（土曜）",
@@ -99,6 +88,18 @@
       "title": "VRCゲームワールド部 月曜イベント",
       "status": "matched",
       "ontology_id": "vrc-game-world-club",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "2e484f2753acde208a33",
+      "title": "VRCイベント 〜０属オークション〜 ✨第9回 開催 ✨ 【RT招待キャンペーン！】 『 開催日時 』 12/7(月) 22:00～ ✅ リクイン 抽選式 ✅ 参加 条件は5000UC以上の所…",
+      "status": "matched",
+      "ontology_id": "zerozoku-auction",
       "evidence": [
         "alias",
         "organizer",
@@ -3332,91 +3333,63 @@
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 921,
+    "event_count": 922,
     "category_breakdown": {
-      "art": 122,
-      "community": 244,
+      "art": 124,
+      "community": 245,
       "game": 103,
-      "language_exchange": 36,
+      "language_exchange": 35,
       "learning": 22,
       "music": 16,
-      "other": 22,
-      "performance": 2,
-      "recruitment_deadline": 4,
+      "other": 20,
+      "performance": 1,
+      "recruitment_deadline": 3,
       "technology": 262,
       "wellness": 70,
-      "world_tour": 18
+      "world_tour": 21
     },
     "subcategory_breakdown": {
       "ai": 17,
+      "auction": 1,
       "bar": 1,
-      "cafe": 19,
-      "cast_recruitment": 2,
+      "cafe": 18,
+      "cast_recruitment": 1,
+      "cast_service": 1,
       "class": 4,
-      "dj": 5,
+      "dj": 4,
       "engineering": 167,
+      "exhibition": 1,
       "fitness": 36,
-      "hangout": 64,
-      "language_exchange": 36,
+      "hangout": 65,
+      "language_exchange": 35,
       "live_music": 1,
       "mystery": 34,
-      "photography": 122,
-      "quiz": 1,
+      "photography": 123,
       "research": 70,
       "sightseeing": 1,
       "social": 160,
       "tabletop": 34,
       "workshop": 10,
-      "world_tour": 17
+      "world_tour": 20
     },
     "event_mode_breakdown": {
-      "deadline": 4,
+      "deadline": 3,
       "hybrid": 5,
-      "in_world": 908,
+      "in_world": 910,
       "unknown": 4
     },
     "classification_source_breakdown": {
       "curated_ontology": 260,
-      "fallback": 22,
-      "keyword_rules": 421,
-      "legacy_and_keywords": 97,
+      "fallback": 20,
+      "keyword_rules": 425,
+      "legacy_and_keywords": 96,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 59,
-    "audit_event_count": 59
+    "low_confidence_event_count": 56,
+    "audit_event_count": 56
   },
   "category_review_queue": [
-    {
-      "event_id": "a65254a77304aed9c96d",
-      "title": "本日 『TREASURE GUNNERS Ⅱ’TURBO』の公式インスタンスで、コアタイム中(14:00〜17:00)に 公式バーチャル案内スタッフをします🪎 VRC 公式ポップアップストアに…",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 0,
-      "confidence": 0.25,
-      "source": "fallback",
-      "evidence": [],
-      "event_mode": "in_world",
-      "ambiguous_with": []
-    },
-    {
-      "event_id": "9711c3fa101db8949d09",
-      "title": "🎵 第1回ボーカロイド早押しクイズ 集会 ×夜空プログラム PLAYBACK LIVE in VRChat 一緒に見に行こう！ 📅 12/5（土）20:00〜21:00頃 📍 グループパブリッ…",
-      "category": "game",
-      "label": "ゲーム・参加型",
-      "subcategory": "quiz",
-      "score": 5,
-      "confidence": 0.58,
-      "source": "keyword_rules",
-      "evidence": [
-        "keyword:title:クイズ"
-      ],
-      "event_mode": "in_world",
-      "ambiguous_with": [
-        "community"
-      ]
-    },
     {
       "event_id": "41a53a7725f690bd5ce8",
       "title": "@tamshine_ vrchat @chadora3969 @SEIROOM_ VRC @alnico_ vrc @syn6661_ @NekoremiVRC @ vrc _kasbee 🌸…",
@@ -3442,19 +3415,6 @@
       "evidence": [
         "keyword:organizer:dj"
       ],
-      "event_mode": "in_world",
-      "ambiguous_with": []
-    },
-    {
-      "event_id": "b7e63471856623b3e845",
-      "title": "【 本日開催 】クラチャメタパーティー🎉 Cluster× VRChat クロスプラットフォーム イベント 、 今夜 でありんす！ Cluster側「NineDeadlySins」は21:50…",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 2,
-      "confidence": 0.35,
-      "source": "fallback",
-      "evidence": [],
       "event_mode": "in_world",
       "ambiguous_with": []
     },
