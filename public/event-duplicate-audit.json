@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "policy_version": "canonical-occurrence.v1",
-  "event_count_before": 919,
-  "event_count_after": 913,
-  "candidate_cluster_count": 4,
-  "duplicate_cluster_count": 4,
-  "duplicate_occurrence_count": 6,
-  "duplicate_post_count": 6,
-  "duplicate_rate": 0.006529,
+  "event_count_before": 935,
+  "event_count_after": 927,
+  "candidate_cluster_count": 6,
+  "duplicate_cluster_count": 6,
+  "duplicate_occurrence_count": 8,
+  "duplicate_post_count": 8,
+  "duplicate_rate": 0.008556,
   "exact_source_duplicate_count": 0,
-  "unresolved_ambiguous_cluster_count": 19,
+  "unresolved_ambiguous_cluster_count": 21,
   "clusters": [
     {
       "cluster_id": "occ_07768acf26f42b2ba2ad",
@@ -76,6 +76,50 @@
       ],
       "confidence": 0.99,
       "representative_source_record_id": "src_6c413d53774415e9cdb6"
+    },
+    {
+      "cluster_id": "occ_b74e733f382f761b7943",
+      "starts_at": "2027-01-01T13:00:00Z",
+      "title": "今日 は12月第1金曜日 初心者講習会の日です！ ふるよにを始めてみたいけどルールがわからない！という方におすすめのイベントとなっております！ 22時から VRC ふるよに部の Group +…",
+      "member_count": 2,
+      "member_ids": [
+        "1340251ec6489f9e0150",
+        "e2c8613e7d385edbfc12"
+      ],
+      "source_record_ids": [
+        "src_0813fe19fe4a2994c3c1",
+        "src_689f462d2d200b9ced1e"
+      ],
+      "sources": [
+        "yahoo_realtime_events"
+      ],
+      "reasons": [
+        "same_canonical_url"
+      ],
+      "confidence": 1.0,
+      "representative_source_record_id": "src_689f462d2d200b9ced1e"
+    },
+    {
+      "cluster_id": "occ_cfa60f62fc21ee91b1e1",
+      "starts_at": "2026-12-21T13:00:00Z",
+      "title": "VRChat イベント「 CLUB V COORD」 開催 予定！ 日時 ：12/21(月) 22:00～23:00 日程空けておいてね✨ https://t.co/i8rRjSj5qu",
+      "member_count": 2,
+      "member_ids": [
+        "a02217ca6ea2fe94266f",
+        "b3299adaaddcb168ec4a"
+      ],
+      "source_record_ids": [
+        "src_60b997429c98843d344f",
+        "src_e6c98f9a1f2cd53fc076"
+      ],
+      "sources": [
+        "yahoo_realtime_events"
+      ],
+      "reasons": [
+        "same_organizer_same_start_high_similarity"
+      ],
+      "confidence": 0.9335,
+      "representative_source_record_id": "src_e6c98f9a1f2cd53fc076"
     },
     {
       "cluster_id": "occ_e55c49bc42bf9562af0d",
@@ -251,11 +295,29 @@
     },
     {
       "left_id": "7850e5648b3ed811b0ea",
+      "right_id": "a3ad865b05fd85f3cfa0",
+      "starts_at": "2026-12-06T13:00:00Z",
+      "organizer": "@VrcYss",
+      "similarity": 0.5862,
+      "left_title": "🔴 YSS STREET LIVE START！🔥 #YSS_ VRC ❄️ in Vket 2026 Winter 全曲オリジナル×生歌VR ライブ ！ 歌って！踊って！思いっきり騒ごう！ …",
+      "right_title": "🔴 YSS STREET LIVE｜NOW LIVE！ #YSS_ VRC EMO × 808 響く重低音とエモーショナルな歌声！🔥 VketでYSSのサウンドを体感しよう！ 🌐 VRChat…"
+    },
+    {
+      "left_id": "7850e5648b3ed811b0ea",
       "right_id": "dc6da35debcd5c1e80c0",
       "starts_at": "2026-12-06T13:00:00Z",
       "organizer": "@VrcYss",
       "similarity": 0.6122,
       "left_title": "🔴 YSS STREET LIVE START！🔥 #YSS_ VRC ❄️ in Vket 2026 Winter 全曲オリジナル×生歌VR ライブ ！ 歌って！踊って！思いっきり騒ごう！ …",
+      "right_title": "🔴 YSS STREET LIVE｜ON AIR！ 北海道発、VRから世界へ。 今夜 はVketから届ける 全曲オリジナルの生歌VRライブ！🎤🔥 VRChat でもYouTubeでも 一緒に音…"
+    },
+    {
+      "left_id": "a3ad865b05fd85f3cfa0",
+      "right_id": "dc6da35debcd5c1e80c0",
+      "starts_at": "2026-12-06T13:00:00Z",
+      "organizer": "@VrcYss",
+      "similarity": 0.5322,
+      "left_title": "🔴 YSS STREET LIVE｜NOW LIVE！ #YSS_ VRC EMO × 808 響く重低音とエモーショナルな歌声！🔥 VketでYSSのサウンドを体感しよう！ 🌐 VRChat…",
       "right_title": "🔴 YSS STREET LIVE｜ON AIR！ 北海道発、VRから世界へ。 今夜 はVketから届ける 全曲オリジナルの生歌VRライブ！🎤🔥 VRChat でもYouTubeでも 一緒に音…"
     },
     {
@@ -290,16 +352,6 @@
     },
     {
       "left_id": "7888534010b6935ab0dc",
-      "right_id": "5838234ec1ae8285f82b",
-      "starts_at": "2026-12-06T12:00:00Z",
-      "left_organizer": "@Conductor_vrc",
-      "right_organizer": "@KRJP_EX",
-      "similarity": 0.1938,
-      "left_title": "# VRC _Conductor VRC 接客イベント『Conductor』 本日営業 日です！！ 時間:２１時 参加方法：Discord事前抽選＋ join join 先：杉崎リン ご来店希…",
-      "right_title": "# VRChat 🎉 Happy 4th Anniversary! 🎉 VRC 日韓 交流会 は、おかげさまで4周年を迎えました！ 📅 12月6日（日）21:00～ 📍 Group +インスタ…"
-    },
-    {
-      "left_id": "7888534010b6935ab0dc",
       "right_id": "6473c2550fddf09eb781",
       "starts_at": "2026-12-06T12:00:00Z",
       "left_organizer": "@Conductor_vrc",
@@ -326,7 +378,7 @@
       "right_organizer": "@koti_18VRC",
       "similarity": 0.1441,
       "left_title": "# VRC _Conductor VRC 接客イベント『Conductor』 本日営業 日です！！ 時間:２１時 参加方法：Discord事前抽選＋ join join 先：杉崎リン ご来店希…",
-      "right_title": "【お知らせ】 今日 も21時くらいに写真展示&広告募集の 説明会 やります！！ フォロワーの皆様で VRChat の写真を印刷してみたかったり、Boothのストア、 イベント をお持ちの方など…"
+      "right_title": "【お知らせ】 今日も21時くらいに写真展示&広告募集の説明会やります！！ フォロワーの皆様で VRChat の写真を印刷してみたかったり、Boothのストア、イベントをお持ちの方などはぜひお越…"
     },
     {
       "left_id": "7888534010b6935ab0dc",
@@ -339,45 +391,55 @@
       "right_title": "ゲーム開発集会Ⅳ"
     },
     {
-      "left_id": "5838234ec1ae8285f82b",
-      "right_id": "6473c2550fddf09eb781",
-      "starts_at": "2026-12-06T12:00:00Z",
-      "left_organizer": "@KRJP_EX",
-      "right_organizer": "EN-JP Language Exchange",
-      "similarity": 0.0702,
-      "left_title": "# VRChat 🎉 Happy 4th Anniversary! 🎉 VRC 日韓 交流会 は、おかげさまで4周年を迎えました！ 📅 12月6日（日）21:00～ 📍 Group +インスタ…",
-      "right_title": "EN-JP Language Exchange（日曜）"
-    },
-    {
-      "left_id": "5838234ec1ae8285f82b",
+      "left_id": "6473c2550fddf09eb781",
       "right_id": "a23ff8fc19c2da165b64",
       "starts_at": "2026-12-06T12:00:00Z",
-      "left_organizer": "@KRJP_EX",
+      "left_organizer": "EN-JP Language Exchange",
       "right_organizer": "VRCフィットボクシング集会",
-      "similarity": 0.0491,
-      "left_title": "# VRChat 🎉 Happy 4th Anniversary! 🎉 VRC 日韓 交流会 は、おかげさまで4周年を迎えました！ 📅 12月6日（日）21:00～ 📍 Group +インスタ…",
+      "similarity": 0.4286,
+      "left_title": "EN-JP Language Exchange（日曜）",
       "right_title": "VRCフィットボクシング集会（日曜）"
     },
     {
-      "left_id": "5838234ec1ae8285f82b",
+      "left_id": "6473c2550fddf09eb781",
       "right_id": "7bf0be1c139e33ce38cf",
       "starts_at": "2026-12-06T12:00:00Z",
-      "left_organizer": "@KRJP_EX",
+      "left_organizer": "EN-JP Language Exchange",
       "right_organizer": "@koti_18VRC",
-      "similarity": 0.1126,
-      "left_title": "# VRChat 🎉 Happy 4th Anniversary! 🎉 VRC 日韓 交流会 は、おかげさまで4周年を迎えました！ 📅 12月6日（日）21:00～ 📍 Group +インスタ…",
-      "right_title": "【お知らせ】 今日 も21時くらいに写真展示&広告募集の 説明会 やります！！ フォロワーの皆様で VRChat の写真を印刷してみたかったり、Boothのストア、 イベント をお持ちの方など…"
+      "similarity": 0.1205,
+      "left_title": "EN-JP Language Exchange（日曜）",
+      "right_title": "【お知らせ】 今日も21時くらいに写真展示&広告募集の説明会やります！！ フォロワーの皆様で VRChat の写真を印刷してみたかったり、Boothのストア、イベントをお持ちの方などはぜひお越…"
     },
     {
-      "left_id": "5838234ec1ae8285f82b",
+      "left_id": "6473c2550fddf09eb781",
       "right_id": "fdaee5af6c50c19459b6",
       "starts_at": "2026-12-06T12:00:00Z",
-      "left_organizer": "@KRJP_EX",
+      "left_organizer": "EN-JP Language Exchange",
       "right_organizer": null,
-      "similarity": 0.1956,
-      "left_title": "# VRChat 🎉 Happy 4th Anniversary! 🎉 VRC 日韓 交流会 は、おかげさまで4周年を迎えました！ 📅 12月6日（日）21:00～ 📍 Group +インスタ…",
+      "similarity": 0.125,
+      "left_title": "EN-JP Language Exchange（日曜）",
+      "right_title": "ゲーム開発集会Ⅳ"
+    },
+    {
+      "left_id": "a23ff8fc19c2da165b64",
+      "right_id": "7bf0be1c139e33ce38cf",
+      "starts_at": "2026-12-06T12:00:00Z",
+      "left_organizer": "VRCフィットボクシング集会",
+      "right_organizer": "@koti_18VRC",
+      "similarity": 0.1266,
+      "left_title": "VRCフィットボクシング集会（日曜）",
+      "right_title": "【お知らせ】 今日も21時くらいに写真展示&広告募集の説明会やります！！ フォロワーの皆様で VRChat の写真を印刷してみたかったり、Boothのストア、イベントをお持ちの方などはぜひお越…"
+    },
+    {
+      "left_id": "a23ff8fc19c2da165b64",
+      "right_id": "fdaee5af6c50c19459b6",
+      "starts_at": "2026-12-06T12:00:00Z",
+      "left_organizer": "VRCフィットボクシング集会",
+      "right_organizer": null,
+      "similarity": 0.1184,
+      "left_title": "VRCフィットボクシング集会（日曜）",
       "right_title": "ゲーム開発集会Ⅳ"
     }
   ],
-  "generated_at": "2026-12-06T20:27:01Z"
+  "generated_at": "2026-12-07T00:42:24Z"
 }
