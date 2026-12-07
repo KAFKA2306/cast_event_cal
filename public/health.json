@@ -1,24 +1,24 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-07T00:42:24Z",
+  "generated_at": "2026-12-07T02:36:33Z",
   "status": "degraded",
   "enabled_sources": 5,
   "successful_sources": 3,
   "failed_sources": 0,
-  "event_count": 927,
+  "event_count": 913,
   "sources": [
     {
       "name": "repository_manual_events",
       "status": "ok",
       "count": 477,
-      "duration_ms": 0
+      "duration_ms": 1000
     },
     {
       "name": "vrchat_calendar_discovery",
       "status": "skipped",
       "count": 0,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-07T00:40:48Z",
+      "collection_generated_at": "2026-12-07T02:35:04Z",
       "reason": "VRCHAT_AUTH_COOKIE is not configured",
       "collection_event_count": 0
     },
@@ -27,24 +27,24 @@
       "status": "skipped",
       "count": 2,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-07T00:40:48Z",
+      "collection_generated_at": "2026-12-07T02:35:04Z",
       "reason": "X_BEARER_TOKEN is not configured; retained existing cache",
       "collection_event_count": 2
     },
     {
       "name": "yahoo_realtime_events",
       "status": "ok",
-      "count": 83,
+      "count": 69,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-07T00:42:22Z",
-      "collection_event_count": 83
+      "collection_generated_at": "2026-12-07T02:36:29Z",
+      "collection_event_count": 69
     },
     {
       "name": "external_calendar_events",
       "status": "ok",
       "count": 377,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-07T00:42:01Z",
+      "collection_generated_at": "2026-12-07T02:36:04Z",
       "collection_event_count": 377
     }
   ],
@@ -54,24 +54,23 @@
     "entries": 15,
     "matched_events": 277,
     "matched_series": 14,
-    "unmatched_events": 650,
+    "unmatched_events": 636,
     "ambiguous_events": 0,
     "status": "ok"
   },
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 927,
+    "event_count": 913,
     "category_breakdown": {
-      "art": 123,
-      "community": 242,
-      "game": 105,
+      "art": 122,
+      "community": 238,
+      "game": 106,
       "language_exchange": 35,
       "learning": 23,
-      "music": 27,
-      "other": 15,
-      "performance": 1,
+      "music": 22,
+      "other": 12,
       "recruitment_deadline": 4,
-      "technology": 263,
+      "technology": 262,
       "wellness": 70,
       "world_tour": 19
     },
@@ -84,8 +83,7 @@
       "cast_service": 3,
       "class": 4,
       "dj": 6,
-      "engineering": 169,
-      "exhibition": 1,
+      "engineering": 168,
       "fitness": 35,
       "hangout": 68,
       "language_exchange": 35,
@@ -93,31 +91,30 @@
       "mystery": 34,
       "photography": 122,
       "research": 69,
-      "show": 1,
       "sightseeing": 1,
-      "social": 152,
+      "social": 148,
       "tabletop": 35,
       "workshop": 10,
       "world_tour": 18
     },
     "event_mode_breakdown": {
       "deadline": 4,
-      "hybrid": 9,
-      "in_world": 909,
+      "hybrid": 6,
+      "in_world": 898,
       "unknown": 5
     },
     "classification_source_breakdown": {
       "curated_ontology": 260,
-      "fallback": 15,
-      "keyword_rules": 433,
+      "fallback": 12,
+      "keyword_rules": 422,
       "legacy_and_keywords": 97,
       "legacy_category": 122
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 52,
-    "audit_event_count": 52
+    "low_confidence_event_count": 49,
+    "audit_event_count": 49
   },
-  "normalized_event_count": 935,
+  "normalized_event_count": 921,
   "occurrence_dedup_policy": "canonical-occurrence.v1",
   "skipped_sources": 2,
   "degraded_sources": 0
