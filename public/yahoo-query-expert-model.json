@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_type": "evidence_gated_query_experts",
-  "generated_at": "2026-11-30T01:18:27Z",
+  "generated_at": "2026-12-07T01:11:17Z",
   "status": "ready",
   "fail_closed": true,
   "thresholds": {
@@ -11,362 +11,340 @@
     "minimum_ensemble_coverage": 0.9
   },
   "training_rows": 5000,
-  "accepted_universe_count": 150,
-  "promoted_expert_count": 20,
-  "ensemble_positive_coverage": 0.92,
+  "accepted_universe_count": 144,
+  "promoted_expert_count": 17,
+  "ensemble_positive_coverage": 0.972222,
   "recommended_query_keys": [
-    "ablation-event_announcement_access",
     "base-001",
-    "core-007-ライブイベント",
-    "ablation-business_open_access",
-    "core-003-開催決定",
-    "core-010-説明会",
-    "access-008-group-instance",
-    "base-002",
-    "access-001-group-instance",
+    "activities-018-ワ-ルドツア",
+    "ablation-participation_method_access",
+    "core-000-イベント告知",
     "access-014-group-public",
-    "base-004",
-    "ablation-ac_no_access",
-    "access-002-group-インスタンス",
-    "communities-011-同期会",
-    "ablation-bc_no_announcement",
-    "activities-000-djイベント",
-    "venues-001-cafe-open",
+    "base-002",
     "venues-005-club-open",
+    "base-004",
+    "venues-001-cafe-open",
+    "communities-011-同期会",
+    "venues-003-bar-open",
+    "recruitment-000-キャスト募集",
     "activities-030-vrc世界旅行",
-    "base-000"
+    "ablation-ac_no_access",
+    "base-000",
+    "ablation-bc_no_announcement",
+    "core-005-交流会"
   ],
   "experts": [
     {
-      "query_key": "ablation-event_announcement_access",
-      "support": 26,
-      "accepted": 26,
-      "rejected": 0,
-      "precision": 1.0,
-      "wilson_precision_lower_95": 0.871271,
-      "positive_coverage": 0.173333,
-      "tier": "precision",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "accepted": 26
-      }
-    },
-    {
       "query_key": "base-001",
-      "support": 48,
+      "support": 45,
       "accepted": 33,
-      "rejected": 15,
-      "precision": 0.6875,
-      "wilson_precision_lower_95": 0.546669,
-      "positive_coverage": 0.22,
+      "rejected": 12,
+      "precision": 0.733333,
+      "wilson_precision_lower_95": 0.589612,
+      "positive_coverage": 0.229167,
       "tier": "precision",
       "eligible": true,
       "top_rejection_reasons": {
         "accepted": 33,
-        "missing_datetime": 12,
+        "missing_datetime": 10,
         "past_event": 1,
-        "too_far_future_now": 1,
-        "giveaway_only": 1
+        "too_far_future_now": 1
       }
     },
     {
-      "query_key": "core-007-ライブイベント",
-      "support": 40,
+      "query_key": "activities-018-ワ-ルドツア",
+      "support": 21,
+      "accepted": 11,
+      "rejected": 10,
+      "precision": 0.52381,
+      "wilson_precision_lower_95": 0.323695,
+      "positive_coverage": 0.076389,
+      "tier": "precision",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "accepted": 11,
+        "missing_datetime": 10
+      }
+    },
+    {
+      "query_key": "ablation-participation_method_access",
+      "support": 56,
       "accepted": 24,
-      "rejected": 16,
-      "precision": 0.6,
-      "wilson_precision_lower_95": 0.445959,
-      "positive_coverage": 0.16,
+      "rejected": 32,
+      "precision": 0.428571,
+      "wilson_precision_lower_95": 0.30769,
+      "positive_coverage": 0.166667,
       "tier": "precision",
       "eligible": true,
       "top_rejection_reasons": {
         "accepted": 24,
-        "missing_datetime": 16
+        "missing_datetime": 17,
+        "missing_event_marker": 15
       }
     },
     {
-      "query_key": "ablation-business_open_access",
+      "query_key": "core-000-イベント告知",
       "support": 20,
-      "accepted": 12,
-      "rejected": 8,
-      "precision": 0.6,
-      "wilson_precision_lower_95": 0.386582,
-      "positive_coverage": 0.08,
+      "accepted": 9,
+      "rejected": 11,
+      "precision": 0.45,
+      "wilson_precision_lower_95": 0.258198,
+      "positive_coverage": 0.0625,
       "tier": "precision",
       "eligible": true,
       "top_rejection_reasons": {
-        "accepted": 12,
-        "missing_datetime": 7,
-        "too_far_future_now": 1
+        "missing_datetime": 11,
+        "accepted": 9
       }
     },
     {
-      "query_key": "core-003-開催決定",
-      "support": 41,
-      "accepted": 14,
-      "rejected": 27,
-      "precision": 0.341463,
-      "wilson_precision_lower_95": 0.215588,
-      "positive_coverage": 0.093333,
+      "query_key": "access-014-group-public",
+      "support": 110,
+      "accepted": 35,
+      "rejected": 75,
+      "precision": 0.318182,
+      "wilson_precision_lower_95": 0.238538,
+      "positive_coverage": 0.243056,
       "tier": "precision",
       "eligible": true,
       "top_rejection_reasons": {
-        "missing_datetime": 27,
-        "accepted": 14
-      }
-    },
-    {
-      "query_key": "core-010-説明会",
-      "support": 40,
-      "accepted": 12,
-      "rejected": 28,
-      "precision": 0.3,
-      "wilson_precision_lower_95": 0.180748,
-      "positive_coverage": 0.08,
-      "tier": "precision",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 28,
-        "accepted": 12
-      }
-    },
-    {
-      "query_key": "access-008-group-instance",
-      "support": 88,
-      "accepted": 22,
-      "rejected": 66,
-      "precision": 0.25,
-      "wilson_precision_lower_95": 0.171283,
-      "positive_coverage": 0.146667,
-      "tier": "precision",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 41,
-        "accepted": 22,
+        "missing_datetime": 49,
+        "accepted": 35,
         "missing_event_marker": 21,
-        "giveaway_only": 2,
-        "too_far_future_now": 1
-      }
-    },
-    {
-      "query_key": "base-002",
-      "support": 199,
-      "accepted": 44,
-      "rejected": 155,
-      "precision": 0.221106,
-      "wilson_precision_lower_95": 0.169034,
-      "positive_coverage": 0.293333,
-      "tier": "precision",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 99,
-        "missing_event_marker": 49,
-        "accepted": 44,
-        "too_far_future_now": 3,
-        "product_only": 2
-      }
-    },
-    {
-      "query_key": "access-001-group-instance",
-      "support": 97,
-      "accepted": 23,
-      "rejected": 74,
-      "precision": 0.237113,
-      "wilson_precision_lower_95": 0.163515,
-      "positive_coverage": 0.153333,
-      "tier": "precision",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 44,
-        "missing_event_marker": 25,
-        "accepted": 23,
         "giveaway_only": 3,
         "too_far_future_now": 1
       }
     },
     {
-      "query_key": "access-014-group-public",
-      "support": 115,
-      "accepted": 21,
-      "rejected": 94,
-      "precision": 0.182609,
-      "wilson_precision_lower_95": 0.122654,
-      "positive_coverage": 0.14,
-      "tier": "balanced",
+      "query_key": "base-002",
+      "support": 208,
+      "accepted": 56,
+      "rejected": 152,
+      "precision": 0.269231,
+      "wilson_precision_lower_95": 0.213539,
+      "positive_coverage": 0.388889,
+      "tier": "precision",
       "eligible": true,
       "top_rejection_reasons": {
-        "missing_datetime": 57,
-        "missing_event_marker": 30,
-        "accepted": 21,
-        "giveaway_only": 4,
-        "product_only": 2
-      }
-    },
-    {
-      "query_key": "base-004",
-      "support": 29,
-      "accepted": 7,
-      "rejected": 22,
-      "precision": 0.241379,
-      "wilson_precision_lower_95": 0.122184,
-      "positive_coverage": 0.046667,
-      "tier": "balanced",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 22,
-        "accepted": 7
-      }
-    },
-    {
-      "query_key": "ablation-ac_no_access",
-      "support": 283,
-      "accepted": 44,
-      "rejected": 239,
-      "precision": 0.155477,
-      "wilson_precision_lower_95": 0.117904,
-      "positive_coverage": 0.293333,
-      "tier": "balanced",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 214,
-        "accepted": 44,
-        "missing_event_marker": 12,
-        "giveaway_only": 9,
-        "product_only": 2
-      }
-    },
-    {
-      "query_key": "access-002-group-インスタンス",
-      "support": 20,
-      "accepted": 5,
-      "rejected": 15,
-      "precision": 0.25,
-      "wilson_precision_lower_95": 0.111862,
-      "positive_coverage": 0.033333,
-      "tier": "balanced",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 8,
-        "accepted": 5,
-        "missing_event_marker": 5,
-        "giveaway_only": 2
-      }
-    },
-    {
-      "query_key": "communities-011-同期会",
-      "support": 43,
-      "accepted": 8,
-      "rejected": 35,
-      "precision": 0.186047,
-      "wilson_precision_lower_95": 0.097418,
-      "positive_coverage": 0.053333,
-      "tier": "balanced",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 30,
-        "accepted": 8,
-        "missing_event_marker": 5
-      }
-    },
-    {
-      "query_key": "ablation-bc_no_announcement",
-      "support": 288,
-      "accepted": 37,
-      "rejected": 251,
-      "precision": 0.128472,
-      "wilson_precision_lower_95": 0.094662,
-      "positive_coverage": 0.246667,
-      "tier": "balanced",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 186,
-        "missing_event_marker": 52,
-        "accepted": 37,
-        "giveaway_only": 10,
-        "past_event": 1
-      }
-    },
-    {
-      "query_key": "activities-000-djイベント",
-      "support": 27,
-      "accepted": 4,
-      "rejected": 23,
-      "precision": 0.148148,
-      "wilson_precision_lower_95": 0.059159,
-      "positive_coverage": 0.026667,
-      "tier": "recall",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 23,
-        "accepted": 4
-      }
-    },
-    {
-      "query_key": "venues-001-cafe-open",
-      "support": 84,
-      "accepted": 9,
-      "rejected": 75,
-      "precision": 0.107143,
-      "wilson_precision_lower_95": 0.0574,
-      "positive_coverage": 0.06,
-      "tier": "recall",
-      "eligible": true,
-      "top_rejection_reasons": {
-        "missing_datetime": 59,
-        "missing_event_marker": 11,
-        "accepted": 9,
-        "product_only": 4,
-        "too_far_future_now": 1
+        "missing_datetime": 105,
+        "accepted": 56,
+        "missing_event_marker": 41,
+        "too_far_future_now": 4,
+        "giveaway_only": 1
       }
     },
     {
       "query_key": "venues-005-club-open",
-      "support": 72,
-      "accepted": 8,
-      "rejected": 64,
-      "precision": 0.111111,
-      "wilson_precision_lower_95": 0.057388,
-      "positive_coverage": 0.053333,
-      "tier": "recall",
+      "support": 76,
+      "accepted": 23,
+      "rejected": 53,
+      "precision": 0.302632,
+      "wilson_precision_lower_95": 0.210913,
+      "positive_coverage": 0.159722,
+      "tier": "precision",
       "eligible": true,
       "top_rejection_reasons": {
-        "missing_datetime": 53,
-        "missing_event_marker": 10,
-        "accepted": 8,
+        "missing_datetime": 38,
+        "accepted": 23,
+        "missing_event_marker": 13,
+        "giveaway_only": 1,
         "product_only": 1
       }
     },
     {
-      "query_key": "activities-030-vrc世界旅行",
-      "support": 20,
-      "accepted": 3,
-      "rejected": 17,
-      "precision": 0.15,
-      "wilson_precision_lower_95": 0.052369,
-      "positive_coverage": 0.02,
+      "query_key": "base-004",
+      "support": 34,
+      "accepted": 11,
+      "rejected": 23,
+      "precision": 0.323529,
+      "wilson_precision_lower_95": 0.191316,
+      "positive_coverage": 0.076389,
+      "tier": "precision",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 23,
+        "accepted": 11
+      }
+    },
+    {
+      "query_key": "venues-001-cafe-open",
+      "support": 87,
+      "accepted": 16,
+      "rejected": 71,
+      "precision": 0.183908,
+      "wilson_precision_lower_95": 0.116495,
+      "positive_coverage": 0.111111,
+      "tier": "balanced",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 51,
+        "accepted": 16,
+        "missing_event_marker": 14,
+        "product_only": 4,
+        "giveaway_only": 1
+      }
+    },
+    {
+      "query_key": "communities-011-同期会",
+      "support": 51,
+      "accepted": 9,
+      "rejected": 42,
+      "precision": 0.176471,
+      "wilson_precision_lower_95": 0.095724,
+      "positive_coverage": 0.0625,
+      "tier": "balanced",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 37,
+        "accepted": 9,
+        "missing_event_marker": 5
+      }
+    },
+    {
+      "query_key": "venues-003-bar-open",
+      "support": 108,
+      "accepted": 16,
+      "rejected": 92,
+      "precision": 0.148148,
+      "wilson_precision_lower_95": 0.093295,
+      "positive_coverage": 0.111111,
+      "tier": "balanced",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 76,
+        "accepted": 16,
+        "missing_event_marker": 12,
+        "product_only": 3,
+        "too_far_future_now": 1
+      }
+    },
+    {
+      "query_key": "recruitment-000-キャスト募集",
+      "support": 37,
+      "accepted": 6,
+      "rejected": 31,
+      "precision": 0.162162,
+      "wilson_precision_lower_95": 0.076512,
+      "positive_coverage": 0.041667,
       "tier": "recall",
       "eligible": true,
       "top_rejection_reasons": {
-        "missing_datetime": 17,
-        "accepted": 3
+        "missing_datetime": 31,
+        "accepted": 6
+      }
+    },
+    {
+      "query_key": "activities-030-vrc世界旅行",
+      "support": 22,
+      "accepted": 4,
+      "rejected": 18,
+      "precision": 0.181818,
+      "wilson_precision_lower_95": 0.073069,
+      "positive_coverage": 0.027778,
+      "tier": "recall",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 18,
+        "accepted": 4
+      }
+    },
+    {
+      "query_key": "ablation-ac_no_access",
+      "support": 171,
+      "accepted": 18,
+      "rejected": 153,
+      "precision": 0.105263,
+      "wilson_precision_lower_95": 0.067627,
+      "positive_coverage": 0.125,
+      "tier": "recall",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 132,
+        "accepted": 18,
+        "giveaway_only": 9,
+        "missing_event_marker": 9,
+        "past_event": 1
       }
     },
     {
       "query_key": "base-000",
-      "support": 802,
-      "accepted": 54,
-      "rejected": 748,
-      "precision": 0.067332,
-      "wilson_precision_lower_95": 0.05197,
-      "positive_coverage": 0.36,
+      "support": 761,
+      "accepted": 53,
+      "rejected": 708,
+      "precision": 0.069645,
+      "wilson_precision_lower_95": 0.053638,
+      "positive_coverage": 0.368056,
       "tier": "recall",
       "eligible": true,
       "top_rejection_reasons": {
-        "missing_datetime": 635,
-        "missing_event_marker": 80,
-        "accepted": 54,
-        "giveaway_only": 21,
-        "product_only": 9
+        "missing_datetime": 593,
+        "missing_event_marker": 81,
+        "accepted": 53,
+        "giveaway_only": 24,
+        "product_only": 7
+      }
+    },
+    {
+      "query_key": "ablation-bc_no_announcement",
+      "support": 341,
+      "accepted": 26,
+      "rejected": 315,
+      "precision": 0.076246,
+      "wilson_precision_lower_95": 0.052561,
+      "positive_coverage": 0.180556,
+      "tier": "recall",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 239,
+        "missing_event_marker": 60,
+        "accepted": 26,
+        "giveaway_only": 12,
+        "too_far_future_now": 2
+      }
+    },
+    {
+      "query_key": "core-005-交流会",
+      "support": 42,
+      "accepted": 5,
+      "rejected": 37,
+      "precision": 0.119048,
+      "wilson_precision_lower_95": 0.051938,
+      "positive_coverage": 0.034722,
+      "tier": "recall",
+      "eligible": true,
+      "top_rejection_reasons": {
+        "missing_datetime": 37,
+        "accepted": 5
+      }
+    },
+    {
+      "query_key": "ablation-event_announcement_access",
+      "support": 9,
+      "accepted": 9,
+      "rejected": 0,
+      "precision": 1.0,
+      "wilson_precision_lower_95": 0.700855,
+      "positive_coverage": 0.0625,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "accepted": 9
+      }
+    },
+    {
+      "query_key": "ablation-business_open_access",
+      "support": 19,
+      "accepted": 11,
+      "rejected": 8,
+      "precision": 0.578947,
+      "wilson_precision_lower_95": 0.362759,
+      "positive_coverage": 0.076389,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "accepted": 11,
+        "missing_datetime": 7,
+        "too_far_future_now": 1
       }
     },
     {
@@ -376,7 +354,7 @@
       "rejected": 0,
       "precision": 1.0,
       "wilson_precision_lower_95": 0.34238,
-      "positive_coverage": 0.013333,
+      "positive_coverage": 0.013889,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
@@ -384,33 +362,17 @@
       }
     },
     {
-      "query_key": "communities-007-講演会",
-      "support": 4,
-      "accepted": 3,
-      "rejected": 1,
-      "precision": 0.75,
-      "wilson_precision_lower_95": 0.300642,
-      "positive_coverage": 0.02,
+      "query_key": "communities-020-個人開発集会",
+      "support": 1,
+      "accepted": 1,
+      "rejected": 0,
+      "precision": 1.0,
+      "wilson_precision_lower_95": 0.206549,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "accepted": 3,
-        "missing_datetime": 1
-      }
-    },
-    {
-      "query_key": "core-000-イベント告知",
-      "support": 19,
-      "accepted": 8,
-      "rejected": 11,
-      "precision": 0.421053,
-      "wilson_precision_lower_95": 0.231419,
-      "positive_coverage": 0.053333,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 11,
-        "accepted": 8
+        "accepted": 1
       }
     },
     {
@@ -420,7 +382,7 @@
       "rejected": 0,
       "precision": 1.0,
       "wilson_precision_lower_95": 0.206549,
-      "positive_coverage": 0.006667,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
@@ -428,13 +390,28 @@
       }
     },
     {
-      "query_key": "communities-006-勉強会",
+      "query_key": "activities-031-vrc世界旅行ex",
+      "support": 9,
+      "accepted": 4,
+      "rejected": 5,
+      "precision": 0.444444,
+      "wilson_precision_lower_95": 0.188779,
+      "positive_coverage": 0.027778,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 5,
+        "accepted": 4
+      }
+    },
+    {
+      "query_key": "venues-009-ホストイベント",
       "support": 7,
       "accepted": 3,
       "rejected": 4,
       "precision": 0.428571,
       "wilson_precision_lower_95": 0.15822,
-      "positive_coverage": 0.02,
+      "positive_coverage": 0.020833,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
@@ -443,435 +420,505 @@
       }
     },
     {
-      "query_key": "activities-031-vrc世界旅行ex",
-      "support": 8,
+      "query_key": "access-002-group-インスタンス",
+      "support": 14,
       "accepted": 3,
-      "rejected": 5,
-      "precision": 0.375,
-      "wilson_precision_lower_95": 0.136844,
-      "positive_coverage": 0.02,
+      "rejected": 11,
+      "precision": 0.214286,
+      "wilson_precision_lower_95": 0.075714,
+      "positive_coverage": 0.020833,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 5,
-        "accepted": 3
-      }
-    },
-    {
-      "query_key": "communities-008-セミナ",
-      "support": 5,
-      "accepted": 2,
-      "rejected": 3,
-      "precision": 0.4,
-      "wilson_precision_lower_95": 0.117621,
-      "positive_coverage": 0.013333,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 3,
-        "accepted": 2
-      }
-    },
-    {
-      "query_key": "activities-018-ワ-ルドツア",
-      "support": 9,
-      "accepted": 2,
-      "rejected": 7,
-      "precision": 0.222222,
-      "wilson_precision_lower_95": 0.063225,
-      "positive_coverage": 0.013333,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 7,
-        "accepted": 2
-      }
-    },
-    {
-      "query_key": "recruitment-007-公募",
-      "support": 3,
-      "accepted": 1,
-      "rejected": 2,
-      "precision": 0.333333,
-      "wilson_precision_lower_95": 0.061492,
-      "positive_coverage": 0.006667,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 2,
-        "accepted": 1
-      }
-    },
-    {
-      "query_key": "venues-003-bar-open",
-      "support": 120,
-      "accepted": 9,
-      "rejected": 111,
-      "precision": 0.075,
-      "wilson_precision_lower_95": 0.039957,
-      "positive_coverage": 0.06,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 93,
-        "missing_event_marker": 13,
-        "accepted": 9,
-        "product_only": 4,
-        "too_far_future_now": 1
-      }
-    },
-    {
-      "query_key": "core-009-オ-プン",
-      "support": 194,
-      "accepted": 13,
-      "rejected": 181,
-      "precision": 0.06701,
-      "wilson_precision_lower_95": 0.039576,
-      "positive_coverage": 0.086667,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 164,
-        "accepted": 13,
-        "giveaway_only": 9,
-        "missing_event_marker": 5,
-        "product_only": 2
-      }
-    },
-    {
-      "query_key": "commerce_noise-013-フォロ-rp",
-      "support": 27,
-      "accepted": 3,
-      "rejected": 24,
-      "precision": 0.111111,
-      "wilson_precision_lower_95": 0.03852,
-      "positive_coverage": 0.02,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "giveaway_only": 15,
-        "missing_datetime": 9,
-        "accepted": 3
-      }
-    },
-    {
-      "query_key": "ablation-participation_method_access",
-      "support": 33,
-      "accepted": 3,
-      "rejected": 30,
-      "precision": 0.090909,
-      "wilson_precision_lower_95": 0.031404,
-      "positive_coverage": 0.02,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_event_marker": 17,
-        "missing_datetime": 13,
-        "accepted": 3
-      }
-    },
-    {
-      "query_key": "access-009-グル-プインスタンス",
-      "support": 35,
-      "accepted": 3,
-      "rejected": 32,
-      "precision": 0.085714,
-      "wilson_precision_lower_95": 0.029582,
-      "positive_coverage": 0.02,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 19,
-        "missing_event_marker": 12,
+        "missing_datetime": 6,
+        "missing_event_marker": 4,
         "accepted": 3,
         "giveaway_only": 1
       }
     },
     {
-      "query_key": "temporal_audit-014-22時",
-      "support": 211,
-      "accepted": 10,
-      "rejected": 201,
-      "precision": 0.047393,
-      "wilson_precision_lower_95": 0.025944,
-      "positive_coverage": 0.066667,
+      "query_key": "access-013-インスタンスオ-プン",
+      "support": 10,
+      "accepted": 2,
+      "rejected": 8,
+      "precision": 0.2,
+      "wilson_precision_lower_95": 0.056682,
+      "positive_coverage": 0.013889,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 98,
-        "missing_event_marker": 87,
-        "accepted": 10,
-        "giveaway_only": 7,
-        "missing_participation_method": 5
+        "missing_datetime": 8,
+        "accepted": 2
+      }
+    },
+    {
+      "query_key": "core-010-説明会",
+      "support": 10,
+      "accepted": 2,
+      "rejected": 8,
+      "precision": 0.2,
+      "wilson_precision_lower_95": 0.056682,
+      "positive_coverage": 0.013889,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 8,
+        "accepted": 2
+      }
+    },
+    {
+      "query_key": "access-008-group-instance",
+      "support": 85,
+      "accepted": 8,
+      "rejected": 77,
+      "precision": 0.094118,
+      "wilson_precision_lower_95": 0.048465,
+      "positive_coverage": 0.055556,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 51,
+        "missing_event_marker": 23,
+        "accepted": 8,
+        "too_far_future_now": 1,
+        "product_only": 1
+      }
+    },
+    {
+      "query_key": "access-007-request-invite",
+      "support": 4,
+      "accepted": 1,
+      "rejected": 3,
+      "precision": 0.25,
+      "wilson_precision_lower_95": 0.045587,
+      "positive_coverage": 0.006944,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 3,
+        "accepted": 1
+      }
+    },
+    {
+      "query_key": "access-001-group-instance",
+      "support": 92,
+      "accepted": 8,
+      "rejected": 84,
+      "precision": 0.086957,
+      "wilson_precision_lower_95": 0.044721,
+      "positive_coverage": 0.055556,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 54,
+        "missing_event_marker": 26,
+        "accepted": 8,
+        "giveaway_only": 2,
+        "too_far_future_now": 1
+      }
+    },
+    {
+      "query_key": "activities-000-djイベント",
+      "support": 14,
+      "accepted": 2,
+      "rejected": 12,
+      "precision": 0.142857,
+      "wilson_precision_lower_95": 0.040094,
+      "positive_coverage": 0.013889,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 12,
+        "accepted": 2
+      }
+    },
+    {
+      "query_key": "core-003-開催決定",
+      "support": 14,
+      "accepted": 2,
+      "rejected": 12,
+      "precision": 0.142857,
+      "wilson_precision_lower_95": 0.040094,
+      "positive_coverage": 0.013889,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 12,
+        "accepted": 2
+      }
+    },
+    {
+      "query_key": "recruitment-007-公募",
+      "support": 5,
+      "accepted": 1,
+      "rejected": 4,
+      "precision": 0.2,
+      "wilson_precision_lower_95": 0.036224,
+      "positive_coverage": 0.006944,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 4,
+        "accepted": 1
+      }
+    },
+    {
+      "query_key": "peer-8aaa0b7a4534",
+      "support": 132,
+      "accepted": 8,
+      "rejected": 124,
+      "precision": 0.060606,
+      "wilson_precision_lower_95": 0.031027,
+      "positive_coverage": 0.055556,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 78,
+        "missing_event_marker": 27,
+        "giveaway_only": 10,
+        "accepted": 8,
+        "product_only": 8
       }
     },
     {
       "query_key": "base-003",
-      "support": 7,
+      "support": 6,
       "accepted": 1,
-      "rejected": 6,
-      "precision": 0.142857,
-      "wilson_precision_lower_95": 0.02568,
-      "positive_coverage": 0.006667,
+      "rejected": 5,
+      "precision": 0.166667,
+      "wilson_precision_lower_95": 0.030053,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 5,
+        "missing_datetime": 4,
         "product_only": 1,
         "accepted": 1
       }
     },
     {
       "query_key": "temporal_audit-000-本日",
-      "support": 328,
-      "accepted": 12,
-      "rejected": 316,
-      "precision": 0.036585,
-      "wilson_precision_lower_95": 0.02105,
-      "positive_coverage": 0.08,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 243,
-        "missing_event_marker": 61,
-        "accepted": 12,
-        "product_only": 6,
-        "giveaway_only": 5
-      }
-    },
-    {
-      "query_key": "temporal_audit-013-21時",
-      "support": 260,
+      "support": 241,
       "accepted": 8,
-      "rejected": 252,
-      "precision": 0.030769,
-      "wilson_precision_lower_95": 0.015672,
-      "positive_coverage": 0.053333,
+      "rejected": 233,
+      "precision": 0.033195,
+      "wilson_precision_lower_95": 0.016915,
+      "positive_coverage": 0.055556,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 117,
-        "missing_event_marker": 115,
+        "missing_datetime": 177,
+        "missing_event_marker": 41,
         "accepted": 8,
-        "product_only": 8,
-        "missing_participation_method": 6
+        "giveaway_only": 7,
+        "product_only": 6
       }
     },
     {
-      "query_key": "core-005-交流会",
-      "support": 37,
-      "accepted": 2,
-      "rejected": 35,
-      "precision": 0.054054,
-      "wilson_precision_lower_95": 0.014951,
-      "positive_coverage": 0.013333,
+      "query_key": "activities-015-撮影会",
+      "support": 14,
+      "accepted": 1,
+      "rejected": 13,
+      "precision": 0.071429,
+      "wilson_precision_lower_95": 0.012722,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 35,
-        "accepted": 2
+        "missing_datetime": 13,
+        "accepted": 1
       }
     },
     {
-      "query_key": "access-004-リクイン",
-      "support": 73,
-      "accepted": 3,
-      "rejected": 70,
-      "precision": 0.041096,
-      "wilson_precision_lower_95": 0.014074,
-      "positive_coverage": 0.02,
+      "query_key": "core-004-集会",
+      "support": 127,
+      "accepted": 4,
+      "rejected": 123,
+      "precision": 0.031496,
+      "wilson_precision_lower_95": 0.012315,
+      "positive_coverage": 0.027778,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 60,
-        "missing_event_marker": 9,
-        "accepted": 3,
+        "missing_datetime": 121,
+        "accepted": 4,
+        "missing_participation_method": 1,
         "too_far_future_now": 1
       }
     },
     {
+      "query_key": "core-009-オ-プン",
+      "support": 163,
+      "accepted": 4,
+      "rejected": 159,
+      "precision": 0.02454,
+      "wilson_precision_lower_95": 0.009584,
+      "positive_coverage": 0.027778,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 142,
+        "giveaway_only": 11,
+        "accepted": 4,
+        "product_only": 3,
+        "missing_event_marker": 2
+      }
+    },
+    {
       "query_key": "core-008-開場",
-      "support": 26,
+      "support": 23,
       "accepted": 1,
-      "rejected": 25,
-      "precision": 0.038462,
-      "wilson_precision_lower_95": 0.006822,
-      "positive_coverage": 0.006667,
+      "rejected": 22,
+      "precision": 0.043478,
+      "wilson_precision_lower_95": 0.007717,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
         "missing_datetime": 17,
-        "missing_event_marker": 4,
-        "product_only": 2,
+        "missing_event_marker": 2,
+        "accepted": 1,
+        "giveaway_only": 1,
+        "too_far_future_now": 1
+      }
+    },
+    {
+      "query_key": "temporal_audit-014-22時",
+      "support": 134,
+      "accepted": 3,
+      "rejected": 131,
+      "precision": 0.022388,
+      "wilson_precision_lower_95": 0.007643,
+      "positive_coverage": 0.020833,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 76,
+        "missing_event_marker": 47,
+        "giveaway_only": 4,
+        "accepted": 3,
+        "missing_participation_method": 2
+      }
+    },
+    {
+      "query_key": "access-009-グル-プインスタンス",
+      "support": 28,
+      "accepted": 1,
+      "rejected": 27,
+      "precision": 0.035714,
+      "wilson_precision_lower_95": 0.006333,
+      "positive_coverage": 0.006944,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 16,
+        "missing_event_marker": 10,
         "accepted": 1,
         "giveaway_only": 1
       }
     },
     {
       "query_key": "temporal_audit-004-今週",
-      "support": 92,
-      "accepted": 2,
-      "rejected": 90,
-      "precision": 0.021739,
-      "wilson_precision_lower_95": 0.005982,
-      "positive_coverage": 0.013333,
+      "support": 177,
+      "accepted": 3,
+      "rejected": 174,
+      "precision": 0.016949,
+      "wilson_precision_lower_95": 0.005781,
+      "positive_coverage": 0.020833,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 84,
-        "missing_event_marker": 5,
-        "accepted": 2,
-        "giveaway_only": 1
-      }
-    },
-    {
-      "query_key": "peer-8aaa0b7a4534",
-      "support": 94,
-      "accepted": 2,
-      "rejected": 92,
-      "precision": 0.021277,
-      "wilson_precision_lower_95": 0.005854,
-      "positive_coverage": 0.013333,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 57,
-        "missing_event_marker": 20,
-        "giveaway_only": 8,
-        "product_only": 6,
-        "accepted": 2
+        "missing_datetime": 161,
+        "missing_event_marker": 11,
+        "accepted": 3,
+        "giveaway_only": 2
       }
     },
     {
       "query_key": "access-011-フレンド申請",
-      "support": 33,
+      "support": 31,
       "accepted": 1,
-      "rejected": 32,
-      "precision": 0.030303,
-      "wilson_precision_lower_95": 0.005369,
-      "positive_coverage": 0.006667,
+      "rejected": 30,
+      "precision": 0.032258,
+      "wilson_precision_lower_95": 0.005717,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 30,
+        "missing_datetime": 28,
         "missing_event_marker": 2,
         "accepted": 1
       }
     },
     {
-      "query_key": "temporal_audit-003-今夜",
-      "support": 114,
-      "accepted": 2,
-      "rejected": 112,
-      "precision": 0.017544,
-      "wilson_precision_lower_95": 0.004824,
-      "positive_coverage": 0.013333,
+      "query_key": "temporal_audit-006-月曜日",
+      "support": 40,
+      "accepted": 1,
+      "rejected": 39,
+      "precision": 0.025,
+      "wilson_precision_lower_95": 0.004427,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 98,
-        "missing_event_marker": 12,
-        "accepted": 2,
-        "product_only": 2
+        "missing_datetime": 33,
+        "missing_event_marker": 5,
+        "accepted": 1,
+        "product_only": 1
+      }
+    },
+    {
+      "query_key": "temporal_audit-002-明日",
+      "support": 238,
+      "accepted": 3,
+      "rejected": 235,
+      "precision": 0.012605,
+      "wilson_precision_lower_95": 0.004296,
+      "positive_coverage": 0.020833,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 199,
+        "missing_event_marker": 28,
+        "giveaway_only": 4,
+        "product_only": 4,
+        "accepted": 3
+      }
+    },
+    {
+      "query_key": "access-004-リクイン",
+      "support": 64,
+      "accepted": 1,
+      "rejected": 63,
+      "precision": 0.015625,
+      "wilson_precision_lower_95": 0.002764,
+      "positive_coverage": 0.006944,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 53,
+        "missing_event_marker": 9,
+        "accepted": 1,
+        "too_far_future_now": 1
+      }
+    },
+    {
+      "query_key": "temporal_audit-008-水曜日",
+      "support": 67,
+      "accepted": 1,
+      "rejected": 66,
+      "precision": 0.014925,
+      "wilson_precision_lower_95": 0.00264,
+      "positive_coverage": 0.006944,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 59,
+        "missing_event_marker": 6,
+        "accepted": 1,
+        "product_only": 1
       }
     },
     {
       "query_key": "temporal_audit-015-23時",
-      "support": 114,
-      "accepted": 2,
-      "rejected": 112,
-      "precision": 0.017544,
-      "wilson_precision_lower_95": 0.004824,
-      "positive_coverage": 0.013333,
+      "support": 78,
+      "accepted": 1,
+      "rejected": 77,
+      "precision": 0.012821,
+      "wilson_precision_lower_95": 0.002267,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 61,
-        "missing_event_marker": 45,
-        "giveaway_only": 4,
+        "missing_datetime": 42,
+        "missing_event_marker": 32,
+        "giveaway_only": 2,
+        "accepted": 1,
+        "missing_participation_method": 1
+      }
+    },
+    {
+      "query_key": "temporal_audit-001-今日",
+      "support": 248,
+      "accepted": 2,
+      "rejected": 246,
+      "precision": 0.008065,
+      "wilson_precision_lower_95": 0.002214,
+      "positive_coverage": 0.013889,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 224,
+        "missing_event_marker": 17,
+        "giveaway_only": 3,
         "accepted": 2,
         "missing_participation_method": 1
       }
     },
     {
-      "query_key": "core-004-集会",
-      "support": 132,
-      "accepted": 2,
-      "rejected": 130,
-      "precision": 0.015152,
-      "wilson_precision_lower_95": 0.004165,
-      "positive_coverage": 0.013333,
+      "query_key": "temporal_audit-003-今夜",
+      "support": 181,
+      "accepted": 1,
+      "rejected": 180,
+      "precision": 0.005525,
+      "wilson_precision_lower_95": 0.000976,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 129,
-        "accepted": 2,
-        "too_far_future_now": 1
+        "missing_datetime": 161,
+        "missing_event_marker": 16,
+        "giveaway_only": 2,
+        "accepted": 1,
+        "product_only": 1
       }
     },
     {
-      "query_key": "commerce_noise-005-商品",
-      "support": 76,
+      "query_key": "commerce_noise-007-アバタ",
+      "support": 340,
       "accepted": 1,
-      "rejected": 75,
-      "precision": 0.013158,
-      "wilson_precision_lower_95": 0.002326,
-      "positive_coverage": 0.006667,
+      "rejected": 339,
+      "precision": 0.002941,
+      "wilson_precision_lower_95": 0.000519,
+      "positive_coverage": 0.006944,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 57,
-        "giveaway_only": 12,
-        "product_only": 6,
+        "missing_datetime": 297,
+        "giveaway_only": 24,
+        "product_only": 18,
         "accepted": 1
       }
     },
     {
       "query_key": "ablation-c_only",
-      "support": 193,
-      "accepted": 1,
-      "rejected": 192,
-      "precision": 0.005181,
-      "wilson_precision_lower_95": 0.000915,
-      "positive_coverage": 0.006667,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 157,
-        "giveaway_only": 22,
-        "missing_event_marker": 11,
-        "product_only": 2,
-        "accepted": 1
-      }
-    },
-    {
-      "query_key": "commerce_noise-008-プレゼント",
-      "support": 228,
-      "accepted": 1,
-      "rejected": 227,
-      "precision": 0.004386,
-      "wilson_precision_lower_95": 0.000775,
-      "positive_coverage": 0.006667,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "giveaway_only": 126,
-        "missing_datetime": 101,
-        "accepted": 1
-      }
-    },
-    {
-      "query_key": "access-003-ジョイン",
-      "support": 3,
+      "support": 222,
       "accepted": 0,
-      "rejected": 3,
+      "rejected": 222,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 2,
+        "missing_datetime": 186,
+        "giveaway_only": 22,
+        "missing_event_marker": 11,
+        "product_only": 3
+      }
+    },
+    {
+      "query_key": "access-003-ジョイン",
+      "support": 4,
+      "accepted": 0,
+      "rejected": 4,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 3,
         "too_far_future_now": 1
       }
     },
@@ -890,61 +937,31 @@
       }
     },
     {
-      "query_key": "access-007-request-invite",
-      "support": 3,
-      "accepted": 0,
-      "rejected": 3,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 3
-      }
-    },
-    {
       "query_key": "access-010-フレンドインスタンス",
-      "support": 4,
+      "support": 2,
       "accepted": 0,
-      "rejected": 4,
+      "rejected": 2,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 2,
-        "giveaway_only": 2
+        "missing_datetime": 2
       }
     },
     {
       "query_key": "access-012-フレリク",
-      "support": 1,
+      "support": 2,
       "accepted": 0,
-      "rejected": 1,
+      "rejected": 2,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 1
-      }
-    },
-    {
-      "query_key": "access-013-インスタンスオ-プン",
-      "support": 9,
-      "accepted": 0,
-      "rejected": 9,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 8,
-        "missing_event_marker": 1
+        "missing_datetime": 2
       }
     },
     {
@@ -963,20 +980,20 @@
     },
     {
       "query_key": "activities-002-ダンスイベント",
-      "support": 4,
+      "support": 3,
       "accepted": 0,
-      "rejected": 4,
+      "rejected": 3,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 4
+        "missing_datetime": 3
       }
     },
     {
-      "query_key": "activities-003-演奏会",
+      "query_key": "activities-007-朗読会",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -987,20 +1004,6 @@
       "eligible": false,
       "top_rejection_reasons": {
         "missing_datetime": 1
-      }
-    },
-    {
-      "query_key": "activities-007-朗読会",
-      "support": 2,
-      "accepted": 0,
-      "rejected": 2,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 2
       }
     },
     {
@@ -1019,30 +1022,31 @@
     },
     {
       "query_key": "activities-009-朗読ミュ-ジカル",
-      "support": 2,
+      "support": 6,
       "accepted": 0,
-      "rejected": 2,
+      "rejected": 6,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 2
+        "missing_datetime": 5,
+        "missing_event_marker": 1
       }
     },
     {
       "query_key": "activities-011-上映会",
-      "support": 9,
+      "support": 13,
       "accepted": 0,
-      "rejected": 9,
+      "rejected": 13,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 9
+        "missing_datetime": 13
       }
     },
     {
@@ -1074,47 +1078,32 @@
       }
     },
     {
-      "query_key": "activities-015-撮影会",
-      "support": 14,
-      "accepted": 0,
-      "rejected": 14,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 14
-      }
-    },
-    {
       "query_key": "activities-016-フォトコン",
-      "support": 19,
+      "support": 17,
       "accepted": 0,
-      "rejected": 19,
+      "rejected": 17,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 19
+        "missing_datetime": 17
       }
     },
     {
       "query_key": "activities-017-ワ-ルド巡り",
-      "support": 64,
+      "support": 72,
       "accepted": 0,
-      "rejected": 64,
+      "rejected": 72,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 60,
-        "missing_event_marker": 3,
-        "past_event": 1
+        "missing_datetime": 69,
+        "missing_event_marker": 3
       }
     },
     {
@@ -1132,65 +1121,83 @@
       }
     },
     {
-      "query_key": "activities-020-ゲ-ム大会",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
-      }
-    },
-    {
       "query_key": "activities-022-麻雀大会",
-      "support": 1,
+      "support": 2,
       "accepted": 0,
-      "rejected": 1,
+      "rejected": 2,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 1
+        "missing_datetime": 2
       }
     },
     {
       "query_key": "activities-026-クイズ大会",
-      "support": 4,
+      "support": 1,
       "accepted": 0,
-      "rejected": 4,
+      "rejected": 1,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 4
+        "missing_datetime": 1
       }
     },
     {
       "query_key": "commerce_noise-000-booth",
-      "support": 173,
+      "support": 122,
       "accepted": 0,
-      "rejected": 173,
+      "rejected": 122,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 153,
-        "giveaway_only": 16,
-        "product_only": 4
+        "missing_datetime": 103,
+        "product_only": 10,
+        "giveaway_only": 9
       }
     },
     {
       "query_key": "commerce_noise-001-販売",
+      "support": 70,
+      "accepted": 0,
+      "rejected": 70,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 62,
+        "product_only": 5,
+        "giveaway_only": 3
+      }
+    },
+    {
+      "query_key": "commerce_noise-002-発売",
+      "support": 75,
+      "accepted": 0,
+      "rejected": 75,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 51,
+        "giveaway_only": 16,
+        "product_only": 8
+      }
+    },
+    {
+      "query_key": "commerce_noise-003-配布",
       "support": 113,
       "accepted": 0,
       "rejected": 113,
@@ -1200,109 +1207,151 @@
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 101,
-        "product_only": 8,
-        "giveaway_only": 4
-      }
-    },
-    {
-      "query_key": "commerce_noise-002-発売",
-      "support": 153,
-      "accepted": 0,
-      "rejected": 153,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 114,
-        "giveaway_only": 27,
-        "product_only": 12
-      }
-    },
-    {
-      "query_key": "commerce_noise-003-配布",
-      "support": 140,
-      "accepted": 0,
-      "rejected": 140,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 89,
-        "giveaway_only": 48,
-        "product_only": 3
+        "missing_datetime": 78,
+        "giveaway_only": 33,
+        "product_only": 2
       }
     },
     {
       "query_key": "commerce_noise-004-セ-ル",
-      "support": 79,
+      "support": 190,
       "accepted": 0,
-      "rejected": 79,
+      "rejected": 190,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 71,
-        "giveaway_only": 5,
-        "product_only": 3
+        "missing_datetime": 171,
+        "product_only": 12,
+        "giveaway_only": 7
+      }
+    },
+    {
+      "query_key": "commerce_noise-005-商品",
+      "support": 104,
+      "accepted": 0,
+      "rejected": 104,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 80,
+        "giveaway_only": 18,
+        "product_only": 5,
+        "too_far_future_now": 1
       }
     },
     {
       "query_key": "commerce_noise-006-衣装",
-      "support": 193,
+      "support": 194,
       "accepted": 0,
-      "rejected": 193,
+      "rejected": 194,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 183,
-        "giveaway_only": 6,
+        "missing_datetime": 181,
+        "giveaway_only": 9,
         "product_only": 4
       }
     },
     {
-      "query_key": "commerce_noise-007-アバタ",
-      "support": 308,
+      "query_key": "commerce_noise-008-プレゼント",
+      "support": 199,
       "accepted": 0,
-      "rejected": 308,
+      "rejected": 199,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 277,
-        "giveaway_only": 18,
-        "product_only": 13
+        "giveaway_only": 110,
+        "missing_datetime": 89
       }
     },
     {
       "query_key": "commerce_noise-009-キャンペ-ン",
-      "support": 195,
+      "support": 135,
       "accepted": 0,
-      "rejected": 195,
+      "rejected": 135,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 123,
-        "giveaway_only": 71,
+        "missing_datetime": 83,
+        "giveaway_only": 51,
         "product_only": 1
       }
     },
     {
       "query_key": "commerce_noise-011-patreon",
+      "support": 1,
+      "accepted": 0,
+      "rejected": 1,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 1
+      }
+    },
+    {
+      "query_key": "commerce_noise-012-無料配布",
+      "support": 73,
+      "accepted": 0,
+      "rejected": 73,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "giveaway_only": 66,
+        "missing_datetime": 7
+      }
+    },
+    {
+      "query_key": "commerce_noise-013-フォロ-rp",
+      "support": 8,
+      "accepted": 0,
+      "rejected": 8,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "giveaway_only": 5,
+        "missing_datetime": 3
+      }
+    },
+    {
+      "query_key": "communities-006-勉強会",
+      "support": 6,
+      "accepted": 0,
+      "rejected": 6,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 6
+      }
+    },
+    {
+      "query_key": "communities-008-セミナ",
       "support": 3,
       "accepted": 0,
       "rejected": 3,
@@ -1313,21 +1362,6 @@
       "eligible": false,
       "top_rejection_reasons": {
         "missing_datetime": 3
-      }
-    },
-    {
-      "query_key": "commerce_noise-012-無料配布",
-      "support": 102,
-      "accepted": 0,
-      "rejected": 102,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "giveaway_only": 89,
-        "missing_datetime": 13
       }
     },
     {
@@ -1360,34 +1394,6 @@
     },
     {
       "query_key": "communities-018-株式投資座談会",
-      "support": 4,
-      "accepted": 0,
-      "rejected": 4,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 4
-      }
-    },
-    {
-      "query_key": "communities-020-個人開発集会",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
-      }
-    },
-    {
-      "query_key": "core-002-通常営業",
       "support": 3,
       "accepted": 0,
       "rejected": 3,
@@ -1397,26 +1403,11 @@
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 2,
-        "too_far_future_now": 1
+        "missing_datetime": 3
       }
     },
     {
-      "query_key": "core-006-公演",
-      "support": 20,
-      "accepted": 0,
-      "rejected": 20,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 20
-      }
-    },
-    {
-      "query_key": "core-011-体験会",
+      "query_key": "core-002-通常営業",
       "support": 4,
       "accepted": 0,
       "rejected": 4,
@@ -1426,63 +1417,92 @@
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 4
+        "missing_datetime": 3,
+        "too_far_future_now": 1
+      }
+    },
+    {
+      "query_key": "core-006-公演",
+      "support": 19,
+      "accepted": 0,
+      "rejected": 19,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 19
+      }
+    },
+    {
+      "query_key": "core-007-ライブイベント",
+      "support": 14,
+      "accepted": 0,
+      "rejected": 14,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 14
+      }
+    },
+    {
+      "query_key": "core-011-体験会",
+      "support": 2,
+      "accepted": 0,
+      "rejected": 2,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 2
       }
     },
     {
       "query_key": "core-013-オフ会",
-      "support": 60,
+      "support": 32,
       "accepted": 0,
-      "rejected": 60,
+      "rejected": 32,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 60
+        "missing_datetime": 32
       }
     },
     {
       "query_key": "core-014-祭り",
-      "support": 16,
+      "support": 13,
       "accepted": 0,
-      "rejected": 16,
+      "rejected": 13,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 16
+        "missing_datetime": 13
       }
     },
     {
       "query_key": "core-015-フェス",
-      "support": 33,
+      "support": 13,
       "accepted": 0,
-      "rejected": 33,
+      "rejected": 13,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 33
-      }
-    },
-    {
-      "query_key": "peer-018659234529",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
+        "missing_datetime": 13
       }
     },
     {
@@ -1497,20 +1517,6 @@
       "eligible": false,
       "top_rejection_reasons": {
         "missing_datetime": 2
-      }
-    },
-    {
-      "query_key": "peer-093c30773ef6",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
       }
     },
     {
@@ -1542,21 +1548,7 @@
       }
     },
     {
-      "query_key": "peer-0f91277fdaa8",
-      "support": 2,
-      "accepted": 0,
-      "rejected": 2,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 2
-      }
-    },
-    {
-      "query_key": "peer-119df668ce08",
+      "query_key": "peer-0afdc423845c",
       "support": 2,
       "accepted": 0,
       "rejected": 2,
@@ -1584,7 +1576,7 @@
       }
     },
     {
-      "query_key": "peer-125c6345d14b",
+      "query_key": "peer-12658444ad70",
       "support": 2,
       "accepted": 0,
       "rejected": 2,
@@ -1595,20 +1587,6 @@
       "eligible": false,
       "top_rejection_reasons": {
         "missing_datetime": 2
-      }
-    },
-    {
-      "query_key": "peer-181e1a2f3abd",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
       }
     },
     {
@@ -1654,45 +1632,32 @@
       }
     },
     {
-      "query_key": "peer-20c944ecab1a",
-      "support": 1,
+      "query_key": "peer-222b47a7fbf8",
+      "support": 4,
       "accepted": 0,
-      "rejected": 1,
+      "rejected": 4,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 1
-      }
-    },
-    {
-      "query_key": "peer-20fcd5ef9f16",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
+        "missing_datetime": 3,
+        "giveaway_only": 1
       }
     },
     {
       "query_key": "peer-2690078b5019",
-      "support": 3,
+      "support": 2,
       "accepted": 0,
-      "rejected": 3,
+      "rejected": 2,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 3
+        "missing_datetime": 2
       }
     },
     {
@@ -1738,7 +1703,7 @@
       }
     },
     {
-      "query_key": "peer-3b0e4d24d82b",
+      "query_key": "peer-328886fc08ac",
       "support": 2,
       "accepted": 0,
       "rejected": 2,
@@ -1766,7 +1731,7 @@
       }
     },
     {
-      "query_key": "peer-4680efddbf35",
+      "query_key": "peer-4655bbcc78a1",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -1808,34 +1773,6 @@
       }
     },
     {
-      "query_key": "peer-4cf22d334e48",
-      "support": 6,
-      "accepted": 0,
-      "rejected": 6,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 6
-      }
-    },
-    {
-      "query_key": "peer-4eb6df7114a0",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
-      }
-    },
-    {
       "query_key": "peer-4efa2e7ab030",
       "support": 1,
       "accepted": 0,
@@ -1864,7 +1801,7 @@
       }
     },
     {
-      "query_key": "peer-545d1301a8bb",
+      "query_key": "peer-53a7dae3fa24",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -1878,7 +1815,7 @@
       }
     },
     {
-      "query_key": "peer-54693f5e5ebc",
+      "query_key": "peer-545d1301a8bb",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -1906,6 +1843,20 @@
       }
     },
     {
+      "query_key": "peer-649e86b6d1c1",
+      "support": 2,
+      "accepted": 0,
+      "rejected": 2,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 2
+      }
+    },
+    {
       "query_key": "peer-64bf4acdff10",
       "support": 2,
       "accepted": 0,
@@ -1921,7 +1872,21 @@
       }
     },
     {
-      "query_key": "peer-6c6e04664148",
+      "query_key": "peer-682094837553",
+      "support": 1,
+      "accepted": 0,
+      "rejected": 1,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 1
+      }
+    },
+    {
+      "query_key": "peer-6e8e8cf8eb04",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -1991,20 +1956,6 @@
       }
     },
     {
-      "query_key": "peer-7da287865dc0",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
-      }
-    },
-    {
       "query_key": "peer-7f031882280e",
       "support": 1,
       "accepted": 0,
@@ -2019,21 +1970,7 @@
       }
     },
     {
-      "query_key": "peer-83a17911ce56",
-      "support": 13,
-      "accepted": 0,
-      "rejected": 13,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 13
-      }
-    },
-    {
-      "query_key": "peer-871e97a0f2fb",
+      "query_key": "peer-904b8da17215",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -2047,7 +1984,7 @@
       }
     },
     {
-      "query_key": "peer-904b8da17215",
+      "query_key": "peer-92b07a2c03cb",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -2089,51 +2026,7 @@
       }
     },
     {
-      "query_key": "peer-a48e79bc2cd6",
-      "support": 4,
-      "accepted": 0,
-      "rejected": 4,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 3,
-        "missing_event_marker": 1
-      }
-    },
-    {
-      "query_key": "peer-ac2590329824",
-      "support": 2,
-      "accepted": 0,
-      "rejected": 2,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1,
-        "missing_event_marker": 1
-      }
-    },
-    {
-      "query_key": "peer-ae68e918d146",
-      "support": 3,
-      "accepted": 0,
-      "rejected": 3,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 3
-      }
-    },
-    {
-      "query_key": "peer-af9901ab1048",
+      "query_key": "peer-aa1470aad165",
       "support": 2,
       "accepted": 0,
       "rejected": 2,
@@ -2162,16 +2055,30 @@
     },
     {
       "query_key": "peer-b777e20cce13",
-      "support": 2,
+      "support": 1,
       "accepted": 0,
-      "rejected": 2,
+      "rejected": 1,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 2
+        "missing_datetime": 1
+      }
+    },
+    {
+      "query_key": "peer-b9a932c21f8e",
+      "support": 1,
+      "accepted": 0,
+      "rejected": 1,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "giveaway_only": 1
       }
     },
     {
@@ -2189,7 +2096,7 @@
       }
     },
     {
-      "query_key": "peer-b9d706c7d785",
+      "query_key": "peer-b9ee975870e6",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -2203,60 +2110,31 @@
       }
     },
     {
-      "query_key": "peer-b9ee975870e6",
-      "support": 2,
-      "accepted": 0,
-      "rejected": 2,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 2
-      }
-    },
-    {
       "query_key": "peer-c50776bffe4d",
-      "support": 2,
+      "support": 1,
       "accepted": 0,
-      "rejected": 2,
+      "rejected": 1,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 2
-      }
-    },
-    {
-      "query_key": "peer-c62630ec9544",
-      "support": 16,
-      "accepted": 0,
-      "rejected": 16,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 13,
-        "missing_event_marker": 3
+        "missing_datetime": 1
       }
     },
     {
       "query_key": "peer-cafaa7eeeaa0",
-      "support": 4,
+      "support": 2,
       "accepted": 0,
-      "rejected": 4,
+      "rejected": 2,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 4
+        "missing_datetime": 2
       }
     },
     {
@@ -2274,17 +2152,31 @@
       }
     },
     {
-      "query_key": "peer-d9b10b256d67",
-      "support": 17,
+      "query_key": "peer-d96d5bc42c73",
+      "support": 1,
       "accepted": 0,
-      "rejected": 17,
+      "rejected": 1,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 15,
+        "missing_datetime": 1
+      }
+    },
+    {
+      "query_key": "peer-d9b10b256d67",
+      "support": 12,
+      "accepted": 0,
+      "rejected": 12,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 10,
         "missing_event_marker": 2
       }
     },
@@ -2303,35 +2195,6 @@
       }
     },
     {
-      "query_key": "peer-dc5e9589fb17",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "giveaway_only": 1
-      }
-    },
-    {
-      "query_key": "peer-dcfcb8e07d9f",
-      "support": 3,
-      "accepted": 0,
-      "rejected": 3,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 2,
-        "missing_event_marker": 1
-      }
-    },
-    {
       "query_key": "peer-de51bf7c82f9",
       "support": 1,
       "accepted": 0,
@@ -2347,48 +2210,20 @@
     },
     {
       "query_key": "peer-dfc84beb838c",
-      "support": 4,
+      "support": 3,
       "accepted": 0,
-      "rejected": 4,
+      "rejected": 3,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 4
-      }
-    },
-    {
-      "query_key": "peer-e29315fd1e9a",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
+        "missing_datetime": 3
       }
     },
     {
       "query_key": "peer-e89e358e45cb",
-      "support": 2,
-      "accepted": 0,
-      "rejected": 2,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 2
-      }
-    },
-    {
-      "query_key": "peer-ea4775b91ff9",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -2402,21 +2237,49 @@
       }
     },
     {
-      "query_key": "peer-f9b4e43ae40e",
-      "support": 17,
+      "query_key": "peer-f0d3049e1bd6",
+      "support": 1,
       "accepted": 0,
-      "rejected": 17,
+      "rejected": 1,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 17
+        "missing_datetime": 1
       }
     },
     {
-      "query_key": "peer-fb6ed0d43d19",
+      "query_key": "peer-f9605be2bf5e",
+      "support": 29,
+      "accepted": 0,
+      "rejected": 29,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 29
+      }
+    },
+    {
+      "query_key": "peer-f9b4e43ae40e",
+      "support": 8,
+      "accepted": 0,
+      "rejected": 8,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 8
+      }
+    },
+    {
+      "query_key": "peer-fa88c1595c53",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -2444,34 +2307,6 @@
       }
     },
     {
-      "query_key": "peer-ff257e1a2365",
-      "support": 2,
-      "accepted": 0,
-      "rejected": 2,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 2
-      }
-    },
-    {
-      "query_key": "recruitment-000-キャスト募集",
-      "support": 16,
-      "accepted": 0,
-      "rejected": 16,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 16
-      }
-    },
-    {
       "query_key": "recruitment-001-スタッフ募集",
       "support": 9,
       "accepted": 0,
@@ -2487,31 +2322,45 @@
     },
     {
       "query_key": "recruitment-004-テスタ-募集",
-      "support": 13,
+      "support": 12,
       "accepted": 0,
-      "rejected": 13,
+      "rejected": 12,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 12,
+        "missing_datetime": 11,
         "product_only": 1
       }
     },
     {
       "query_key": "recruitment-005-参加者募集",
-      "support": 7,
+      "support": 4,
       "accepted": 0,
-      "rejected": 7,
+      "rejected": 4,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 7
+        "missing_datetime": 4
+      }
+    },
+    {
+      "query_key": "recruitment-006-出展募集",
+      "support": 1,
+      "accepted": 0,
+      "rejected": 1,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 1
       }
     },
     {
@@ -2530,222 +2379,149 @@
     },
     {
       "query_key": "recruitment-009-面接",
-      "support": 25,
+      "support": 30,
       "accepted": 0,
-      "rejected": 25,
+      "rejected": 30,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 24,
-        "giveaway_only": 1
-      }
-    },
-    {
-      "query_key": "temporal_audit-001-今日",
-      "support": 184,
-      "accepted": 0,
-      "rejected": 184,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 158,
-        "missing_event_marker": 24,
-        "product_only": 2
-      }
-    },
-    {
-      "query_key": "temporal_audit-002-明日",
-      "support": 72,
-      "accepted": 0,
-      "rejected": 72,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 62,
-        "missing_event_marker": 9,
-        "giveaway_only": 1
+        "missing_datetime": 30
       }
     },
     {
       "query_key": "temporal_audit-005-週末",
-      "support": 39,
+      "support": 102,
       "accepted": 0,
-      "rejected": 39,
+      "rejected": 102,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 37,
-        "missing_event_marker": 2
-      }
-    },
-    {
-      "query_key": "temporal_audit-006-月曜日",
-      "support": 27,
-      "accepted": 0,
-      "rejected": 27,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 23,
-        "missing_event_marker": 4
+        "missing_datetime": 99,
+        "missing_event_marker": 3
       }
     },
     {
       "query_key": "temporal_audit-007-火曜日",
-      "support": 33,
+      "support": 13,
       "accepted": 0,
-      "rejected": 33,
+      "rejected": 13,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 24,
-        "missing_event_marker": 6,
-        "giveaway_only": 3
-      }
-    },
-    {
-      "query_key": "temporal_audit-008-水曜日",
-      "support": 42,
-      "accepted": 0,
-      "rejected": 42,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 35,
-        "missing_event_marker": 7
+        "missing_datetime": 10,
+        "giveaway_only": 2,
+        "missing_event_marker": 1
       }
     },
     {
       "query_key": "temporal_audit-009-木曜日",
-      "support": 48,
+      "support": 73,
       "accepted": 0,
-      "rejected": 48,
+      "rejected": 73,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 42,
-        "missing_event_marker": 6
+        "missing_datetime": 63,
+        "missing_event_marker": 7,
+        "giveaway_only": 2,
+        "product_only": 1
       }
     },
     {
       "query_key": "temporal_audit-010-金曜日",
-      "support": 118,
+      "support": 63,
       "accepted": 0,
-      "rejected": 118,
+      "rejected": 63,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 104,
-        "missing_event_marker": 13,
-        "missing_participation_method": 1
+        "missing_datetime": 56,
+        "missing_event_marker": 7
       }
     },
     {
       "query_key": "temporal_audit-011-土曜日",
-      "support": 113,
+      "support": 88,
       "accepted": 0,
-      "rejected": 113,
+      "rejected": 88,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 100,
-        "missing_event_marker": 12,
+        "missing_datetime": 78,
+        "missing_event_marker": 9,
         "product_only": 1
       }
     },
     {
       "query_key": "temporal_audit-012-日曜日",
-      "support": 114,
+      "support": 75,
       "accepted": 0,
-      "rejected": 114,
+      "rejected": 75,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 105,
-        "missing_event_marker": 8,
-        "missing_participation_method": 1
+        "missing_datetime": 69,
+        "missing_event_marker": 6
+      }
+    },
+    {
+      "query_key": "temporal_audit-013-21時",
+      "support": 151,
+      "accepted": 0,
+      "rejected": 151,
+      "precision": 0.0,
+      "wilson_precision_lower_95": 0.0,
+      "positive_coverage": 0.0,
+      "tier": "exploration",
+      "eligible": false,
+      "top_rejection_reasons": {
+        "missing_datetime": 76,
+        "missing_event_marker": 64,
+        "missing_participation_method": 4,
+        "product_only": 3,
+        "giveaway_only": 2
       }
     },
     {
       "query_key": "temporal_audit-016-0時",
-      "support": 56,
+      "support": 41,
       "accepted": 0,
-      "rejected": 56,
+      "rejected": 41,
       "precision": 0.0,
       "wilson_precision_lower_95": 0.0,
       "positive_coverage": 0.0,
       "tier": "exploration",
       "eligible": false,
       "top_rejection_reasons": {
-        "missing_datetime": 36,
-        "missing_event_marker": 16,
+        "missing_datetime": 24,
+        "missing_event_marker": 13,
         "product_only": 3,
         "missing_participation_method": 1
       }
     },
     {
       "query_key": "venues-000-カフェ営業",
-      "support": 1,
-      "accepted": 0,
-      "rejected": 1,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 1
-      }
-    },
-    {
-      "query_key": "venues-009-ホストイベント",
-      "support": 3,
-      "accepted": 0,
-      "rejected": 3,
-      "precision": 0.0,
-      "wilson_precision_lower_95": 0.0,
-      "positive_coverage": 0.0,
-      "tier": "exploration",
-      "eligible": false,
-      "top_rejection_reasons": {
-        "missing_datetime": 3
-      }
-    },
-    {
-      "query_key": "venues-011-交流イベント",
       "support": 2,
       "accepted": 0,
       "rejected": 2,
@@ -2759,7 +2535,7 @@
       }
     },
     {
-      "query_key": "venues-012-初心者案内イベント",
+      "query_key": "venues-011-交流イベント",
       "support": 1,
       "accepted": 0,
       "rejected": 1,
@@ -2775,122 +2551,104 @@
   ],
   "leave_one_expert_out_ablation": [
     {
-      "removed_query_key": "core-007-ライブイベント",
-      "coverage_without_expert": 0.766667,
-      "marginal_positive_coverage": 0.153333,
-      "unique_accepted_count": 23
+      "removed_query_key": "ablation-participation_method_access",
+      "coverage_without_expert": 0.895833,
+      "marginal_positive_coverage": 0.076389,
+      "unique_accepted_count": 11
     },
     {
-      "removed_query_key": "ablation-event_announcement_access",
-      "coverage_without_expert": 0.826667,
-      "marginal_positive_coverage": 0.093333,
-      "unique_accepted_count": 14
-    },
-    {
-      "removed_query_key": "core-010-説明会",
-      "coverage_without_expert": 0.853333,
-      "marginal_positive_coverage": 0.066667,
-      "unique_accepted_count": 10
-    },
-    {
-      "removed_query_key": "core-003-開催決定",
-      "coverage_without_expert": 0.866667,
-      "marginal_positive_coverage": 0.053333,
-      "unique_accepted_count": 8
-    },
-    {
-      "removed_query_key": "base-000",
-      "coverage_without_expert": 0.873333,
-      "marginal_positive_coverage": 0.046667,
-      "unique_accepted_count": 7
-    },
-    {
-      "removed_query_key": "communities-011-同期会",
-      "coverage_without_expert": 0.88,
-      "marginal_positive_coverage": 0.04,
-      "unique_accepted_count": 6
-    },
-    {
-      "removed_query_key": "ablation-ac_no_access",
-      "coverage_without_expert": 0.886667,
-      "marginal_positive_coverage": 0.033333,
-      "unique_accepted_count": 5
-    },
-    {
-      "removed_query_key": "base-004",
-      "coverage_without_expert": 0.893333,
-      "marginal_positive_coverage": 0.026667,
-      "unique_accepted_count": 4
-    },
-    {
-      "removed_query_key": "base-002",
-      "coverage_without_expert": 0.906667,
-      "marginal_positive_coverage": 0.013333,
-      "unique_accepted_count": 2
-    },
-    {
-      "removed_query_key": "ablation-bc_no_announcement",
-      "coverage_without_expert": 0.92,
-      "marginal_positive_coverage": 0.0,
-      "unique_accepted_count": 0
-    },
-    {
-      "removed_query_key": "ablation-business_open_access",
-      "coverage_without_expert": 0.92,
-      "marginal_positive_coverage": 0.0,
-      "unique_accepted_count": 0
-    },
-    {
-      "removed_query_key": "access-001-group-instance",
-      "coverage_without_expert": 0.92,
-      "marginal_positive_coverage": 0.0,
-      "unique_accepted_count": 0
-    },
-    {
-      "removed_query_key": "access-002-group-インスタンス",
-      "coverage_without_expert": 0.92,
-      "marginal_positive_coverage": 0.0,
-      "unique_accepted_count": 0
-    },
-    {
-      "removed_query_key": "access-008-group-instance",
-      "coverage_without_expert": 0.92,
-      "marginal_positive_coverage": 0.0,
-      "unique_accepted_count": 0
+      "removed_query_key": "activities-018-ワ-ルドツア",
+      "coverage_without_expert": 0.895833,
+      "marginal_positive_coverage": 0.076389,
+      "unique_accepted_count": 11
     },
     {
       "removed_query_key": "access-014-group-public",
-      "coverage_without_expert": 0.92,
-      "marginal_positive_coverage": 0.0,
-      "unique_accepted_count": 0
+      "coverage_without_expert": 0.909722,
+      "marginal_positive_coverage": 0.0625,
+      "unique_accepted_count": 9
     },
     {
-      "removed_query_key": "activities-000-djイベント",
-      "coverage_without_expert": 0.92,
+      "removed_query_key": "base-000",
+      "coverage_without_expert": 0.923611,
+      "marginal_positive_coverage": 0.048611,
+      "unique_accepted_count": 7
+    },
+    {
+      "removed_query_key": "venues-005-club-open",
+      "coverage_without_expert": 0.923611,
+      "marginal_positive_coverage": 0.048611,
+      "unique_accepted_count": 7
+    },
+    {
+      "removed_query_key": "base-004",
+      "coverage_without_expert": 0.930556,
+      "marginal_positive_coverage": 0.041667,
+      "unique_accepted_count": 6
+    },
+    {
+      "removed_query_key": "base-002",
+      "coverage_without_expert": 0.9375,
+      "marginal_positive_coverage": 0.034722,
+      "unique_accepted_count": 5
+    },
+    {
+      "removed_query_key": "communities-011-同期会",
+      "coverage_without_expert": 0.9375,
+      "marginal_positive_coverage": 0.034722,
+      "unique_accepted_count": 5
+    },
+    {
+      "removed_query_key": "recruitment-000-キャスト募集",
+      "coverage_without_expert": 0.9375,
+      "marginal_positive_coverage": 0.034722,
+      "unique_accepted_count": 5
+    },
+    {
+      "removed_query_key": "venues-003-bar-open",
+      "coverage_without_expert": 0.958333,
+      "marginal_positive_coverage": 0.013889,
+      "unique_accepted_count": 2
+    },
+    {
+      "removed_query_key": "ablation-ac_no_access",
+      "coverage_without_expert": 0.965278,
+      "marginal_positive_coverage": 0.006944,
+      "unique_accepted_count": 1
+    },
+    {
+      "removed_query_key": "venues-001-cafe-open",
+      "coverage_without_expert": 0.965278,
+      "marginal_positive_coverage": 0.006944,
+      "unique_accepted_count": 1
+    },
+    {
+      "removed_query_key": "ablation-bc_no_announcement",
+      "coverage_without_expert": 0.972222,
       "marginal_positive_coverage": 0.0,
       "unique_accepted_count": 0
     },
     {
       "removed_query_key": "activities-030-vrc世界旅行",
-      "coverage_without_expert": 0.92,
+      "coverage_without_expert": 0.972222,
       "marginal_positive_coverage": 0.0,
       "unique_accepted_count": 0
     },
     {
       "removed_query_key": "base-001",
-      "coverage_without_expert": 0.92,
+      "coverage_without_expert": 0.972222,
       "marginal_positive_coverage": 0.0,
       "unique_accepted_count": 0
     },
     {
-      "removed_query_key": "venues-001-cafe-open",
-      "coverage_without_expert": 0.92,
+      "removed_query_key": "core-000-イベント告知",
+      "coverage_without_expert": 0.972222,
       "marginal_positive_coverage": 0.0,
       "unique_accepted_count": 0
     },
     {
-      "removed_query_key": "venues-005-club-open",
-      "coverage_without_expert": 0.92,
+      "removed_query_key": "core-005-交流会",
+      "coverage_without_expert": 0.972222,
       "marginal_positive_coverage": 0.0,
       "unique_accepted_count": 0
     }
