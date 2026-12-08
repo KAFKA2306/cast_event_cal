@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0",
   "policy_version": "issue-196-generic-publishability.v1",
-  "generated_at": "2026-12-08T14:17:36Z",
+  "generated_at": "2026-12-08T20:55:43Z",
   "candidate_count": 5000,
-  "missing_datetime_before": 326,
-  "publishability_backlog_before": 148,
+  "missing_datetime_before": 333,
+  "publishability_backlog_before": 150,
   "occurrence_decision_counts_before": {
     "ambiguous_datetime": 40,
-    "non_event": 19,
+    "non_event": 20,
     "non_event_commerce": 2,
     "non_event_personal": 3,
-    "partial_datetime": 99,
+    "partial_datetime": 101,
     "past_event_or_report": 16,
     "recurring_event": 9,
     "resolvable_event_candidate": 6
   },
-  "accepted_event_count": 145,
+  "accepted_event_count": 140,
   "promoted_from_missing_datetime": 1,
   "promoted_status_ids": [
     "2124144481691914376"
@@ -24,27 +24,27 @@
   "corroborated_materialized_count": 1,
   "resolution_method_counts": {
     "corroborated_event_fingerprint_date_clock": 1,
-    "explicit_calendar_date": 90,
+    "explicit_calendar_date": 84,
     "explicit_calendar_date_evidence_span": 3,
-    "explicit_datetime": 6,
-    "next_occurrence_unprefixed": 3,
+    "explicit_datetime": 8,
+    "next_occurrence_unprefixed": 2,
     "recurrence_ordinal_monthly_materialized": 4,
-    "relative_day_evidence_span": 4,
-    "relative_day_from_source_timestamp": 34
+    "relative_day_evidence_span": 2,
+    "relative_day_from_source_timestamp": 36
   },
   "resolution_blocker_counts": {
     "datetime_parser_unsupported_or_unsafe": 15,
-    "missing_or_conflicting_clock": 62,
-    "missing_or_conflicting_date": 158,
-    "no_datetime_evidence": 1684,
-    "no_peer_evidence": 300,
+    "missing_or_conflicting_clock": 63,
+    "missing_or_conflicting_date": 155,
+    "no_datetime_evidence": 1694,
+    "no_peer_evidence": 301,
     "no_strong_event_signal": 29,
-    "non_event": 1057,
-    "non_event_commerce": 233,
-    "non_event_personal": 159,
+    "non_event": 1060,
+    "non_event_commerce": 231,
+    "non_event_personal": 155,
     "out_of_publication_window": 6,
     "past_event_or_report": 294,
-    "recurrence_pattern_unsupported_or_unsafe": 102
+    "recurrence_pattern_unsupported_or_unsafe": 101
   },
   "promotions_without_provenance": 0,
   "resolver_version": "2.1",
