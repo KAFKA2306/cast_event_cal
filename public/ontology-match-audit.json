@@ -2,10 +2,9 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 912,
-  "matched_events": 278,
+  "event_count": 948,
+  "matched_events": 277,
   "matched_series": {
-    "exploit-club": 18,
     "yuruge-meet": 18,
     "wednesday-quest-beginners": 18,
     "ml-gathering": 18,
@@ -17,23 +16,12 @@
     "vrc-fit-boxing": 34,
     "personally-match": 17,
     "vrc-goita": 17,
-    "vrc-game-world-club": 17
+    "vrc-game-world-club": 17,
+    "exploit-club": 17
   },
-  "unmatched_events": 634,
+  "unmatched_events": 671,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "7d09a998e4c5d4945d64",
-      "title": "EXPLOIT部 定期対戦会",
-      "status": "matched",
-      "ontology_id": "exploit-club",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "bda3d4cd85c48af5d9e8",
       "title": "ゆるゲMEET定期開催日",
@@ -3343,64 +3331,67 @@
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 912,
+    "event_count": 948,
     "category_breakdown": {
-      "art": 121,
-      "community": 244,
+      "art": 122,
+      "community": 263,
       "game": 108,
       "language_exchange": 34,
       "learning": 17,
-      "music": 18,
-      "other": 13,
-      "performance": 4,
-      "recruitment_deadline": 4,
-      "technology": 261,
+      "music": 22,
+      "other": 19,
+      "performance": 6,
+      "recruitment_deadline": 7,
+      "technology": 262,
       "wellness": 69,
       "world_tour": 19
     },
     "subcategory_breakdown": {
       "ai": 18,
-      "cafe": 18,
+      "application_deadline": 1,
+      "bar": 3,
+      "cafe": 20,
       "cast_recruitment": 1,
-      "dance": 2,
-      "dj": 1,
-      "engineering": 165,
+      "comedy": 2,
+      "dance": 3,
+      "dj": 2,
+      "engineering": 166,
       "fitness": 34,
-      "hangout": 68,
+      "hangout": 75,
       "language_exchange": 34,
       "live_music": 1,
-      "mystery": 35,
+      "mystery": 36,
       "photography": 121,
       "reading": 1,
       "research": 69,
       "show": 2,
       "sightseeing": 1,
-      "social": 158,
-      "tabletop": 36,
+      "social": 165,
+      "tabletop": 35,
       "workshop": 9,
       "world_tour": 18
     },
     "event_mode_breakdown": {
-      "deadline": 4,
-      "hybrid": 4,
-      "in_world": 900,
+      "deadline": 7,
+      "hybrid": 5,
+      "in_world": 932,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 260,
-      "fallback": 13,
-      "keyword_rules": 420,
-      "legacy_and_keywords": 98,
+      "curated_ontology": 259,
+      "fallback": 19,
+      "keyword_rules": 450,
+      "legacy_and_keywords": 99,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 49,
-    "audit_event_count": 49
+    "low_confidence_event_count": 59,
+    "audit_event_count": 59
   },
   "category_review_queue": [
     {
       "event_id": "d52c80590e4317d9a6d0",
-      "title": "【 イベント告知 】 『 VRC 悩み〜ティング』開催します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベントは…",
+      "title": "【 イベント告知 】 『 VRC 悩み〜ティング』 開催 します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベン…",
       "category": "other",
       "label": "その他",
       "subcategory": null,
@@ -3425,8 +3416,38 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "098e1df4d9e56ef5339f",
+      "title": "第78回「アバター改変なんもわからん集会」 日時 ：12月09日(水) 22:00 開場 内容：改変なんでも質問会 想定技術Lv：なんもわからん 参加 方法： VRC グループへ JOIN ※…",
+      "category": "technology",
+      "label": "技術・研究",
+      "subcategory": "engineering",
+      "score": 5,
+      "confidence": 0.58,
+      "source": "keyword_rules",
+      "evidence": [
+        "keyword:title:技術"
+      ],
+      "event_mode": "in_world",
+      "ambiguous_with": [
+        "community"
+      ]
+    },
+    {
       "event_id": "b5124a37839d7fa00bae",
       "title": "【 開催日時 】 12月9日 (水) 22:30〜23:45 【参加方法】 下記の VRC アカウントに フレンド申請 の上、22:30になりましたら リクイン お願いします。 「https:…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "347c2513d17c49a7fdc8",
+      "title": "【次回 定期会のお知らせ】 開催日時 :2026年12月10日(木) 21:00～ 参加条件:写真が好きな方なら誰でもOK VRChat にて「# VRChat 記憶部」のグループへ入りインス…",
       "category": "other",
       "label": "その他",
       "subcategory": null,
@@ -3451,6 +3472,38 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "9833c95654566ec9b95d",
+      "title": "# VRChat # VRChat イベント 会員の 開催 イベントについて 告知 します。 【 VRC 芸術 集会 （仮）】木曜２２時～ 美術や建築、考古、陶磁器といった芸術に関するプレゼン…",
+      "category": "art",
+      "label": "アート・展示・撮影",
+      "subcategory": null,
+      "score": 5,
+      "confidence": 0.58,
+      "source": "keyword_rules",
+      "evidence": [
+        "keyword:title:美術"
+      ],
+      "event_mode": "in_world",
+      "ambiguous_with": [
+        "community"
+      ]
+    },
+    {
+      "event_id": "4dc07a1723a4a172de70",
+      "title": "【🌕コラボのお知らせ🌑】 小説とともに、コーヒーを楽しみませんか？☕️ VRchat 小説家の本が集まる図書館【言ノ葉堂】 毎週木曜開催の言ノ葉のつどい(# VRC 言ノ葉 )様にて！ 12月…",
+      "category": "community",
+      "label": "交流・カフェ",
+      "subcategory": "cafe",
+      "score": 3,
+      "confidence": 0.585,
+      "source": "keyword_rules",
+      "evidence": [
+        "keyword:organizer:cafe"
+      ],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "f6aa20a8bd0e91c3081b",
       "title": "人身売買闇オークション VRChat イベント「Obedience AUCTION」 2026年12月10日（木）22:00～24:00 開催決定 ！ 主人と奴隷に別れてRP交流！初心者、見学…",
       "category": "performance",
@@ -3467,6 +3520,19 @@
         "game",
         "community"
       ]
+    },
+    {
+      "event_id": "bffc3b9341bf651eb492",
+      "title": "開演時間までに帰宅できそうなので VRChat で 参加 してみる！！ #いもマスよしか 「＊ASTERISK in Virtual Sanrio Puroland 【12月12日(土) 18…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "1206c50363730f60bf02",
@@ -3495,6 +3561,23 @@
       ],
       "event_mode": "in_world",
       "ambiguous_with": []
+    },
+    {
+      "event_id": "d83ca3650cd78fb34700",
+      "title": "【ゆるぼ】12/13,12/16の21時～ 23時 から、 VRChat 最大級のイベント、 #Vket の観光配信をする予定です VTuberのみなさんで一緒に回ってくださる方を募集してます…",
+      "category": "recruitment_deadline",
+      "label": "募集・締切",
+      "subcategory": null,
+      "score": 5,
+      "confidence": 0.58,
+      "source": "keyword_rules",
+      "evidence": [
+        "keyword:title:募集"
+      ],
+      "event_mode": "deadline",
+      "ambiguous_with": [
+        "world_tour"
+      ]
     },
     {
       "event_id": "4e1364e5202a4b7cf358",
@@ -3601,6 +3684,32 @@
       ]
     },
     {
+      "event_id": "ed10cf13e688a67fc237",
+      "title": "姫様へ 今年最後の大狂宴 最高の男たちで〆くくれ！！ VRC で1番ド派手なホスイベ 悪い男達が彩る祭典 『Attrazione』 今、扉が開く 12月度 通常営業 は12月19日 22時始動…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "5f14d0ae7e26eff4fc25",
+      "title": "来週ですよー！！ 12月19日 23時 から朝5時までです！みんなでオフ会した後、二次会、三次会にいかがですか？ はじめてのCLUB？大丈夫！ みんな VRChatter ！！ 終電スルーして…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "1bccecd2afa21f4ae29f",
       "title": "VRC脳波技術集会",
       "category": "technology",
@@ -3633,6 +3742,32 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "3ba7bed9f502c69e3bb1",
+      "title": "【 イベント告知 】 12/21 22:00より、私が代表を務めるアクロバット飛行チーム「Scudo di Caladrius」のPPVを VRChat にて 開催 します！ 今年はチリ空軍が…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "01c9569f762c27c1e3a5",
+      "title": "12月26日（土）21時はツクヨミ感謝祭！ VRChat はやってないけどYouTubeで 参加 して盛り上がる予定！ 半年も前からやってる超かぐや姫 祭り に乗り遅れた分、今から 祭り を盛…",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 0,
+      "confidence": 0.25,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
     },
     {
       "event_id": "bbee314ef1f90cdf57de",

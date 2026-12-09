@@ -1,16 +1,38 @@
 {
   "schema_version": "1.0",
   "policy_version": "canonical-occurrence.v1",
-  "event_count_before": 937,
-  "event_count_after": 912,
-  "candidate_cluster_count": 4,
-  "duplicate_cluster_count": 4,
-  "duplicate_occurrence_count": 25,
-  "duplicate_post_count": 25,
-  "duplicate_rate": 0.026681,
+  "event_count_before": 974,
+  "event_count_after": 948,
+  "candidate_cluster_count": 5,
+  "duplicate_cluster_count": 5,
+  "duplicate_occurrence_count": 26,
+  "duplicate_post_count": 26,
+  "duplicate_rate": 0.026694,
   "exact_source_duplicate_count": 0,
   "unresolved_ambiguous_cluster_count": 2,
   "clusters": [
+    {
+      "cluster_id": "occ_20e9a8b0549a47411ec2",
+      "starts_at": "2026-12-13T14:00:00Z",
+      "title": "【初心者交流イベント開催のお知らせ】🍒 Candied Cherries主催の初心者向け交流イベントです！ 📅 12月13日（日） 23時 ～ 📍 VRChat （Vket2026w バーチャ…",
+      "member_count": 2,
+      "member_ids": [
+        "9a11a6d1f21368642a1e",
+        "e07ece169c7d9fc8f5b1"
+      ],
+      "source_record_ids": [
+        "src_25b96aaa1b759893c4f5",
+        "src_93a9af99668ef56f9345"
+      ],
+      "sources": [
+        "yahoo_realtime_events"
+      ],
+      "reasons": [
+        "exact_text_same_start"
+      ],
+      "confidence": 0.99,
+      "representative_source_record_id": "src_93a9af99668ef56f9345"
+    },
     {
       "cluster_id": "occ_2c9f9df249f0402c5c96",
       "starts_at": "2026-12-19T12:00:00Z",
@@ -164,66 +186,6 @@
   ],
   "negative_samples": [
     {
-      "left_id": "f7a7f2ab9ebb87ca1bf9",
-      "right_id": "e56da948412a4cbb5c03",
-      "starts_at": "2026-12-08T13:00:00Z",
-      "left_organizer": null,
-      "right_organizer": null,
-      "similarity": 0.2528,
-      "left_title": "VRC Bio Journal RTA",
-      "right_title": "VRChat.rb"
-    },
-    {
-      "left_id": "f7a7f2ab9ebb87ca1bf9",
-      "right_id": "c811935c3ca08986ac79",
-      "starts_at": "2026-12-08T13:00:00Z",
-      "left_organizer": null,
-      "right_organizer": "@hakkiri",
-      "similarity": 0.058,
-      "left_title": "VRC Bio Journal RTA",
-      "right_title": "今日 の22時からイケボ喫茶 開催 です！ 兵長は第4インスタンスで皆さんをお待ちしております！ 一緒に楽しい時間過ごしましょう！ ・参加方法はキャストに フレンド申請 です！ ・ VRC リ…"
-    },
-    {
-      "left_id": "f7a7f2ab9ebb87ca1bf9",
-      "right_id": "2376962376f64351dcb8",
-      "starts_at": "2026-12-08T13:00:00Z",
-      "left_organizer": null,
-      "right_organizer": "@mmpp_yurufuwa",
-      "similarity": 0.116,
-      "left_title": "VRC Bio Journal RTA",
-      "right_title": "本日 (火)22時、 VRChat で 子育てママパパゆるふわ交流会！ 🎄クリスマスの準備は進んでいますか？ プレゼント選びや、おうちでの過ごし方など、みんなのお話聞かせてください♪ プレママ…"
-    },
-    {
-      "left_id": "e56da948412a4cbb5c03",
-      "right_id": "c811935c3ca08986ac79",
-      "starts_at": "2026-12-08T13:00:00Z",
-      "left_organizer": null,
-      "right_organizer": "@hakkiri",
-      "similarity": 0.0558,
-      "left_title": "VRChat.rb",
-      "right_title": "今日 の22時からイケボ喫茶 開催 です！ 兵長は第4インスタンスで皆さんをお待ちしております！ 一緒に楽しい時間過ごしましょう！ ・参加方法はキャストに フレンド申請 です！ ・ VRC リ…"
-    },
-    {
-      "left_id": "e56da948412a4cbb5c03",
-      "right_id": "2376962376f64351dcb8",
-      "starts_at": "2026-12-08T13:00:00Z",
-      "left_organizer": null,
-      "right_organizer": "@mmpp_yurufuwa",
-      "similarity": 0.1121,
-      "left_title": "VRChat.rb",
-      "right_title": "本日 (火)22時、 VRChat で 子育てママパパゆるふわ交流会！ 🎄クリスマスの準備は進んでいますか？ プレゼント選びや、おうちでの過ごし方など、みんなのお話聞かせてください♪ プレママ…"
-    },
-    {
-      "left_id": "c811935c3ca08986ac79",
-      "right_id": "2376962376f64351dcb8",
-      "starts_at": "2026-12-08T13:00:00Z",
-      "left_organizer": "@hakkiri",
-      "right_organizer": "@mmpp_yurufuwa",
-      "similarity": 0.1267,
-      "left_title": "今日 の22時からイケボ喫茶 開催 です！ 兵長は第4インスタンスで皆さんをお待ちしております！ 一緒に楽しい時間過ごしましょう！ ・参加方法はキャストに フレンド申請 です！ ・ VRC リ…",
-      "right_title": "本日 (火)22時、 VRChat で 子育てママパパゆるふわ交流会！ 🎄クリスマスの準備は進んでいますか？ プレゼント選びや、おうちでの過ごし方など、みんなのお話聞かせてください♪ プレママ…"
-    },
-    {
       "left_id": "06983792a69993448495",
       "right_id": "d52c80590e4317d9a6d0",
       "starts_at": "2026-12-09T12:00:00Z",
@@ -231,7 +193,7 @@
       "right_organizer": "@VRC_nayameeting",
       "similarity": 0.241,
       "left_title": "12/9(水)、21:00から、たまごまごさんのお誕生日会を VRChat で 開催 します！普段から親しい方、たまごまごさんとお話してみたい方はぜひお越しください！ 📅イベント 開催 ：12…",
-      "right_title": "【 イベント告知 】 『 VRC 悩み〜ティング』開催します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベントは…"
+      "right_title": "【 イベント告知 】 『 VRC 悩み〜ティング』 開催 します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベン…"
     },
     {
       "left_id": "06983792a69993448495",
@@ -262,7 +224,67 @@
       "similarity": 0.1531,
       "left_title": "12/9(水)、21:00から、たまごまごさんのお誕生日会を VRChat で 開催 します！普段から親しい方、たまごまごさんとお話してみたい方はぜひお越しください！ 📅イベント 開催 ：12…",
       "right_title": "水曜Quest初心者の集い"
+    },
+    {
+      "left_id": "06983792a69993448495",
+      "right_id": "b76829fa658562b82d11",
+      "starts_at": "2026-12-09T12:00:00Z",
+      "left_organizer": "@kohadachaan",
+      "right_organizer": "謎めぐり",
+      "similarity": 0.1421,
+      "left_title": "12/9(水)、21:00から、たまごまごさんのお誕生日会を VRChat で 開催 します！普段から親しい方、たまごまごさんとお話してみたい方はぜひお越しください！ 📅イベント 開催 ：12…",
+      "right_title": "謎めぐり"
+    },
+    {
+      "left_id": "d52c80590e4317d9a6d0",
+      "right_id": "bda3d4cd85c48af5d9e8",
+      "starts_at": "2026-12-09T12:00:00Z",
+      "left_organizer": "@VRC_nayameeting",
+      "right_organizer": "ゆるゲMEET",
+      "similarity": 0.058,
+      "left_title": "【 イベント告知 】 『 VRC 悩み〜ティング』 開催 します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベン…",
+      "right_title": "ゆるゲMEET定期開催日"
+    },
+    {
+      "left_id": "d52c80590e4317d9a6d0",
+      "right_id": "c51c2516936911c44c54",
+      "starts_at": "2026-12-09T12:00:00Z",
+      "left_organizer": "@VRC_nayameeting",
+      "right_organizer": "@laughingman2046",
+      "similarity": 0.087,
+      "left_title": "【 イベント告知 】 『 VRC 悩み〜ティング』 開催 します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベン…",
+      "right_title": "本日12/9（水）の21時から、Vket 2026 winter ニンジャロード SHINOBI Public インスタンスにて私が店番をします。 是非遊びに来てください。 VRChat でプ…"
+    },
+    {
+      "left_id": "d52c80590e4317d9a6d0",
+      "right_id": "ee084921cfe39206131e",
+      "starts_at": "2026-12-09T12:00:00Z",
+      "left_organizer": "@VRC_nayameeting",
+      "right_organizer": "水曜Quest初心者の集い",
+      "similarity": 0.0468,
+      "left_title": "【 イベント告知 】 『 VRC 悩み〜ティング』 開催 します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベン…",
+      "right_title": "水曜Quest初心者の集い"
+    },
+    {
+      "left_id": "d52c80590e4317d9a6d0",
+      "right_id": "b76829fa658562b82d11",
+      "starts_at": "2026-12-09T12:00:00Z",
+      "left_organizer": "@VRC_nayameeting",
+      "right_organizer": "謎めぐり",
+      "similarity": 0.1013,
+      "left_title": "【 イベント告知 】 『 VRC 悩み〜ティング』 開催 します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベン…",
+      "right_title": "謎めぐり"
+    },
+    {
+      "left_id": "bda3d4cd85c48af5d9e8",
+      "right_id": "c51c2516936911c44c54",
+      "starts_at": "2026-12-09T12:00:00Z",
+      "left_organizer": "ゆるゲMEET",
+      "right_organizer": "@laughingman2046",
+      "similarity": 0.0958,
+      "left_title": "ゆるゲMEET定期開催日",
+      "right_title": "本日12/9（水）の21時から、Vket 2026 winter ニンジャロード SHINOBI Public インスタンスにて私が店番をします。 是非遊びに来てください。 VRChat でプ…"
     }
   ],
-  "generated_at": "2026-12-09T12:44:57Z"
+  "generated_at": "2026-12-09T21:47:29Z"
 }
