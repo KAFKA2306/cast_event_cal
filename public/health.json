@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-10T04:08:01Z",
+  "generated_at": "2026-12-10T10:01:10Z",
   "status": "degraded",
   "enabled_sources": 5,
   "successful_sources": 3,
   "failed_sources": 0,
-  "event_count": 922,
+  "event_count": 943,
   "sources": [
     {
       "name": "repository_manual_events",
@@ -18,7 +18,7 @@
       "status": "skipped",
       "count": 0,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-10T04:06:26Z",
+      "collection_generated_at": "2026-12-10T09:59:38Z",
       "reason": "VRCHAT_AUTH_COOKIE is not configured",
       "collection_event_count": 0
     },
@@ -27,24 +27,24 @@
       "status": "skipped",
       "count": 2,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-10T04:06:26Z",
+      "collection_generated_at": "2026-12-10T09:59:38Z",
       "reason": "X_BEARER_TOKEN is not configured; retained existing cache",
       "collection_event_count": 2
     },
     {
       "name": "yahoo_realtime_events",
       "status": "ok",
-      "count": 97,
+      "count": 120,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-10T04:07:56Z",
-      "collection_event_count": 97
+      "collection_generated_at": "2026-12-10T10:01:06Z",
+      "collection_event_count": 120
     },
     {
       "name": "external_calendar_events",
       "status": "ok",
       "count": 375,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-10T04:07:32Z",
+      "collection_generated_at": "2026-12-10T10:00:39Z",
       "collection_event_count": 375
     }
   ],
@@ -54,37 +54,38 @@
     "entries": 15,
     "matched_events": 277,
     "matched_series": 13,
-    "unmatched_events": 645,
+    "unmatched_events": 666,
     "ambiguous_events": 0,
     "status": "ok"
   },
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 922,
+    "event_count": 943,
     "category_breakdown": {
-      "art": 122,
-      "community": 251,
-      "game": 107,
+      "art": 123,
+      "community": 256,
+      "game": 108,
       "language_exchange": 34,
       "learning": 18,
-      "music": 18,
-      "other": 14,
-      "performance": 4,
-      "recruitment_deadline": 5,
-      "technology": 261,
+      "music": 19,
+      "other": 16,
+      "performance": 7,
+      "recruitment_deadline": 8,
+      "technology": 263,
       "wellness": 69,
-      "world_tour": 19
+      "world_tour": 22
     },
     "subcategory_breakdown": {
       "ai": 18,
-      "application_deadline": 2,
-      "cafe": 18,
+      "application_deadline": 1,
+      "bar": 2,
+      "cafe": 19,
       "dance": 2,
       "dj": 1,
-      "engineering": 165,
-      "exhibition": 1,
+      "engineering": 167,
+      "exhibition": 2,
       "fitness": 34,
-      "hangout": 69,
+      "hangout": 70,
       "language_exchange": 34,
       "live_music": 1,
       "mystery": 36,
@@ -92,31 +93,31 @@
       "photography": 121,
       "reading": 1,
       "research": 69,
-      "show": 2,
-      "sightseeing": 1,
-      "social": 164,
+      "show": 5,
+      "sightseeing": 2,
+      "social": 165,
       "tabletop": 35,
       "workshop": 9,
-      "world_tour": 18
+      "world_tour": 20
     },
     "event_mode_breakdown": {
-      "deadline": 5,
-      "hybrid": 4,
-      "in_world": 909,
+      "deadline": 8,
+      "hybrid": 5,
+      "in_world": 926,
       "unknown": 4
     },
     "classification_source_breakdown": {
       "curated_ontology": 259,
-      "fallback": 14,
-      "keyword_rules": 428,
-      "legacy_and_keywords": 100,
-      "legacy_category": 121
+      "fallback": 16,
+      "keyword_rules": 447,
+      "legacy_and_keywords": 99,
+      "legacy_category": 122
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 53,
-    "audit_event_count": 53
+    "low_confidence_event_count": 58,
+    "audit_event_count": 58
   },
-  "normalized_event_count": 948,
+  "normalized_event_count": 971,
   "occurrence_dedup_policy": "canonical-occurrence.v1",
   "skipped_sources": 2,
   "degraded_sources": 0
