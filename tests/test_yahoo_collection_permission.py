@@ -120,11 +120,11 @@ def test_operator_attestation_is_private_scoped_and_time_bounded(tmp_path):
         assert permission_status(policy_path=attested, now=NOW)[0] is False
 
 
-def test_current_runtime_permission_config_requires_no_private_document():
+def test_current_runtime_permission_config_disables_yahoo_without_inventing_proof():
     from scripts.yahoo_collection_permission import POLICY_PATH
 
     policy = json.loads(POLICY_PATH.read_text(encoding="utf-8"))
     assert policy["authorization_basis"] == "operator_attestation"
     assert policy["authorization_reference"] is None
     assert policy["valid_until"] is None
-    assert permission_status(policy_path=POLICY_PATH, now=NOW)[0] is True
+    assert permission_status(policy_path=POLICY_PATH, now=NOW) == (False, "permission_unverified")

@@ -6,7 +6,7 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from scripts.validate_update_snapshot import SnapshotValidationError, sync_collection_health
+from scripts.validate_update_snapshot import SnapshotValidationError, sync_collection_health, validate_yahoo_excluded
 
 
 def write_json(path, payload):
@@ -112,3 +112,28 @@ def test_validator_direct_script_package_import_under_isolated_python():
         check=False,
     )
     assert result.returncode == 0, result.stderr
+
+
+def test_yahoo_excluded_does_not_read_stale_sidecar(tmp_path):
+    now = datetime(2026, 12, 14, 8, 0, tzinfo=UTC)
+    write_json(tmp_path / "public/health.json", base_public_health())
+    write_sidecars(tmp_path, now.isoformat())
+    (tmp_path / "data/yahoo_realtime_health.json").unlink()
+
+    health = sync_collection_health(tmp_path, now=now, without_yahoo=True)
+    assert health["enabled_sources"] == 4
+    assert {row["name"] for row in health["sources"]} == {
+        "repository_manual_events", "vrchat_calendar_discovery", "x_curated_events", "external_calendar_events",
+    }
+
+
+def test_yahoo_excluded_rejects_merged_provenance_and_old_cache(tmp_path):
+    clean = {"events": [{"source": "repository_manual_events", "source_id": "manual:one"}]}
+    validate_yahoo_excluded(tmp_path, clean)
+    tainted = {"events": [{**clean["events"][0], "provenance": [{"source_id": "yahoo:x:123"}]}]}
+    with pytest.raises(SnapshotValidationError, match="Yahoo data"):
+        validate_yahoo_excluded(tmp_path, tainted)
+
+    write_json(tmp_path / "public/yahoo-candidate-history.json", {})
+    with pytest.raises(SnapshotValidationError, match="Yahoo artifact"):
+        validate_yahoo_excluded(tmp_path, clean)

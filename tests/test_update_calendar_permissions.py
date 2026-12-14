@@ -33,8 +33,8 @@ def test_validated_snapshot_crosses_jobs_as_an_explicit_artifact() -> None:
     assert "if-no-files-found: error" in build
     for required in (
         "data/discovered_events.json",
-        "data/yahoo_realtime_events.json",
         "data/external_events.json",
         "public/",
     ):
         assert required in build
+    assert "data/yahoo_realtime_" not in build

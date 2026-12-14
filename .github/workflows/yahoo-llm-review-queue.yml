@@ -2,8 +2,6 @@ name: Yahoo machine classification and LLM review queue
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '45 20 * * *'
 permissions:
   contents: write
 
@@ -13,6 +11,8 @@ concurrency:
 
 jobs:
   build-review-queue:
+    # Yahoo is outside the current publication scope.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
