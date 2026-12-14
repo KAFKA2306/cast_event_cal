@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 from datetime import UTC, datetime
 from pathlib import Path
@@ -40,20 +41,25 @@ def published_event_count(events: dict[str, Any]) -> int:
 
 
 def snapshot(
-    calendar: dict[str, Any], yahoo: dict[str, Any], events: dict[str, Any]
+    calendar: dict[str, Any], yahoo: dict[str, Any] | None, events: dict[str, Any]
 ) -> dict[str, Any]:
     sources = {
         str(row.get("name")): integer(row.get("count", 0))
         for row in calendar.get("sources", [])
         if isinstance(row, dict) and row.get("name")
     }
-    return {
+    result = {
         "generated_at": str(events.get("generated_at") or calendar["generated_at"]),
         "calendar_event_count": published_event_count(events),
         "normalized_event_count": integer(
             calendar.get("normalized_event_count", calendar["event_count"])
         ),
         "source_counts": sources,
+    }
+    if yahoo is None:
+        return result
+    return {
+        **result,
         "yahoo_candidate_count": integer(yahoo["history_candidate_count"]),
         "yahoo_accepted_count": integer(yahoo["history_accepted_count"]),
         "yahoo_rejected_count": integer(yahoo["history_rejected_count"]),
@@ -82,7 +88,7 @@ def delta(current: dict[str, Any], previous: dict[str, Any] | None) -> dict[str,
     if previous is None:
         return None
     source_names = sorted(set(previous.get("source_counts", {})) | set(current.get("source_counts", {})))
-    return {
+    result = {
         "from_generated_at": previous["generated_at"],
         "calendar_event_count": current["calendar_event_count"] - previous["calendar_event_count"],
         "source_counts": {
@@ -90,25 +96,30 @@ def delta(current: dict[str, Any], previous: dict[str, Any] | None) -> dict[str,
             - previous.get("source_counts", {}).get(name, 0)
             for name in source_names
         },
+    }
+    if "yahoo_candidate_count" not in current or "yahoo_candidate_count" not in previous:
+        return result
+    return {
+        **result,
         "yahoo_candidate_count": current["yahoo_candidate_count"] - previous["yahoo_candidate_count"],
         "yahoo_accepted_count": current["yahoo_accepted_count"] - previous["yahoo_accepted_count"],
         "yahoo_rejected_count": current["yahoo_rejected_count"] - previous["yahoo_rejected_count"],
     }
 
 
-def build() -> dict[str, Any]:
+def build(*, without_yahoo: bool = False) -> dict[str, Any]:
     calendar = read_json(CALENDAR_HEALTH, {})
     events = read_json(EVENTS, {})
-    yahoo = read_json(YAHOO_HEALTH, {})
+    yahoo = None if without_yahoo else read_json(YAHOO_HEALTH, {})
     if calendar.get("status") != "ok":
         raise ValueError("calendar health must be ok")
-    if yahoo.get("status") == "skipped":
+    if yahoo is not None and yahoo.get("status") == "skipped":
         allowed, reason = permission_status()
         if (allowed or yahoo.get("reason") != reason
                 or integer(yahoo.get("queries_succeeded", -1)) != 0
                 or integer(yahoo.get("queries_failed", -1)) != 0):
             raise ValueError("Yahoo permission skip is inconsistent")
-    elif yahoo.get("status") != "ok":
+    elif yahoo is not None and yahoo.get("status") != "ok":
         raise ValueError("Yahoo health must be ok")
     if not isinstance(events, dict) or "count" not in events:
         raise ValueError("public events snapshot is required")
@@ -117,6 +128,8 @@ def build() -> dict[str, Any]:
     existing = read_json(OUTPUT, {})
     snapshots = [row for row in existing.get("snapshots", []) if isinstance(row, dict)]
     snapshots = [row for row in snapshots if row.get("generated_at") != current["generated_at"]]
+    if without_yahoo:
+        snapshots = [row for row in snapshots if "yahoo_candidate_count" not in row]
     previous = snapshots[-1] if snapshots else None
     current["delta_from_previous"] = delta(current, previous)
     snapshots.append(current)
@@ -168,7 +181,10 @@ def append_kpi_log(latest: dict[str, Any], path: Path = KPI_LOG) -> dict[str, An
 
 
 def main() -> int:
-    payload = build()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--without-yahoo", action="store_true")
+    args = parser.parse_args()
+    payload = build(without_yahoo=args.without_yahoo)
     events = read_json(EVENTS, {})
     calendar = read_json(CALENDAR_HEALTH, {})
     synchronized_health = synchronize_public_health(calendar, events)
@@ -177,7 +193,7 @@ def main() -> int:
         encoding="utf-8",
     )
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    kpi = append_kpi_log(payload["latest"])
+    kpi = None if args.without_yahoo else append_kpi_log(payload["latest"])
     print(json.dumps({"latest": payload["latest"], "kpi": kpi}, ensure_ascii=False))
     return 0
 

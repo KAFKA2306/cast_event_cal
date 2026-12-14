@@ -376,9 +376,15 @@ def build_delta(
     previous_yahoo_history_path: Path | None = None,
     base_sha: str = "",
     past_days: int = 1,
+    without_yahoo: bool = False,
 ) -> dict[str, Any]:
     before_payload, before_rows = _events_document(before_path)
     after_payload, after_rows = _events_document(after_path)
+    if without_yahoo:
+        # Do not replay or put retired entries into a new audit artifact.
+        before_rows = [row for row in before_rows if not _has_yahoo_provenance(row)]
+        if any(_has_yahoo_provenance(row) for row in after_rows):
+            raise ValueError("Yahoo data found in the new snapshot")
     before_by_id = {_identity(row): row for row in before_rows}
     after_by_id = {_identity(row): row for row in after_rows}
 
@@ -508,7 +514,9 @@ def build_delta(
             after_payload,
             after_rows,
         ),
-        "yahoo": _yahoo_snapshot_delta(before_by_id, after_by_id, added, removed, changed),
+        **({} if without_yahoo else {
+            "yahoo": _yahoo_snapshot_delta(before_by_id, after_by_id, added, removed, changed)
+        }),
         "counts": {
             "before": len(before_rows),
             "after": len(after_rows),
@@ -582,6 +590,7 @@ def append_history(
             "counts",
             "reason_counts",
         )
+        if key in report
     }
     summary["before_snapshot"] = report["before_snapshot"]
     summary["after_snapshot"] = report["after_snapshot"]
@@ -741,6 +750,7 @@ def parse_args() -> argparse.Namespace:
         type=int,
         default=1,
     )
+    parser.add_argument("--without-yahoo", action="store_true")
     return parser.parse_args()
 
 
@@ -754,10 +764,12 @@ def main() -> int:
         previous_yahoo_history_path=args.previous_yahoo_history,
         base_sha=args.base_sha,
         past_days=args.past_days,
+        without_yahoo=args.without_yahoo,
     )
     write_report(report, args.output)
     appended = append_history(report, args.history)
-    write_yahoo_scorecard(report, args.yahoo_scorecard, args.yahoo_scorecard_history)
+    if not args.without_yahoo:
+        write_yahoo_scorecard(report, args.yahoo_scorecard, args.yahoo_scorecard_history)
     counts = report["counts"]
     print(
         "public snapshot delta: "

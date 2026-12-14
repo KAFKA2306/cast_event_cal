@@ -1,4 +1,5 @@
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from scripts import audit_partial_ambiguous_replay as replay
@@ -6,7 +7,8 @@ from scripts import audit_partial_ambiguous_replay as replay
 JST = ZoneInfo("Asia/Tokyo")
 
 
-def test_partial_ambiguous_replay_reports_evidence_coverage() -> None:
+def test_partial_ambiguous_replay_reports_evidence_coverage(monkeypatch) -> None:
+    monkeypatch.setattr(replay, "HISTORY_PATH", Path("data/yahoo_realtime_candidates.json"))
     report = replay.audit()
 
     replay.assert_safety(report)
@@ -31,7 +33,8 @@ def test_partial_ambiguous_replay_reports_evidence_coverage() -> None:
     )
 
 
-def test_conflicting_date_audit_is_complete_and_bounded() -> None:
+def test_conflicting_date_audit_is_complete_and_bounded(monkeypatch) -> None:
+    monkeypatch.setattr(replay, "HISTORY_PATH", Path("data/yahoo_realtime_candidates.json"))
     report = replay.audit()
     conflicting = report["date_blocker_detail_counts"].get("conflicting_date", 0)
 

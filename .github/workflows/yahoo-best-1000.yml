@@ -14,6 +14,8 @@ concurrency:
 
 jobs:
   collect-and-evaluate:
+    # Yahoo is outside the current publication scope.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

@@ -1,8 +1,6 @@
 name: Yahoo peer evidence replay
 
 on:
-  schedule:
-    - cron: '17 2 * * *'
   workflow_dispatch:
     inputs:
       max_queries:
@@ -19,6 +17,8 @@ concurrency:
 
 jobs:
   replay:
+    # Yahoo is outside the current publication scope.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

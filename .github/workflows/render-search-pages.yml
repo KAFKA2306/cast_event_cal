@@ -3,9 +3,6 @@ name: Render searchable event pages
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/render-search-pages.yml']
   workflow_run:
     workflows: ["Update calendar data"]
     types: [completed]
@@ -31,6 +28,13 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Verify Yahoo is outside the deploy snapshot
+        run: |
+          python - <<'PY'
+          import json
+          from scripts.validate_update_snapshot import ROOT, validate_yahoo_excluded
+          validate_yahoo_excluded(ROOT, json.loads((ROOT / 'public/events.json').read_text(encoding='utf-8')))
+          PY
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -144,6 +148,16 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: main
+      - name: Verify Yahoo is outside the deploy snapshot
+        run: |
+          python - <<'PY'
+          import json
+          from scripts.validate_update_snapshot import ROOT, validate_yahoo_excluded
+          validate_yahoo_excluded(ROOT, json.loads((ROOT / 'public/events.json').read_text(encoding='utf-8')))
+          for page in (ROOT / 'public/events').glob('*/index.html'):
+              html = page.read_text(encoding='utf-8')
+              assert 'search.yahoo.co.jp/realtime' not in html and 'yahoo:x:' not in html, page
+          PY
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload current public snapshot
@@ -204,6 +218,8 @@ jobs:
           assert snapshot['latest_event_id']
           PY
           grep -q '^BEGIN:VCALENDAR' /tmp/calendar.ics
+          ! grep -qiE 'search\.yahoo\.co\.jp/realtime|yahoo:x:' /tmp/calendar.ics
+          test "$(curl --location --silent --show-error --output /dev/null --write-out '%{http_code}' "$base/yahoo-candidate-history.json")" = '404'
           python - <<'PY'
           import json
           from pathlib import Path

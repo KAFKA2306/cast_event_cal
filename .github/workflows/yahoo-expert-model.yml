@@ -3,8 +3,6 @@ name: Yahoo query expert model
 # Training/evidence is not a per-push CI gate; refresh it weekly or on demand.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '10 19 * * 0'
 
 permissions:
   contents: write
@@ -15,6 +13,8 @@ concurrency:
 
 jobs:
   evaluate:
+    # Yahoo is outside the current publication scope.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

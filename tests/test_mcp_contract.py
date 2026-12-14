@@ -94,6 +94,10 @@ def test_data_quality_fails_closed_on_duplicates_and_ambiguity() -> None:
     assert quality["edinetdb_mode"] == "not_applicable"
     assert quality["canonical_repository"] == "KAFKA2306/cast_event_cal"
     assert all(len(item["sha256"]) == 64 for item in quality["artifacts"].values())
+    assert "yahoo-classifier-audit.json" not in quality["artifacts"]
+    audit = mcp_read_model.classification_audit()
+    assert audit["yahoo_classifier"] is None
+    assert audit["ontology_match"]["schema_version"] == "2.0"
 
 
 def test_methodology_keeps_deploy_repo_projection_only() -> None:

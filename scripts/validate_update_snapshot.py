@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from datetime import UTC, datetime, timedelta
@@ -56,19 +57,26 @@ def annotation(level: str, title: str, message: str) -> None:
     print(f"::{level} title={title}::{text}")
 
 
-def sync_collection_health(root: Path, *, now: datetime | None = None, max_age: timedelta = timedelta(hours=2)) -> dict[str, Any]:
+def sync_collection_health(root: Path, *, without_yahoo: bool = False, now: datetime | None = None, max_age: timedelta = timedelta(hours=2)) -> dict[str, Any]:
     current = (now or datetime.now(UTC)).astimezone(UTC)
     health = load_json(root, "public/health.json")
     require(isinstance(health, dict), "public/health.json must be an object")
     sources = health.get("sources")
     require(isinstance(sources, list), "public/health.json sources must be an array")
 
+    if without_yahoo:
+        sources = [row for row in sources if not isinstance(row, dict) or row.get("name") != "yahoo_realtime_events"]
+        health["sources"] = sources
+        health["enabled_sources"] = len(sources)
+    paths = {name: path for name, path in SOURCE_HEALTH_PATHS.items()
+             if not without_yahoo or name != "yahoo_realtime_events"}
+
     seen: set[str] = set()
     for source in sources:
         if not isinstance(source, dict):
             continue
         name = str(source.get("name") or "")
-        path = SOURCE_HEALTH_PATHS.get(name)
+        path = paths.get(name)
         if path is None:
             continue
         upstream = load_json(root, path)
@@ -94,7 +102,7 @@ def sync_collection_health(root: Path, *, now: datetime | None = None, max_age: 
         if status != "ok":
             annotation("warning", "collection source", f"{name}: {status} - {reason or 'no reason supplied'}")
 
-    missing = sorted(set(SOURCE_HEALTH_PATHS) - seen)
+    missing = sorted(set(paths) - seen)
     require(not missing, f"public/health.json is missing collection sources: {', '.join(missing)}")
 
     statuses = [str(item.get("status") or "") for item in sources if isinstance(item, dict)]
@@ -121,12 +129,24 @@ def sync_collection_health(root: Path, *, now: datetime | None = None, max_age: 
     return health
 
 
-def validate_snapshot(root: Path) -> None:
-    yahoo = load_json(root, "data/yahoo_realtime_events.json")
-    rejected = load_json(root, "data/yahoo_realtime_rejected.json")
-    yahoo_health = load_json(root, "data/yahoo_realtime_health.json")
-    history = load_json(root, "public/yahoo-candidate-history.json")
-    audit = load_json(root, "public/yahoo-classifier-audit.json")
+def yahoo_data(value: Any) -> bool:
+    if isinstance(value, str):
+        low = value.casefold()
+        return "search.yahoo.co.jp/realtime" in low or "yjrealtime" in low or low.startswith("yahoo:") or low == "yahoo_realtime_events"
+    if isinstance(value, dict):
+        return any(yahoo_data(v) for v in value.values())
+    if isinstance(value, list):
+        return any(yahoo_data(v) for v in value)
+    return False
+
+
+def validate_yahoo_excluded(root: Path, events: dict[str, Any]) -> None:
+    require(not yahoo_data(events), "Yahoo data or provenance in public events")
+    require(not any((root / "public").glob("yahoo-*")), "Yahoo artifact in public")
+    require(not (root / "public/accepted-event-kpi.jsonl").exists(), "Yahoo KPI in public")
+
+
+def validate_snapshot(root: Path, *, without_yahoo: bool = False) -> None:
     registration = load_json(root, "public/registration-count-audit.json")
     events = load_json(root, "public/events.json")
     duplicate_audit = load_json(root, "public/event-duplicate-audit.json")
@@ -144,35 +164,44 @@ def validate_snapshot(root: Path) -> None:
     require(events.get("count") == len(rows), "public/events.json count does not match events length")
     require(len(rows) > 0, "public/events.json contains no events")
 
-    require(history.get("candidate_count") == len(history.get("candidates", [])), "Yahoo candidate history count mismatch")
-    require(audit.get("classifier_version") == YAHOO_RESOLVER_VERSION, f"Yahoo classifier audit is not resolver version {YAHOO_RESOLVER_VERSION}")
-    require(audit.get("accepted_count") == yahoo_health.get("history_accepted_count"), "Yahoo accepted candidate count mismatch")
-    require(yahoo_health.get("materialized_event_count") == len(yahoo), "Yahoo materialized occurrence count mismatch")
-    require(audit.get("rejected_count") == len(rejected), "Yahoo rejected count mismatch")
-    require(audit.get("accepted_count", 0) + audit.get("rejected_count", 0) == history.get("candidate_count"), "Yahoo audit does not partition candidate history")
-    require(yahoo_health.get("parser_version") == YAHOO_RESOLVER_VERSION, f"Yahoo health parser version is not resolver version {YAHOO_RESOLVER_VERSION}")
-    yahoo_status = yahoo_health.get("status")
-    require(yahoo_health.get("queries_failed") == 0, f"Yahoo collection has failed queries: {yahoo_health.get('queries_failed')}")
-    if yahoo_status == "skipped":
-        from scripts.yahoo_collection_permission import permission_status
-        permission_ok, reason = permission_status()
-        require(not permission_ok and yahoo_health.get("reason") == reason,
-                "Yahoo skip requires an unapproved permission record and matching reason")
-        require(int(yahoo_health.get("queries_succeeded") or 0) == 0,
-                "Yahoo skip must have zero successful network queries")
+    if without_yahoo:
+        validate_yahoo_excluded(root, events)
     else:
-        require(yahoo_status == "ok", f"Yahoo collection is not healthy: {yahoo_status} {yahoo_health.get('reason')}")
-        require(int(yahoo_health.get("queries_succeeded") or 0) > 0, "Yahoo collection completed without a successful query")
+        yahoo = load_json(root, "data/yahoo_realtime_events.json")
+        rejected = load_json(root, "data/yahoo_realtime_rejected.json")
+        yahoo_health = load_json(root, "data/yahoo_realtime_health.json")
+        history = load_json(root, "public/yahoo-candidate-history.json")
+        audit = load_json(root, "public/yahoo-classifier-audit.json")
+        require(history.get("candidate_count") == len(history.get("candidates", [])), "Yahoo candidate history count mismatch")
+        require(audit.get("classifier_version") == YAHOO_RESOLVER_VERSION, f"Yahoo classifier audit is not resolver version {YAHOO_RESOLVER_VERSION}")
+        require(audit.get("accepted_count") == yahoo_health.get("history_accepted_count"), "Yahoo accepted candidate count mismatch")
+        require(yahoo_health.get("materialized_event_count") == len(yahoo), "Yahoo materialized occurrence count mismatch")
+        require(audit.get("rejected_count") == len(rejected), "Yahoo rejected count mismatch")
+        require(audit.get("accepted_count", 0) + audit.get("rejected_count", 0) == history.get("candidate_count"), "Yahoo audit does not partition candidate history")
+        require(yahoo_health.get("parser_version") == YAHOO_RESOLVER_VERSION, f"Yahoo health parser version is not resolver version {YAHOO_RESOLVER_VERSION}")
+        yahoo_status = yahoo_health.get("status")
+        require(yahoo_health.get("queries_failed") == 0, f"Yahoo collection has failed queries: {yahoo_health.get('queries_failed')}")
+        if yahoo_status == "skipped":
+            from scripts.yahoo_collection_permission import permission_status
+            permission_ok, reason = permission_status()
+            require(not permission_ok and yahoo_health.get("reason") == reason,
+                    "Yahoo skip requires an unapproved permission record and matching reason")
+            require(int(yahoo_health.get("queries_succeeded") or 0) == 0,
+                    "Yahoo skip must have zero successful network queries")
+        else:
+            require(yahoo_status == "ok", f"Yahoo collection is not healthy: {yahoo_status} {yahoo_health.get('reason')}")
+            require(int(yahoo_health.get("queries_succeeded") or 0) > 0, "Yahoo collection completed without a successful query")
 
     require(registration.get("schema_version") == "1.0", "registration audit schema mismatch")
     require(registration.get("status") == "ok", "registration audit is not healthy")
     require(registration.get("snapshot_count") == len(registration.get("snapshots", [])), "registration snapshot count mismatch")
     latest = registration.get("latest") or {}
     require(latest.get("calendar_event_count") == events.get("count"), "registration calendar event count mismatch")
-    require(latest.get("yahoo_candidate_count") == history.get("candidate_count"), "registration Yahoo candidate count mismatch")
-    require(latest.get("yahoo_accepted_count") == yahoo_health.get("history_accepted_count"), "registration Yahoo accepted candidate count mismatch")
-    require(latest.get("yahoo_rejected_count") == len(rejected), "registration Yahoo rejected count mismatch")
-    require(latest.get("yahoo_queries_failed") == 0, "registration reports failed Yahoo queries")
+    if not without_yahoo:
+        require(latest.get("yahoo_candidate_count") == history.get("candidate_count"), "registration Yahoo candidate count mismatch")
+        require(latest.get("yahoo_accepted_count") == yahoo_health.get("history_accepted_count"), "registration Yahoo accepted candidate count mismatch")
+        require(latest.get("yahoo_rejected_count") == len(rejected), "registration Yahoo rejected count mismatch")
+        require(latest.get("yahoo_queries_failed") == 0, "registration reports failed Yahoo queries")
 
     require(duplicate_audit.get("schema_version") == "1.0", "duplicate audit schema mismatch")
     require(duplicate_audit.get("policy_version") == "canonical-occurrence.v1", "duplicate audit policy mismatch")
@@ -228,8 +257,11 @@ def validate_snapshot(root: Path) -> None:
     require({"vrc_technology_academic_hub", "official_event_websites", "vrceve_authorized_feed"} <= external_names, "external discovery health is missing configured sources")
 
     source_status = {source.get("name"): source.get("status") for source in public_health.get("sources", []) if isinstance(source, dict)}
-    require(source_status.get("yahoo_realtime_events") == yahoo_status,
-            "public health Yahoo source status does not match collection health")
+    if without_yahoo:
+        require("yahoo_realtime_events" not in source_status, "Yahoo source is present in public health")
+    else:
+        require(source_status.get("yahoo_realtime_events") == yahoo_status,
+                "public health Yahoo source status does not match collection health")
     for name in OPTIONAL_COLLECTION_SOURCES:
         status = source_status.get(name)
         require(status in {"ok", "degraded", "skipped"}, f"public health has invalid optional source status for {name}: {status}")
@@ -240,9 +272,12 @@ def validate_snapshot(root: Path) -> None:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--without-yahoo", action="store_true")
+    args = parser.parse_args()
     try:
-        sync_collection_health(ROOT)
-        validate_snapshot(ROOT)
+        sync_collection_health(ROOT, without_yahoo=args.without_yahoo)
+        validate_snapshot(ROOT, without_yahoo=args.without_yahoo)
     except SnapshotValidationError as exc:
         print(f"validation failed: {exc}", file=sys.stderr)
         annotation("error", "snapshot validation", str(exc))

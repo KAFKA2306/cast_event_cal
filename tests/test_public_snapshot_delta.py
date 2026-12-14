@@ -217,15 +217,10 @@ def test_production_workflow_captures_and_persists_delta_contract() -> None:
 
     assert capture < materialize < validate < delta < commit
     assert "cp public/events.json /tmp/public-events-before.json" in workflow
-    assert (
-        "cp public/yahoo-candidate-history.json "
-        "/tmp/yahoo-candidate-history-before.json"
-    ) in workflow
+    assert "public/yahoo-candidate-history.json" not in workflow
     assert "--before /tmp/public-events-before.json" in workflow
-    assert (
-        "--previous-yahoo-history "
-        "/tmp/yahoo-candidate-history-before.json"
-    ) in workflow
+    assert "--without-yahoo" in workflow
+    assert "--previous-yahoo-history" not in workflow
     assert re.search(r"uses: actions/upload-artifact@[0-9a-f]{40}\b", workflow)
     assert "path: audit/public-snapshot-delta.json" in workflow
     assert "audit/public-snapshot-delta-history.jsonl" in workflow

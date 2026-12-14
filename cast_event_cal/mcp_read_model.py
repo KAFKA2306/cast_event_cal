@@ -222,12 +222,11 @@ def source_health() -> dict[str, Any]:
 
 
 def classification_audit() -> dict[str, Any]:
-    yahoo = _load_json("yahoo-classifier-audit.json")
     ontology = _load_json("ontology-match-audit.json")
     return {
         "schema_version": "cast-event.classification-audit-view.v1",
-        "generated_at": yahoo.get("generated_at") if isinstance(yahoo, dict) else None,
-        "yahoo_classifier": yahoo,
+        "generated_at": ontology.get("generated_at") if isinstance(ontology, dict) else None,
+        "yahoo_classifier": None,
         "ontology_match": ontology,
     }
 
@@ -251,7 +250,6 @@ def data_quality() -> dict[str, Any]:
         "event-ontology.json",
         "ontology-match-audit.json",
         "category-ontology.json",
-        "yahoo-classifier-audit.json",
     ):
         path = PUBLIC / name
         raw = path.read_bytes()

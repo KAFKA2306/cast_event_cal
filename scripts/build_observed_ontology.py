@@ -7,7 +7,6 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-from scripts.build_yahoo_rejection_sample_audit import main as build_yahoo_rejection_sample_audit
 
 CONFIG = Path("config/event_ontology.json")
 CATEGORY_CONFIG = Path("config/category_ontology.json")
@@ -154,7 +153,6 @@ def preserve_audit_schema_compatibility() -> None:
 
 
 def main() -> int:
-    build_yahoo_rejection_sample_audit()
     payload = build()
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     preserve_audit_schema_compatibility()

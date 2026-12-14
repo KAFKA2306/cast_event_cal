@@ -2,8 +2,6 @@ name: Yahoo query ablation
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '10 21 * * *'
 permissions:
   contents: write
   actions: write
@@ -14,6 +12,8 @@ concurrency:
 
 jobs:
   ablation:
+    # Yahoo is outside the current publication scope.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
