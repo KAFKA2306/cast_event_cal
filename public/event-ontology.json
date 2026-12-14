@@ -1,8 +1,8 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-10T10:02:04Z",
-  "source_event_generated_at": "2026-12-10T10:01:10Z",
-  "source_event_count": 943,
+  "generated_at": "2026-12-14T08:23:37Z",
+  "source_event_generated_at": "2026-12-14T08:23:21Z",
+  "source_event_count": 849,
   "curated_schema_version": "2.0",
   "governance": {
     "curation_mode": "human_only",
@@ -23,7 +23,7 @@
     "required_identity": "alias or exact organizer plus all required patterns"
   },
   "curated_entry_count": 15,
-  "observed_entity_count": 93,
+  "observed_entity_count": 20,
   "category_ontology_schema_version": "2.0",
   "category_labels": {
     "recruitment_deadline": "募集・締切",
@@ -40,56 +40,42 @@
     "other": "その他"
   },
   "category_breakdown": {
-    "technology": 263,
-    "community": 256,
-    "art": 123,
-    "game": 108,
-    "wellness": 69,
-    "language_exchange": 34,
-    "world_tour": 22,
-    "music": 19,
-    "learning": 18,
-    "other": 16,
-    "recruitment_deadline": 8,
-    "performance": 7
+    "technology": 254,
+    "community": 224,
+    "art": 121,
+    "game": 104,
+    "wellness": 70,
+    "language_exchange": 35,
+    "learning": 17,
+    "world_tour": 17,
+    "music": 5,
+    "other": 2
   },
   "subcategory_breakdown": {
-    "engineering": 167,
-    "social": 165,
+    "engineering": 164,
+    "social": 148,
     "photography": 121,
-    "hangout": 70,
-    "research": 69,
-    "mystery": 36,
+    "research": 64,
+    "hangout": 60,
+    "fitness": 35,
+    "language_exchange": 35,
     "tabletop": 35,
-    "fitness": 34,
-    "language_exchange": 34,
-    "world_tour": 20,
-    "cafe": 19,
-    "ai": 18,
-    "workshop": 9,
-    "show": 5,
-    "bar": 2,
-    "dance": 2,
-    "exhibition": 2,
-    "sightseeing": 2,
-    "application_deadline": 1,
-    "dj": 1,
-    "live_music": 1,
-    "orientation": 1,
-    "reading": 1
+    "mystery": 34,
+    "ai": 17,
+    "world_tour": 17,
+    "cafe": 16,
+    "workshop": 9
   },
   "event_mode_breakdown": {
-    "in_world": 926,
-    "deadline": 8,
-    "hybrid": 5,
+    "in_world": 845,
     "unknown": 4
   },
   "classification_source_breakdown": {
-    "keyword_rules": 447,
+    "keyword_rules": 373,
     "curated_ontology": 259,
-    "legacy_category": 122,
-    "legacy_and_keywords": 99,
-    "fallback": 16
+    "legacy_category": 121,
+    "legacy_and_keywords": 94,
+    "fallback": 2
   },
   "entries": [
     {
@@ -987,13 +973,13 @@
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 121,
-      "latest_observed_start": "2027-04-08T19:00:00Z",
+      "latest_observed_start": "2027-04-12T19:00:00Z",
       "sample_event_ids": [
-        "69cb9e9106efe91d3c0e",
-        "7d4a310924dcef5d3878",
-        "b46a9e26b48ee36fba7b",
-        "bc6610d995f715c693bd",
-        "dd55eda1d0eea41c0a2c"
+        "a0d0f5cd61f0357d77ca",
+        "8be69cf5ccbd22d76a61",
+        "132c19eae4ecaa9f607e",
+        "6afdffc0e890c45e7b3a",
+        "69cb9e9106efe91d3c0e"
       ],
       "sample_titles": [
         "おはよう！朝4時に何してるんだぃ？",
@@ -1018,6 +1004,108 @@
       "official_links": []
     },
     {
+      "entity_id": "en-jp language exchange",
+      "organizer": "EN-JP Language Exchange",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 35,
+      "latest_observed_start": "2027-04-11T12:00:00Z",
+      "sample_event_ids": [
+        "27f32d138587d0c784fc",
+        "e4ebe82cc6d999e7f0da",
+        "ea947cd40c27e2e860ca",
+        "064b9966055fca2a25cd",
+        "4fb22eb780abe82ea634"
+      ],
+      "sample_titles": [
+        "VRC EN-JP Language Exchange",
+        "VRC EN-JP Language Exchange",
+        "VRC EN-JP Language Exchange"
+      ],
+      "category_distribution": {
+        "language_exchange": 35
+      },
+      "dominant_category": {
+        "value": "language_exchange",
+        "count": 35,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "language_exchange": 35
+      },
+      "event_mode_distribution": {
+        "in_world": 35
+      },
+      "matched_ontology_ids": {
+        "en-jp-language-exchange": 35
+      },
+      "official_links": [
+        {
+          "url": "https://vrchat.com/home/launch?worldId=wrld_153be667-a86e-4aaf-9eed-921bd568ee9b",
+          "label": "公式ワールド",
+          "kind": "official_website"
+        },
+        {
+          "url": "https://vrc.group/ENJPLE.4029",
+          "label": "VRChat Group",
+          "kind": "vrchat_group"
+        }
+      ]
+    },
+    {
+      "entity_id": "vrcフィットボクシング集会",
+      "organizer": "VRCフィットボクシング集会",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 35,
+      "latest_observed_start": "2027-04-11T12:00:00Z",
+      "sample_event_ids": [
+        "67c1421984adfbaa3a73",
+        "64de8b89f5c6b858ef3f",
+        "13af37a37e6606149924",
+        "6bb3e85da327ffcc475f",
+        "f26a65c654c0b8cb9317"
+      ],
+      "sample_titles": [
+        "VRCフィットボクシング集会",
+        "VRCフィットボクシング集会",
+        "VRCフィットボクシング集会"
+      ],
+      "category_distribution": {
+        "wellness": 35
+      },
+      "dominant_category": {
+        "value": "wellness",
+        "count": 35,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "fitness": 35
+      },
+      "event_mode_distribution": {
+        "in_world": 35
+      },
+      "matched_ontology_ids": {
+        "vrc-fit-boxing": 35
+      },
+      "official_links": [
+        {
+          "url": "https://x.com/fi_sound",
+          "label": "主催者公式X",
+          "kind": "official_x"
+        },
+        {
+          "url": "https://vrc.group/FITBOX.0291",
+          "label": "VRChat Group",
+          "kind": "vrchat_group"
+        }
+      ]
+    },
+    {
       "entity_id": "asmr集会",
       "organizer": "ASMR集会",
       "official_x_url": null,
@@ -1025,13 +1113,13 @@
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 34,
-      "latest_observed_start": "2027-04-02T13:00:00Z",
+      "latest_observed_start": "2027-04-09T13:00:00Z",
       "sample_event_ids": [
+        "12240a9b372ce6ce8369",
+        "4df56f18280b99079b35",
         "11503c353182630c4b60",
         "8e46989e2bcfcaa807ec",
-        "07b4fd7c799aef3a1b5d",
-        "64372d72e369f99a4149",
-        "8a24d612acb5c157299c"
+        "07b4fd7c799aef3a1b5d"
       ],
       "sample_titles": [
         "ASMR集会",
@@ -1074,133 +1162,82 @@
       ]
     },
     {
-      "entity_id": "en-jp language exchange",
-      "organizer": "EN-JP Language Exchange",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 34,
-      "latest_observed_start": "2027-04-04T12:00:00Z",
-      "sample_event_ids": [
-        "ea947cd40c27e2e860ca",
-        "064b9966055fca2a25cd",
-        "4fb22eb780abe82ea634",
-        "0adf82b9b7d4ba8dae20",
-        "b79070e787422b521c80"
-      ],
-      "sample_titles": [
-        "VRC EN-JP Language Exchange",
-        "VRC EN-JP Language Exchange",
-        "VRC EN-JP Language Exchange"
-      ],
-      "category_distribution": {
-        "language_exchange": 34
-      },
-      "dominant_category": {
-        "value": "language_exchange",
-        "count": 34,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "language_exchange": 34
-      },
-      "event_mode_distribution": {
-        "in_world": 34
-      },
-      "matched_ontology_ids": {
-        "en-jp-language-exchange": 34
-      },
-      "official_links": [
-        {
-          "url": "https://vrchat.com/home/launch?worldId=wrld_153be667-a86e-4aaf-9eed-921bd568ee9b",
-          "label": "公式ワールド",
-          "kind": "official_website"
-        },
-        {
-          "url": "https://vrc.group/ENJPLE.4029",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "vrcフィットボクシング集会",
-      "organizer": "VRCフィットボクシング集会",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 34,
-      "latest_observed_start": "2027-04-04T12:00:00Z",
-      "sample_event_ids": [
-        "13af37a37e6606149924",
-        "6bb3e85da327ffcc475f",
-        "f26a65c654c0b8cb9317",
-        "e81911b0d52080e44af8",
-        "ec0eb6f7949ec42a7d7d"
-      ],
-      "sample_titles": [
-        "VRCフィットボクシング集会",
-        "VRCフィットボクシング集会",
-        "VRCフィットボクシング集会"
-      ],
-      "category_distribution": {
-        "wellness": 34
-      },
-      "dominant_category": {
-        "value": "wellness",
-        "count": 34,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "fitness": 34
-      },
-      "event_mode_distribution": {
-        "in_world": 34
-      },
-      "matched_ontology_ids": {
-        "vrc-fit-boxing": 34
-      },
-      "official_links": [
-        {
-          "url": "https://x.com/fi_sound",
-          "label": "主催者公式X",
-          "kind": "official_x"
-        },
-        {
-          "url": "https://vrc.group/FITBOX.0291",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "vrcでボーっとする会",
-      "organizer": "VRCでボーっとする会",
+      "entity_id": "vrcごいた会",
+      "organizer": "VRCごいた会",
       "official_x_url": null,
       "official_website_url": null,
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 18,
-      "latest_observed_start": "2027-04-07T13:30:00Z",
+      "latest_observed_start": "2027-04-12T12:00:00Z",
       "sample_event_ids": [
-        "86c489e831fd1ed84b73",
-        "f39ff176351f152c8d0b",
-        "8337d04652d0c1c192dc",
-        "48d889fbcf742f0de5a0",
-        "6cc26c43cd920a97b2dc"
+        "b143ba4293fe2163849b",
+        "6af5c3f0add682836f08",
+        "64b27406a48c92a8158b",
+        "e24b16e1e9c0b871c199",
+        "d23a83e97fa7092d44a4"
       ],
       "sample_titles": [
-        "VRCでボーっとする会",
-        "VRCでボーっとする会",
-        "VRCでボーっとする会"
+        "VRCごいた会",
+        "VRCごいた会",
+        "VRCごいた会"
       ],
       "category_distribution": {
-        "wellness": 18
+        "game": 18
       },
       "dominant_category": {
-        "value": "wellness",
+        "value": "game",
+        "count": 18,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "tabletop": 18
+      },
+      "event_mode_distribution": {
+        "in_world": 18
+      },
+      "matched_ontology_ids": {
+        "vrc-goita": 18
+      },
+      "official_links": [
+        {
+          "url": "https://tokyo.goita.jp/sns/vrchat/",
+          "label": "能登ごいた保存会東京支部の案内",
+          "kind": "official_website"
+        },
+        {
+          "url": "https://vrchat.com/home/group/grp_de0301b7-4742-4f77-a592-fc921ff1945c",
+          "label": "VRChat Group",
+          "kind": "vrchat_group"
+        }
+      ]
+    },
+    {
+      "entity_id": "vrcゲームワールド部",
+      "organizer": "VRCゲームワールド部",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 18,
+      "latest_observed_start": "2027-04-12T12:00:00Z",
+      "sample_event_ids": [
+        "77ad873b276bd455f79d",
+        "d17a3bce46a825dbdede",
+        "3ad55634f48084bc1ae4",
+        "31dcbb8dc468771b2f46",
+        "9883cc2265677926f6d9"
+      ],
+      "sample_titles": [
+        "VRCゲームワールド部",
+        "VRCゲームワールド部",
+        "VRCゲームワールド部"
+      ],
+      "category_distribution": {
+        "game": 18
+      },
+      "dominant_category": {
+        "value": "game",
         "count": 18,
         "share": 1.0
       },
@@ -1209,247 +1246,20 @@
         "in_world": 18
       },
       "matched_ontology_ids": {
-        "vrc-idle-gathering": 18
+        "vrc-game-world-club": 18
       },
       "official_links": [
         {
-          "url": "https://x.com/VRC_bskai",
+          "url": "https://x.com/VRC_GWC",
           "label": "イベント公式X",
           "kind": "official_x"
         },
         {
-          "url": "https://vrc.group/BSKAI.0397",
+          "url": "https://vrc.group/0913.3316",
           "label": "VRChat Group",
           "kind": "vrchat_group"
         }
       ]
-    },
-    {
-      "entity_id": "vrc初心者ワールドツアー",
-      "organizer": "VRC初心者ワールドツアー",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 18,
-      "latest_observed_start": "2027-04-08T12:00:00Z",
-      "sample_event_ids": [
-        "fdbbca8341f807db7f67",
-        "84128f533c3bcdd547a2",
-        "9780270819928cecd01b",
-        "b7d2cf73a0e491db452d",
-        "28a4e4cf4976c3c38f18"
-      ],
-      "sample_titles": [
-        "VRC初心者ワールドツアー",
-        "VRC初心者ワールドツアー",
-        "VRC初心者ワールドツアー"
-      ],
-      "category_distribution": {
-        "world_tour": 18
-      },
-      "dominant_category": {
-        "value": "world_tour",
-        "count": 18,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "world_tour": 18
-      },
-      "event_mode_distribution": {
-        "in_world": 18
-      },
-      "matched_ontology_ids": {
-        "vrc-beginner-world-tour": 18
-      },
-      "official_links": [
-        {
-          "url": "https://vrchat.com/home/launch?worldId=wrld_20a3f7c6-9529-4af3-8bae-f60109a1b6ea",
-          "label": "公式ワールド",
-          "kind": "official_website"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_66c9286a-ad97-48dd-b21c-1b64122ac4ff/calendar/cal_2dc2fa59-470e-4bb6-b14d-7ed40b8039ee",
-          "label": "公式イベント案内",
-          "kind": "participation_guide"
-        }
-      ]
-    },
-    {
-      "entity_id": "ゆるゲmeet",
-      "organizer": "ゆるゲMEET",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 18,
-      "latest_observed_start": "2027-04-07T12:00:00Z",
-      "sample_event_ids": [
-        "72510225c9e0ca1dac52",
-        "db636efe1a393be6bf8f",
-        "9b9ca67a51072e9f6a43",
-        "03b7eed36cd8397fc241",
-        "a06982005ab2fc63a4f4"
-      ],
-      "sample_titles": [
-        "ゆるゲMEET",
-        "ゆるゲMEET",
-        "ゆるゲMEET"
-      ],
-      "category_distribution": {
-        "game": 18
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 18,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 18
-      },
-      "matched_ontology_ids": {
-        "yuruge-meet": 18
-      },
-      "official_links": [
-        {
-          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5/calendar/cal_0cfc20f2-aba2-4c15-8628-59212d1dc53f",
-          "label": "公式カレンダー",
-          "kind": "participation_guide"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "居酒屋なぞとき",
-      "organizer": "居酒屋なぞとき",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 18,
-      "latest_observed_start": "2027-04-08T13:30:00Z",
-      "sample_event_ids": [
-        "233e080906998260d795",
-        "3b791cc582aed02f5803",
-        "ea2c66d4b85a1aec2eb2",
-        "d00a6da5d1c4e4c3b49a",
-        "bd42cb642284fa9ec9d8"
-      ],
-      "sample_titles": [
-        "居酒屋なぞとき",
-        "居酒屋なぞとき",
-        "居酒屋なぞとき"
-      ],
-      "category_distribution": {
-        "game": 18
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 18,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "mystery": 18
-      },
-      "event_mode_distribution": {
-        "in_world": 18
-      },
-      "matched_ontology_ids": {},
-      "official_links": []
-    },
-    {
-      "entity_id": "水曜quest初心者の集い",
-      "organizer": "水曜Quest初心者の集い",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 18,
-      "latest_observed_start": "2027-04-07T12:00:00Z",
-      "sample_event_ids": [
-        "f5af77d1a960d20185c3",
-        "3404367832761c6fdbc4",
-        "0e89b4218dc43b883d0e",
-        "713d28f40a46916dfa6a",
-        "09983d224a5647e4aa2d"
-      ],
-      "sample_titles": [
-        "水曜Quest初心者の集い",
-        "水曜Quest初心者の集い",
-        "水曜Quest初心者の集い"
-      ],
-      "category_distribution": {
-        "community": 18
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 18,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 18
-      },
-      "event_mode_distribution": {
-        "in_world": 18
-      },
-      "matched_ontology_ids": {
-        "wednesday-quest-beginners": 18
-      },
-      "official_links": [
-        {
-          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca/calendar/cal_ffabe2fa-029c-427e-a20e-ec19ebfacb5f",
-          "label": "公式カレンダー",
-          "kind": "participation_guide"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "謎めぐり",
-      "organizer": "謎めぐり",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 18,
-      "latest_observed_start": "2027-04-07T12:00:00Z",
-      "sample_event_ids": [
-        "da22400d85ec403bda83",
-        "7ccb8c948ac3bf85238b",
-        "15a45d18ff8a0465d25f",
-        "6673d2afc488e6cd5012",
-        "4d51ffa516d5ffef4dde"
-      ],
-      "sample_titles": [
-        "謎めぐり",
-        "謎めぐり",
-        "謎めぐり"
-      ],
-      "category_distribution": {
-        "game": 18
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 18,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "mystery": 18
-      },
-      "event_mode_distribution": {
-        "in_world": 18
-      },
-      "matched_ontology_ids": {},
-      "official_links": []
     },
     {
       "entity_id": "https://x.com/exploit",
@@ -1510,13 +1320,13 @@
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 17,
-      "latest_observed_start": "2027-04-03T13:00:00Z",
+      "latest_observed_start": "2027-04-10T13:00:00Z",
       "sample_event_ids": [
+        "c91fd2121ce4938ef608",
         "99b44acb4f8e0c719853",
         "07ecda945292f26855b3",
         "593c6738def93e09c7b2",
-        "8f7522ca6cdd269abee5",
-        "0481116b9d5515238b98"
+        "8f7522ca6cdd269abee5"
       ],
       "sample_titles": [
         "Personally Match",
@@ -1561,13 +1371,13 @@
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 17,
-      "latest_observed_start": "2027-04-02T13:00:00Z",
+      "latest_observed_start": "2027-04-09T13:00:00Z",
       "sample_event_ids": [
+        "4546c4845e65ada3a222",
         "2e0dca5cb2e23579914e",
         "4a99471537f1d8e32d10",
         "34610fe712718fa1d1dd",
-        "c724ceec3defe289df04",
-        "81aa6842ac609b0edc59"
+        "c724ceec3defe289df04"
       ],
       "sample_titles": [
         "VR BLOOD RECALL 初心者説明会＆交流会",
@@ -1592,51 +1402,49 @@
       "official_links": []
     },
     {
-      "entity_id": "vrcごいた会",
-      "organizer": "VRCごいた会",
+      "entity_id": "vrcでボーっとする会",
+      "organizer": "VRCでボーっとする会",
       "official_x_url": null,
       "official_website_url": null,
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 17,
-      "latest_observed_start": "2027-04-05T12:00:00Z",
+      "latest_observed_start": "2027-04-07T13:30:00Z",
       "sample_event_ids": [
-        "6af5c3f0add682836f08",
-        "64b27406a48c92a8158b",
-        "e24b16e1e9c0b871c199",
-        "d23a83e97fa7092d44a4",
-        "6267dbd459fb357ba3c7"
+        "86c489e831fd1ed84b73",
+        "f39ff176351f152c8d0b",
+        "8337d04652d0c1c192dc",
+        "48d889fbcf742f0de5a0",
+        "6cc26c43cd920a97b2dc"
       ],
       "sample_titles": [
-        "VRCごいた会",
-        "VRCごいた会",
-        "VRCごいた会"
+        "VRCでボーっとする会",
+        "VRCでボーっとする会",
+        "VRCでボーっとする会"
       ],
       "category_distribution": {
-        "game": 17
+        "wellness": 17
       },
       "dominant_category": {
-        "value": "game",
+        "value": "wellness",
         "count": 17,
         "share": 1.0
       },
-      "subcategory_distribution": {
-        "tabletop": 17
-      },
+      "subcategory_distribution": {},
       "event_mode_distribution": {
         "in_world": 17
       },
       "matched_ontology_ids": {
-        "vrc-goita": 17
+        "vrc-idle-gathering": 17
       },
       "official_links": [
         {
-          "url": "https://tokyo.goita.jp/sns/vrchat/",
-          "label": "能登ごいた保存会東京支部の案内",
-          "kind": "official_website"
+          "url": "https://x.com/VRC_bskai",
+          "label": "イベント公式X",
+          "kind": "official_x"
         },
         {
-          "url": "https://vrchat.com/home/group/grp_de0301b7-4742-4f77-a592-fc921ff1945c",
+          "url": "https://vrc.group/BSKAI.0397",
           "label": "VRChat Group",
           "kind": "vrchat_group"
         }
@@ -1650,13 +1458,13 @@
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 17,
-      "latest_observed_start": "2027-04-02T13:00:00Z",
+      "latest_observed_start": "2027-04-09T13:00:00Z",
       "sample_event_ids": [
+        "62b8d06c5c66b5485899",
         "ae9d96e0dca9dd8dcd43",
         "1bf58b1ce61e18072dbe",
         "d247b8ee7da853b31bdf",
-        "0723033dde8065732e04",
-        "01001628bfbd5d23d2e1"
+        "0723033dde8065732e04"
       ],
       "sample_titles": [
         "VRCふれあい動物園",
@@ -1694,25 +1502,76 @@
       ]
     },
     {
-      "entity_id": "vrcゲームワールド部",
-      "organizer": "VRCゲームワールド部",
+      "entity_id": "vrc初心者ワールドツアー",
+      "organizer": "VRC初心者ワールドツアー",
       "official_x_url": null,
       "official_website_url": null,
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 17,
-      "latest_observed_start": "2027-04-05T12:00:00Z",
+      "latest_observed_start": "2027-04-08T12:00:00Z",
       "sample_event_ids": [
-        "d17a3bce46a825dbdede",
-        "3ad55634f48084bc1ae4",
-        "31dcbb8dc468771b2f46",
-        "9883cc2265677926f6d9",
-        "0e1f2179680046be9cb2"
+        "fdbbca8341f807db7f67",
+        "84128f533c3bcdd547a2",
+        "9780270819928cecd01b",
+        "b7d2cf73a0e491db452d",
+        "28a4e4cf4976c3c38f18"
       ],
       "sample_titles": [
-        "VRCゲームワールド部",
-        "VRCゲームワールド部",
-        "VRCゲームワールド部"
+        "VRC初心者ワールドツアー",
+        "VRC初心者ワールドツアー",
+        "VRC初心者ワールドツアー"
+      ],
+      "category_distribution": {
+        "world_tour": 17
+      },
+      "dominant_category": {
+        "value": "world_tour",
+        "count": 17,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "world_tour": 17
+      },
+      "event_mode_distribution": {
+        "in_world": 17
+      },
+      "matched_ontology_ids": {
+        "vrc-beginner-world-tour": 17
+      },
+      "official_links": [
+        {
+          "url": "https://vrchat.com/home/launch?worldId=wrld_20a3f7c6-9529-4af3-8bae-f60109a1b6ea",
+          "label": "公式ワールド",
+          "kind": "official_website"
+        },
+        {
+          "url": "https://vrchat.com/home/group/grp_66c9286a-ad97-48dd-b21c-1b64122ac4ff/calendar/cal_2dc2fa59-470e-4bb6-b14d-7ed40b8039ee",
+          "label": "公式イベント案内",
+          "kind": "participation_guide"
+        }
+      ]
+    },
+    {
+      "entity_id": "ゆるゲmeet",
+      "organizer": "ゆるゲMEET",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 17,
+      "latest_observed_start": "2027-04-07T12:00:00Z",
+      "sample_event_ids": [
+        "72510225c9e0ca1dac52",
+        "db636efe1a393be6bf8f",
+        "9b9ca67a51072e9f6a43",
+        "03b7eed36cd8397fc241",
+        "a06982005ab2fc63a4f4"
+      ],
+      "sample_titles": [
+        "ゆるゲMEET",
+        "ゆるゲMEET",
+        "ゆるゲMEET"
       ],
       "category_distribution": {
         "game": 17
@@ -1727,20 +1586,147 @@
         "in_world": 17
       },
       "matched_ontology_ids": {
-        "vrc-game-world-club": 17
+        "yuruge-meet": 17
       },
       "official_links": [
         {
-          "url": "https://x.com/VRC_GWC",
-          "label": "イベント公式X",
-          "kind": "official_x"
+          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5/calendar/cal_0cfc20f2-aba2-4c15-8628-59212d1dc53f",
+          "label": "公式カレンダー",
+          "kind": "participation_guide"
         },
         {
-          "url": "https://vrc.group/0913.3316",
+          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5",
           "label": "VRChat Group",
           "kind": "vrchat_group"
         }
       ]
+    },
+    {
+      "entity_id": "居酒屋なぞとき",
+      "organizer": "居酒屋なぞとき",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 17,
+      "latest_observed_start": "2027-04-08T13:30:00Z",
+      "sample_event_ids": [
+        "233e080906998260d795",
+        "3b791cc582aed02f5803",
+        "ea2c66d4b85a1aec2eb2",
+        "d00a6da5d1c4e4c3b49a",
+        "bd42cb642284fa9ec9d8"
+      ],
+      "sample_titles": [
+        "居酒屋なぞとき",
+        "居酒屋なぞとき",
+        "居酒屋なぞとき"
+      ],
+      "category_distribution": {
+        "game": 17
+      },
+      "dominant_category": {
+        "value": "game",
+        "count": 17,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "mystery": 17
+      },
+      "event_mode_distribution": {
+        "in_world": 17
+      },
+      "matched_ontology_ids": {},
+      "official_links": []
+    },
+    {
+      "entity_id": "水曜quest初心者の集い",
+      "organizer": "水曜Quest初心者の集い",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 17,
+      "latest_observed_start": "2027-04-07T12:00:00Z",
+      "sample_event_ids": [
+        "f5af77d1a960d20185c3",
+        "3404367832761c6fdbc4",
+        "0e89b4218dc43b883d0e",
+        "713d28f40a46916dfa6a",
+        "09983d224a5647e4aa2d"
+      ],
+      "sample_titles": [
+        "水曜Quest初心者の集い",
+        "水曜Quest初心者の集い",
+        "水曜Quest初心者の集い"
+      ],
+      "category_distribution": {
+        "community": 17
+      },
+      "dominant_category": {
+        "value": "community",
+        "count": 17,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "social": 17
+      },
+      "event_mode_distribution": {
+        "in_world": 17
+      },
+      "matched_ontology_ids": {
+        "wednesday-quest-beginners": 17
+      },
+      "official_links": [
+        {
+          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca/calendar/cal_ffabe2fa-029c-427e-a20e-ec19ebfacb5f",
+          "label": "公式カレンダー",
+          "kind": "participation_guide"
+        },
+        {
+          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca",
+          "label": "VRChat Group",
+          "kind": "vrchat_group"
+        }
+      ]
+    },
+    {
+      "entity_id": "謎めぐり",
+      "organizer": "謎めぐり",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 17,
+      "latest_observed_start": "2027-04-07T12:00:00Z",
+      "sample_event_ids": [
+        "da22400d85ec403bda83",
+        "7ccb8c948ac3bf85238b",
+        "15a45d18ff8a0465d25f",
+        "6673d2afc488e6cd5012",
+        "4d51ffa516d5ffef4dde"
+      ],
+      "sample_titles": [
+        "謎めぐり",
+        "謎めぐり",
+        "謎めぐり"
+      ],
+      "category_distribution": {
+        "game": 17
+      },
+      "dominant_category": {
+        "value": "game",
+        "count": 17,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "mystery": 17
+      },
+      "event_mode_distribution": {
+        "in_world": 17
+      },
+      "matched_ontology_ids": {},
+      "official_links": []
     },
     {
       "entity_id": "しーぷかふぇ",
@@ -1750,18 +1736,18 @@
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 16,
-      "latest_observed_start": "2027-03-27T14:00:00Z",
+      "latest_observed_start": "2027-04-10T14:00:00Z",
       "sample_event_ids": [
+        "98ac0796766e2ee1a6fc",
+        "a91587911339b3f40a4a",
         "5bdd754e3f7638830914",
         "5e4257ca8d1125cf1f47",
-        "4f9d48ec012476167283",
-        "e33591edce60857147d5",
-        "5291da57e6b99e674319"
+        "4f9d48ec012476167283"
       ],
       "sample_titles": [
-        "しーぷかふぇ 第4土曜 第二部",
-        "しーぷかふぇ 第4土曜 第一部",
-        "しーぷかふぇ 第2土曜 第二部"
+        "しーぷかふぇ 第2土曜 第二部",
+        "しーぷかふぇ 第2土曜 第一部",
+        "しーぷかふぇ 第4土曜 第二部"
       ],
       "category_distribution": {
         "community": 16
@@ -1788,18 +1774,18 @@
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 11,
-      "latest_observed_start": "2027-03-30T12:00:00Z",
+      "latest_observed_start": "2027-04-10T12:00:00Z",
       "sample_event_ids": [
+        "903984299928f307f4b5",
         "b65b765fdd5f9369ce30",
         "3890ce097a86fcb87d71",
         "b21a2d03b91c46157489",
-        "42e7fca5edb44a672030",
-        "829cde884bb4b0c8ab72"
+        "42e7fca5edb44a672030"
       ],
       "sample_titles": [
+        "VR研究カフェ（毎月10日）",
         "VR研究カフェ（毎月30日）",
-        "VR研究カフェ（毎月20日）",
-        "VR研究カフェ（毎月10日）"
+        "VR研究カフェ（毎月20日）"
       ],
       "category_distribution": {
         "technology": 11
@@ -1899,3709 +1885,6 @@
       },
       "matched_ontology_ids": {},
       "official_links": []
-    },
-    {
-      "entity_id": "https://x.com/kvreyu3",
-      "organizer": "@Kvreyu3",
-      "official_x_url": "https://x.com/Kvreyu3",
-      "official_website_url": "https://note.com/kureyu123125/n/n4ac57a03ff16",
-      "image_url": "https://pbs.twimg.com/media/HXp6JG9bsAAtbpl.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 4,
-      "latest_observed_start": "2027-02-06T12:00:00Z",
-      "sample_event_ids": [
-        "db25a087e51d8248b48a",
-        "198279ed2f7315a7f152",
-        "bcc7082678517edfd840",
-        "occ_2c9f9df249f0402c5c96"
-      ],
-      "sample_titles": [
-        "【 告知 】 RESONARK 非公式定期イベント『Reunison』 開催決定 ！ 日時 ：毎月 第1・第3土曜 21:00~ （初回 開催 26/12/05） 場所： VRChat （ G…",
-        "【 告知 】 RESONARK 非公式定期イベント『Reunison』 開催決定 ！ 日時 ：毎月 第1・第3土曜 21:00~ （初回 開催 26/12/05） 場所： VRChat （ G…",
-        "【 告知 】 RESONARK 非公式定期イベント『Reunison』 開催決定 ！ 日時 ：毎月 第1・第3土曜 21:00~ （初回 開催 26/12/05） 場所： VRChat （ G…"
-      ],
-      "category_distribution": {
-        "other": 4
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 4,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 4
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/Kvreyu3/status/2124144481691914376",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Kvreyu3/status/2124144481691914376?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Kvreyu3",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/tanu2_2525vrc",
-      "organizer": "@Tanu2_2525VRC",
-      "official_x_url": "https://x.com/Tanu2_2525VRC",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 4,
-      "latest_observed_start": "2027-01-01T13:00:00Z",
-      "sample_event_ids": [
-        "38764e6c4e47b4768210",
-        "13c2890fb46f5b6d2e42",
-        "ad71f5e5b0b4402f6bf6",
-        "b3b2e9c120d4cf420155"
-      ],
-      "sample_titles": [
-        "@sutanmiJPN 毎週金曜 22時から 開催 してる VRC イベント推しえ合おう 交流会 、いかがでしょうか…！ 自分が布教したいイベント、逆に布教してもらいたいイベントさんが毎週集ま…",
-        "@sutanmiJPN 毎週金曜 22時から 開催 してる VRC イベント推しえ合おう 交流会 、いかがでしょうか…！ 自分が布教したいイベント、逆に布教してもらいたいイベントさんが毎週集ま…",
-        "@sutanmiJPN 毎週金曜 22時から 開催 してる VRC イベント推しえ合おう 交流会 、いかがでしょうか…！ 自分が布教したいイベント、逆に布教してもらいたいイベントさんが毎週集ま…"
-      ],
-      "category_distribution": {
-        "community": 4
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 4,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 4
-      },
-      "event_mode_distribution": {
-        "in_world": 4
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_eveoshi/status/2093624711980699718",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Tanu2_2525VRC/status/2130554338481500352?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Tanu2_2525VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_loupaffame",
-      "organizer": "@vrc_loupaffame",
-      "official_x_url": "https://x.com/vrc_loupaffame",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HX26aiVa8AAlkV9.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 4,
-      "latest_observed_start": "2027-02-02T13:00:00Z",
-      "sample_event_ids": [
-        "bb2b9bffd7e4da92b855",
-        "e419cb575ddcc9f38792",
-        "80f208c59ee1dbbf88e6",
-        "occ_5d140260ac302641cba1"
-      ],
-      "sample_titles": [
-        "🐾キャストオフショット🐾 VRC ユーザ名：「Ruri834」 @vr_ruri834 #ルーアファミー は毎月第1,第3 火曜日 、22:00-23:00で開店中。 次回営業日は都合上、12…",
-        "🐾キャストオフショット🐾 VRC ユーザ名：「Ruri834」 @vr_ruri834 #ルーアファミー は毎月第1,第3 火曜日 、22:00-23:00で開店中。 次回営業日は都合上、12…",
-        "🐾キャストオフショット🐾 VRC ユーザ名：「Ruri834」 @vr_ruri834 #ルーアファミー は毎月第1,第3 火曜日 、22:00-23:00で開店中。 次回営業日は都合上、12…"
-      ],
-      "category_distribution": {
-        "performance": 4
-      },
-      "dominant_category": {
-        "value": "performance",
-        "count": 4,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "show": 4
-      },
-      "event_mode_distribution": {
-        "in_world": 4
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrc_loupaffame/status/2125061862379131226",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_loupaffame/status/2125061862379131226?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_loupaffame",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_ta_hub",
-      "organizer": "@vrc_ta_hub",
-      "official_x_url": "https://x.com/vrc_ta_hub",
-      "official_website_url": "https://vrc-ta-hub.com/community/19/",
-      "image_url": "https://pbs.twimg.com/media/HYqcZzWb0AEDj_q.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 4,
-      "latest_observed_start": "2027-01-14T13:00:00Z",
-      "sample_event_ids": [
-        "ab349204610b4f15f3c8",
-        "7962c7aa3e6d532c48a0",
-        "877ba8460a86143a87df",
-        "0de89c516979b7866ada"
-      ],
-      "sample_titles": [
-        "1/14(木) 22:00~ 個人開発集会 八神翔大@アイシーエスさん（@shotayagami）「信号機の Bluetooth 信号を仕様書なしで読んでみた」 街中の電波を解析して仕組みを解…",
-        "12/31(木) 22:00~ 個人開発集会 namake monoさん（@NM_MnTofficial）「AIを用いたクリエイターはこの1年で何をしたのか」 劇的に変化した制作現場のリアルと…",
-        "12/17(木) 22:00~ 個人開発集会 8yazakiさん（@vr_8yazaki）「個人情報レスのwebサービス開発（仮名）」 開発者の責任を減らしつつ利便性を保つ設計のヒントをぜひ聞…"
-      ],
-      "category_distribution": {
-        "technology": 4
-      },
-      "dominant_category": {
-        "value": "technology",
-        "count": 4,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "research": 3,
-        "engineering": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 4
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrc_ta_hub/status/2123260509348929783",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/vrc_ta_hub/status/2124337339090747520",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/vrc_ta_hub/status/2128685742717300798",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/vrc_ta_hub/status/2129411020389286119",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_ta_hub/status/2123260509348929783?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_ta_hub/status/2124337339090747520?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_ta_hub/status/2128685742717300798?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_ta_hub/status/2129411020389286119?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_ta_hub",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/autonomy_event",
-      "organizer": "@AUTONOMY_event",
-      "official_x_url": "https://x.com/AUTONOMY_event",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2130318583284830208/img/FPc2Hj7J-18xXj5g.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 2,
-      "latest_observed_start": "2026-12-11T18:20:00Z",
-      "sample_event_ids": [
-        "occ_865ea2164a20eea9a264",
-        "occ_62ed0d72dc23312f2f9f"
-      ],
-      "sample_titles": [
-        "❖━━━＼出演者PR動画公開！／━━━❖ 【Vket公認】 VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter ❖━━━━━━━…",
-        "❖━━━＼出演者PR動画公開！／━━━❖ 【Vket公認】 VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter ❖━━━━━━━…"
-      ],
-      "category_distribution": {
-        "music": 2
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 2,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 2
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129772901343879181",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129772902442545373",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129772903847911768",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129772904451899830",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129863486033531063",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129863486364582362",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129863494476648785",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2129863512520278524",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130135279977603088",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130135281441673359",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130135285354971561",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130135287594705097",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130135291172360682",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130225874826039778",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130225884363719074",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130497668845559833",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130497670397493643",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130497671773167997",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130497677024698375",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130497686675595503",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130588268022382707",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130588269322613239",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130588270044344612",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130588274070831439",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2130588276927115487",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/AUTONOMY_event",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/crawd",
-      "organizer": "@Crawd",
-      "official_x_url": "https://x.com/Crawd",
-      "official_website_url": "https://note.com/crawd/n/n0c8dee421d0e",
-      "image_url": "https://pbs.twimg.com/media/HZAqOksacAAcwkc.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 2,
-      "latest_observed_start": "2026-12-10T13:00:00Z",
-      "sample_event_ids": [
-        "f5692e1eb2a120cfbfcd",
-        "9770d8ea8e7e40092b00"
-      ],
-      "sample_titles": [
-        "こちら 明日 22時 開催 です！ 過去の イベント の様子は「 VRC 初心者交流所」のタグから参照できます。 参加 しようか迷っている方は参考にしてみて下さい！ # VRChat 始めまし…",
-        "次回の「 VRC 初心者交流所」 開催告知 となります！ イベントの詳細な内容は下記Note記事を参照して下さい。 https://t.co/C42mMwkY6B 予め下記URLから「Add …"
-      ],
-      "category_distribution": {
-        "community": 2
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 2,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 2
-      },
-      "event_mode_distribution": {
-        "in_world": 2
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/Crawd/status/2130249188873326740",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Crawd/status/2130249188873326740?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Crawd/status/2130603367475097987?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Crawd",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/tennyoyuivridol",
-      "organizer": "@TennyoYuiVRIDOL",
-      "official_x_url": "https://x.com/TennyoYuiVRIDOL",
-      "official_website_url": "https://www.youtube.com/watch?v=co0BkJXRfjk",
-      "image_url": "https://pbs.twimg.com/media/HY9zrFyWYAMWzXz.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 2,
-      "latest_observed_start": "2026-12-13T13:00:00Z",
-      "sample_event_ids": [
-        "842ba0f74a4c271e17b9",
-        "c510bf3450edc61fdafe"
-      ],
-      "sample_titles": [
-        "💕VKET 路上ライブ💕 📅 12.13 SUN/日 🕙 22:00 JST OPEN 🎀 VRChat ｜ Group + / TENSHI.3907 ‼️ YouTube https://…",
-        "🩷 #Vket ワールドホップ 💛 📅 12.10 THU/木 🕙 Open : 21:30 JST 🎀 VRChat ｜ Group + / TENSHI.3907 ‼️ YouTube h…"
-      ],
-      "category_distribution": {
-        "music": 1,
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 0.5
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "hybrid": 2
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/TennyoYuiVRIDOL/status/2128425550687379683",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/TennyoYuiVRIDOL/status/2129856612412043539",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/TennyoYuiVRIDOL/status/2130048423441191370",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/TennyoYuiVRIDOL/status/2129856612412043539?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/TennyoYuiVRIDOL/status/2130048423441191370?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/TennyoYuiVRIDOL",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_worldtour",
-      "organizer": "@VRC_WorldTour",
-      "official_x_url": "https://x.com/VRC_WorldTour",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYvoIekbkAA6ytS.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 2,
-      "latest_observed_start": "2026-12-11T13:00:00Z",
-      "sample_event_ids": [
-        "49e21031ab63667a0aba",
-        "696dbc33e288ec15c1e1"
-      ],
-      "sample_titles": [
-        "【 VRC世界旅行EX 】 🎄祭壇と聖夜のかたち🎄 🗓️ 開催日時 12/11（金）22:00〜23:00 12/22（火）22:00〜23:00 ※両日とも同じ内容です 12月の VRC世界…",
-        "🎄【 VRC世界旅行EX 】🎄 明日22:00〜23:00 「祭壇と聖夜のかたち」 開催 です! フランス・イギリス・ルーマニアの教会をめぐって、祭壇のちがいと各国のクリスマスの過ごし方を見に…"
-      ],
-      "category_distribution": {
-        "world_tour": 2
-      },
-      "dominant_category": {
-        "value": "world_tour",
-        "count": 2,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "sightseeing": 2
-      },
-      "event_mode_distribution": {
-        "in_world": 2
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_WorldTour/status/2129138710793035884",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/VRC_WorldTour/status/2130950662104002666",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_WorldTour/status/2129138710793035884?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_WorldTour/status/2130950662104002666?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_WorldTour",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrca_dan",
-      "organizer": "@vrca_dan",
-      "official_x_url": "https://x.com/vrca_dan",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HW_0BdWbIAAiA7a.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 2,
-      "latest_observed_start": "2026-12-11T12:00:00Z",
-      "sample_event_ids": [
-        "7e29a99d540f6ea6e54e",
-        "7ed754997b786bf2f7f2"
-      ],
-      "sample_titles": [
-        "🚨✨重大 告知 ！！！ ✨🚨 VRC A-POP DANCE NIGHT # VRC えーだん ✨Vol.1 開催決定 ✨ 📅 2026.12.11（金） 🕘 21:00 START 今回ゲス…",
-        "🚨✨重大 告知 ！！！ ✨🚨 VRC A-POP DANCE NIGHT # VRC えーだん ✨Vol.1 開催決定 ✨ 📅 2026.12.11（金） 🕘 21:00 START 今回ゲス…"
-      ],
-      "category_distribution": {
-        "music": 2
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 2,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "dance": 2
-      },
-      "event_mode_distribution": {
-        "in_world": 2
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrca_dan/status/2121182259663548522",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/vrca_dan/status/2127602350630346978",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrca_dan/status/2121182259663548522?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrca_dan/status/2127602350630346978?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrca_dan",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vthanks_v",
-      "organizer": "@VThanks_V",
-      "official_x_url": "https://x.com/VThanks_V",
-      "official_website_url": "https://vthanks.jp/market/product?productId=1020",
-      "image_url": "https://pbs.twimg.com/media/HZKcXsZbgAAAR-b.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 2,
-      "latest_observed_start": "2026-12-12T12:00:00Z",
-      "sample_event_ids": [
-        "9c9781b7d6410e04145a",
-        "439b5cc8a9002a8e5409"
-      ],
-      "sample_titles": [
-        "【 本日 のピックアップ🎫】 👗EYECLO新衣装の 展示会 （来場者特典あり） 新作3D衣装を VRChat で先行公開✨ 自由入退場OK＆来場者全員に既存衣装1着をプレゼント🎁 締切は 本…",
-        "【🎫VThanks公式 説明会 チケット配布中】 VRChat での「ありがとう」を、活動の力に。 VThanksの活用方法などを、開発者・運営が直接ご紹介します！ 本日 21時より 開催 予…"
-      ],
-      "category_distribution": {
-        "art": 1,
-        "technology": 1
-      },
-      "dominant_category": {
-        "value": "art",
-        "count": 1,
-        "share": 0.5
-      },
-      "subcategory_distribution": {
-        "engineering": 1,
-        "exhibition": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 2
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VThanks_V/status/2130913554157178931",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/VThanks_V/status/2130937529088332174",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VThanks_V/status/2130913554157178931?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VThanks_V/status/2130937529088332174?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VThanks_V",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/wondernote_info",
-      "organizer": "@wondernote_info",
-      "official_x_url": "https://x.com/wondernote_info",
-      "official_website_url": "https://wondernote.net/event/24627f01-0f6c-4e4a-b693-c0727ac928c4",
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 2,
-      "latest_observed_start": "2026-12-09T14:00:00Z",
-      "sample_event_ids": [
-        "898ef26f6f07a79ce481",
-        "7c9df414f8fa2a7f5f3b"
-      ],
-      "sample_titles": [
-        "【本日の注目イベント✨】 🕒12/9(水) 23:00～ 🟠 VRC 喫茶三光鳥【喫茶店イベント】🟠 毎週水曜23時～、土・日曜22時～ OPEN の雑談イベントです！ 狭い喫茶店の店内で、い…",
-        "【本日の注目イベント✨】 🕒12/9(水) 23:00～ 🟠【特別ゲスト営業】🎯 VRC Darts Bar『secret base』🟠 大人の秘密基地をイメージした VRC ダーツバーイベン…"
-      ],
-      "category_distribution": {
-        "community": 2
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 2,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "bar": 1,
-        "cafe": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 2
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://x.com/wondernote_info/status/2130600844131541017?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/wondernote_info/status/2130602107422290065?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/wondernote_info",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/adhoc_rm",
-      "organizer": "@AdHoc_RM",
-      "official_x_url": "https://x.com/AdHoc_RM",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZFafDNbEAA24bz.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T13:00:00Z",
-      "sample_event_ids": [
-        "823130b02f8db364363d"
-      ],
-      "sample_titles": [
-        "本日22時からは オープン マイク！ VRC 初心者、 VRC の音楽に初めて触れる方にも スタッフが使い方をご案内します！ 誰でも当日受付OK！ 歌いに来てみたい方はぜひ一度遊びにいらしてく…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/AdHoc_RM/status/2130584470776627680",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/AdHoc_RM/status/2130584470776627680?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/AdHoc_RM",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/attrazione_vrc",
-      "organizer": "@Attrazione_VRC",
-      "official_x_url": "https://x.com/Attrazione_VRC",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY7udl4a4AAauqS.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-19T13:00:00Z",
-      "sample_event_ids": [
-        "ed10cf13e688a67fc237"
-      ],
-      "sample_titles": [
-        "姫様へ 今年最後の大狂宴 最高の男たちで〆くくれ！！ VRC で1番ド派手なホスイベ 悪い男達が彩る祭典 『Attrazione』 今、扉が開く 12月度 通常営業 は12月19日 22時始動…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/Attrazione_VRC/status/2129902218941964686",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Attrazione_VRC/status/2129902218941964686?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Attrazione_VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/azumano_jam",
-      "organizer": "@azumano_jam",
-      "official_x_url": "https://x.com/azumano_jam",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZAm2bEaQAEzjFs.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T13:00:00Z",
-      "sample_event_ids": [
-        "f6aa20a8bd0e91c3081b"
-      ],
-      "sample_titles": [
-        "人身売買闇オークション VRChat イベント「Obedience AUCTION」 2026年12月10日（木）22:00～24:00 開催決定 ！ 主人と奴隷に別れてRP交流！初心者、見学…"
-      ],
-      "category_distribution": {
-        "performance": 1
-      },
-      "dominant_category": {
-        "value": "performance",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "show": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/azumano_jam/status/2130245621793849788",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/azumano_jam/status/2130245621793849788?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/azumano_jam",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/bubuyog39",
-      "organizer": "@bubuyog39",
-      "official_x_url": "https://x.com/bubuyog39",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY8GI5qawAABvpd.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T09:30:00Z",
-      "sample_event_ids": [
-        "82f25f1f6e88eedb0506"
-      ],
-      "sample_titles": [
-        "『お知らせ』 #PARACROSS #PARACROSS2026Winter ━━━━━━━━━━━━━━ 📅 12/13(日) 🔥 18:30 OPEN / 19:00 START 📍 VR…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/ChannelGge/status/2128408170297213425",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/bubuyog39/status/2130135285375852978",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/bubuyog39/status/2130135285375852978?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/bubuyog39",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/cafe_garnet0721",
-      "organizer": "@Cafe_garnet0721",
-      "official_x_url": "https://x.com/Cafe_garnet0721",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZIo3N_aAAALKNF.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T10:00:00Z",
-      "sample_event_ids": [
-        "b219faad725bb0705187"
-      ],
-      "sample_titles": [
-        "12/10 19:00 営業 です‼✨ 『ずっと来てみたかった』『気になっていた』 ありがとうございます(´;ω;｀) 皆で楽しい VRC になる事を共有しましょう❣✨ # VRChat # …"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "cafe": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/Cafe_garnet0721/status/2130811485056352502",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Cafe_garnet0721/status/2130811485056352502?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Cafe_garnet0721",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/casa_di_luce_vr",
-      "organizer": "@casa_di_luce_vr",
-      "official_x_url": "https://x.com/casa_di_luce_vr",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYgCqDraQAIIA18.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-14T13:00:00Z",
-      "sample_event_ids": [
-        "47d878eadf2f567c4795"
-      ],
-      "sample_titles": [
-        "♦️•♣•━━ VRChat キャバレー Casa Di Luce 営業のお知らせ ━━•♠•❤️ 👠12月14日(月) 22:00 OPEN 事前抽選エントリー枠をご用意できる予定でおります…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/casa_di_luce_vr/status/2127960949739155966",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/casa_di_luce_vr/status/2127960949739155966?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/casa_di_luce_vr",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/chaya_shinano",
-      "organizer": "@CHAYA_SHINANO",
-      "official_x_url": "https://x.com/CHAYA_SHINANO",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2027-01-11T13:00:00Z",
-      "sample_event_ids": [
-        "6edca1b769ed885a8da2"
-      ],
-      "sample_titles": [
-        "【重大 告知 】 なんとしなの茶屋が初のコラボ 営業 を行います✨ 2025年10月 VRC 同期会様の グループ ＋ インスタンス での 開催 です❕ 開催 は1/11(月)22:00〜です…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "application_deadline": 1
-      },
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/202510VRC/status/2130625046641258990",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/CHAYA_SHINANO/status/2130823230953083135?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/CHAYA_SHINANO",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/chieka_quantizd",
-      "organizer": "@chieka_quantizd",
-      "official_x_url": "https://x.com/chieka_quantizd",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYSpi-ub0AAJbNN.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-19T12:00:00Z",
-      "sample_event_ids": [
-        "9fc40a9b08a46f33315d"
-      ],
-      "sample_titles": [
-        "【 告知 】 第１回「 VRC 小説書き集会」を 開催 します。 日時 ：12月19日（土）21時～22時 参加 方法：「 VRC 小説書き集会」の Group Publicに join （A…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/chieka_quantizd/status/2127017883540844791",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/chieka_quantizd/status/2127017883540844791?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/chieka_quantizd",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/cnclub_vr",
-      "organizer": "@cnclub_vr",
-      "official_x_url": "https://x.com/cnclub_vr",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZEa6M8asAAK0PU.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-27T05:00:00Z",
-      "sample_event_ids": [
-        "bbee314ef1f90cdf57de"
-      ],
-      "sample_titles": [
-        "🎞️ LIVE情報 ⚡️ #CNClub 12/27（日）Cinematic Neon Club の VRワンマンライブ 『L’Ève Future』昼・夜の2公演を 開催 します！ ◤ LI…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/cnclub_vr/status/2130516309230354748",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/cnclub_vr/status/2130516309230354748?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/cnclub_vr",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/deden_vrc",
-      "organizer": "@Deden_VRC",
-      "official_x_url": "https://x.com/Deden_VRC",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-11T18:20:00Z",
-      "sample_event_ids": [
-        "d13f484abf8ba5d90bca"
-      ],
-      "sample_titles": [
-        "【LIVE 告知 】 ついに今週末！ 開場 は17:30からでーす！ VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter 🗓 開…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "hybrid": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/AUTONOMY_event/status/2113194668108476799",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Deden_VRC/status/2129783196044927464?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Deden_VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/devicube_vrc",
-      "organizer": "@devicube_vrc",
-      "official_x_url": "https://x.com/devicube_vrc",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZKiGembIAAHdDd.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T12:55:00Z",
-      "sample_event_ids": [
-        "adcd25d0476567191b0f"
-      ],
-      "sample_titles": [
-        "💜12/10(木) 本日 もでびきゅーぶ！ 営業 です💜 ■参加方法 ① 開催 時間までにILに フレンド申請 ② 21:55に同アカウントへ「 Request Invite 」を1回まで送信…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/devicube_vrc/status/2130945796149592205",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/devicube_vrc/status/2130945796149592205?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/devicube_vrc",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/djp_vrc",
-      "organizer": "@DJP_VRC",
-      "official_x_url": "https://x.com/DJP_VRC",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZFegs7aIAAH3co.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T13:00:00Z",
-      "sample_event_ids": [
-        "ba921e2321fafbe75cc3"
-      ],
-      "sample_titles": [
-        "【非公式】麻枝准さん作品の思い出を語る会 数々の素晴らしい物語と音楽を届けてくださった麻枝准さんへの感謝を込め、ファン有志で思い出を静かに語り合う集まりを 開催 します。 ■ 開催日時 202…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/DJP_VRC/status/2130604115126530322",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/DJP_VRC/status/2130604115126530322?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/DJP_VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/eiuau_",
-      "organizer": "@EiuAu_",
-      "official_x_url": "https://x.com/EiuAu_",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY2CYI9bwAAeY1L.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-15T12:45:00Z",
-      "sample_event_ids": [
-        "82a3c30b685d4e77bfc5"
-      ],
-      "sample_titles": [
-        "#詠羽あう生誕祭2026 第二弾 VRChat イマーシブ ライブイベント 『 _ho? 』 #詠羽あう生誕ライブ2026 2026.12.15 OPEN 21:45 START 22:00 …"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/EiuAu_/status/2129501555921739958",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/EiuAu_/status/2129501555921739958?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/EiuAu_",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/glucosamine_vrc",
-      "organizer": "@Glucosamine_vrc",
-      "official_x_url": "https://x.com/Glucosamine_vrc",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T12:00:00Z",
-      "sample_event_ids": [
-        "7b662ac00640e7bd8491"
-      ],
-      "sample_titles": [
-        "#2023年12月 VRC 同期会 【お知らせ】 12/12(土) 21時 から 第28回23年12月 VRC 同期会 を開催いたします！ 【 参加方法 】 23年12月同期会グループインスタ…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://x.com/Glucosamine_vrc/status/2129199617040584858?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Glucosamine_vrc",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/harun0kaze_vr",
-      "organizer": "@harun0kaze_VR",
-      "official_x_url": "https://x.com/harun0kaze_VR",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYV6ATmXgAEw3y8.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T12:00:00Z",
-      "sample_event_ids": [
-        "0afa83cebdbe4c668d11"
-      ],
-      "sample_titles": [
-        "＼12月の開店スケジュール🐑／ VRChat イベント「悩める子羊カフェ」 今月は以下の日程で オープン します！ 📅 日時： ① 12月12日（土）21:00 〜 22:30 ② 12月26…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "cafe": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/harun0kaze_VR/status/2127240546804494576",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/harun0kaze_VR/status/2127240546804494576?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/harun0kaze_VR",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/hotelqadesh_vrc",
-      "organizer": "@HOTELQADESH_VRC",
-      "official_x_url": "https://x.com/HOTELQADESH_VRC",
-      "official_website_url": "https://onl.tw/RSMJxAC",
-      "image_url": "https://pbs.twimg.com/media/HY7KDA5aUAA_zKH.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T14:00:00Z",
-      "sample_event_ids": [
-        "21bd4ed8c6defde74e7a"
-      ],
-      "sample_titles": [
-        "◤◢◤◢◤◢◤◢◤◢◤◢ 今週末 開催 ‼️ VRChat イベント情報 ◤◢◤◢◤◢◤◢◤◢◤◢ 殺し屋ロールプレイ人狼イベント 「ホテル・カデシュ：ダモクレス」 開催 !! ✅12/12(…"
-      ],
-      "category_distribution": {
-        "game": 1
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "tabletop": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/HOTELQADESH_VRC/status/2129861426017923447",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/HOTELQADESH_VRC/status/2129861847469670898",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/HOTELQADESH_VRC/status/2129861847469670898?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/HOTELQADESH_VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/inu_noyo1",
-      "organizer": "@inu_noyo1",
-      "official_x_url": "https://x.com/inu_noyo1",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZEv6jBawAAHrJr.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T12:00:00Z",
-      "sample_event_ids": [
-        "78f6cf97c948ba385dca"
-      ],
-      "sample_titles": [
-        "@sutanmiJPN VRChat 上で大喜利イベントを企画・運営しております、inu_noyo1と申します。 これまで大会や ライブイベント などを 開催 しており、直近では12月13日（…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/inu_noyo1/status/2130536789568082043",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/inu_noyo1/status/2130536789568082043?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/inu_noyo1",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/ishiki_emo",
-      "organizer": "@ishiki_emo",
-      "official_x_url": "https://x.com/ishiki_emo",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY_D2ntaoAACt1-.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T12:00:00Z",
-      "sample_event_ids": [
-        "1d51c62221efcfb8fd5d"
-      ],
-      "sample_titles": [
-        "✨️お知らせ✨️ 2015年頃からオンラインゲームで相談所をしていた精神科医のQwerty先生と、 VRChat で相談を続けてきた私。 「メタバースならではの相談の良さと難しさ」を、ゆるっと…"
-      ],
-      "category_distribution": {
-        "game": 1
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/ishiki_emo/status/2130136551669785076",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/ishiki_emo/status/2130136551669785076?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/ishiki_emo",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/kf16_65",
-      "organizer": "@KF16_65",
-      "official_x_url": "https://x.com/KF16_65",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-11T13:00:00Z",
-      "sample_event_ids": [
-        "03ce36139386e0cb2275"
-      ],
-      "sample_titles": [
-        "宇推くりあさんのライブパフォーマンスを見るために VRC をセットアップしたものの、それ以来あまり VRC を使っていないファンの皆さんへ、本当にクールなものを披露する ワールドツアー を 開…"
-      ],
-      "category_distribution": {
-        "world_tour": 1
-      },
-      "dominant_category": {
-        "value": "world_tour",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "world_tour": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/KF16_65/status/2092050035231850634",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/KF16_65/status/2127603050999316829?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/KF16_65",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/kohadachaan",
-      "organizer": "@kohadachaan",
-      "official_x_url": "https://x.com/kohadachaan",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY-HMt_acAAO6DB.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T12:00:00Z",
-      "sample_event_ids": [
-        "06983792a69993448495"
-      ],
-      "sample_titles": [
-        "12/9(水)、21:00から、たまごまごさんのお誕生日会を VRChat で 開催 します！普段から親しい方、たまごまごさんとお話してみたい方はぜひお越しください！ 📅イベント 開催 ：12…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/kohadachaan/status/2130070854591746117",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/kohadachaan/status/2130070854591746117?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/kohadachaan",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/mahiro_ffxi",
-      "organizer": "@mahiro_ffxi",
-      "official_x_url": "https://x.com/mahiro_ffxi",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY3XkjtbcAACkpy.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T13:00:00Z",
-      "sample_event_ids": [
-        "d8e880a5852f69a413ce"
-      ],
-      "sample_titles": [
-        "🎄おしらせ🎉 12/12(土)に VRC 内で第21回TGardeN 交流会 を 開催 します！ 時間：22:00～23:00 インスタンス：グループ＋ 参加 方法：mahiro_vrにフレン…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/mahiro_ffxi/status/2129595399296237573",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/mahiro_ffxi/status/2129595399296237573?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/mahiro_ffxi",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/maru17_vrc",
-      "organizer": "@maru17_vrc",
-      "official_x_url": "https://x.com/maru17_vrc",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYf_oGQbUAA-maL.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T13:00:00Z",
-      "sample_event_ids": [
-        "1625e3d90b4128837a86"
-      ],
-      "sample_titles": [
-        "【 VRCイベント告知 】 SUMMER of DREAMS 6th 2026/12/12（土）22:00～（JST） 音楽に酔い、空気に癒される。 大人のための、ラグジュアリー・プールパーテ…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/maru17_vrc/status/2127961451910578599",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/maru17_vrc/status/2127961451910578599?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/maru17_vrc",
-          "label": "公式X",
-          "kind": "official_x"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_468273b7-8e0c-4d77-8006-828280903201",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/milkuro_113",
-      "organizer": "@Milkuro_113",
-      "official_x_url": "https://x.com/Milkuro_113",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZJoLfHaAAAszDB.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-21T13:00:00Z",
-      "sample_event_ids": [
-        "01df71164d2a77ee8dd3"
-      ],
-      "sample_titles": [
-        "˚ʚ VRC 単発 イベント ɞ˚ 『L♡stAngel』 可愛い天使ちゃんたちの秘密、覗いてみない…？ ⌛ 開催日時 12/21&12/26 22:00- 📷 参加 キャスト紹介/応募フォー…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/Milkuro_113/status/2130950671889293532",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Milkuro_113/status/2130950671889293532?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Milkuro_113",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/moko3dc",
-      "organizer": "@moko3dc",
-      "official_x_url": "https://x.com/moko3dc",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYk0B3VbIAAmOWx.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-27T12:00:00Z",
-      "sample_event_ids": [
-        "09c2bddd5d92ac171b8d"
-      ],
-      "sample_titles": [
-        "第16回 #Mokoちゃん集会 が2026年12月27日(日) 21:00～ に開催！ 今回もMokoちゃんフォトコンあります！ 会場にサンプル設置してるのでこれから使ってみたい方もお気軽に …"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/moko3dc/status/2128289832715833386",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/moko3dc/status/2128289832715833386?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/moko3dc",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/momoboku_vrcow",
-      "organizer": "@momoboku_vrcow",
-      "official_x_url": "https://x.com/momoboku_vrcow",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY63SaFaIAANPM4.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T13:00:00Z",
-      "sample_event_ids": [
-        "occ_ee3e64c32c32a733b221"
-      ],
-      "sample_titles": [
-        "🐄12月 営業 日のお知らせ🐄 VRChat 1:1型RPイベント 『モーモー牧場』 12月の 営業 日が決定しました！ 12月12日(土) 22:00～23:00 「抽選＋一部 リクエストイ…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/momoboku__vrc/status/2129841436426449135",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/momoboku_vrcow/status/2129841205748044172",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/momoboku__vrc",
-          "label": "公式X",
-          "kind": "official_x"
-        },
-        {
-          "url": "https://x.com/momoboku_vrcow",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/nagayanyan",
-      "organizer": "@nagayanyan",
-      "official_x_url": "https://x.com/nagayanyan",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY2T2x3bMAEmect.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T11:00:00Z",
-      "sample_event_ids": [
-        "80110f1c246e162b0587"
-      ],
-      "sample_titles": [
-        "【 VRChatイベント告知 】 ｢中華まん集会 in Vket2026Winter｣を開催します。 みんなで一緒に中華まんを食べる集会です。 日時:12/13(日) 20:00～21:00 …"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/nagayanyan/status/2129521758093049903",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/nagayanyan/status/2129521758093049903?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/nagayanyan",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/necotonepia",
-      "organizer": "@necotonepia",
-      "official_x_url": "https://x.com/necotonepia",
-      "official_website_url": "https://vrc-clinic-official.pages.dev",
-      "image_url": "https://pbs.twimg.com/media/HZIQevba0AAlKWe.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T13:00:00Z",
-      "sample_event_ids": [
-        "de3c68b6ee859caa20aa"
-      ],
-      "sample_titles": [
-        "VRC CLINIC 💉 12/10 22:00 グループインスタンス で オープン します！ ご来院お待ちしております❣ 👇 https://t.co/AU0KzO0Tde # VRChat…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/necotonepia/status/2130783698706727289",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/necotonepia/status/2130783698706727289?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/necotonepia",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/nitro_stu_vrc",
-      "organizer": "@nitro_STU_VRC",
-      "official_x_url": "https://x.com/nitro_STU_VRC",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T12:00:00Z",
-      "sample_event_ids": [
-        "a9e97bbe09d2cbdaf255"
-      ],
-      "sample_titles": [
-        "こんにちはです〜 «〘《[ 俺ちゃん、2歳に ]》〙» てなわけで、 今日 で「 VRChat 」に産み落とされて2年が経ちました〜 2周年記念 集会 は 今日 の夜の21時〜22時の間辺りに…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/nitro_STU_VRC/status/2127598578428432408",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/nitro_STU_VRC/status/2130866937265869208?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/nitro_STU_VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/nkyskw_vrc",
-      "organizer": "@NKYSKW_VRC",
-      "official_x_url": "https://x.com/NKYSKW_VRC",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY3T_FKa4AA0hKC.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T13:00:00Z",
-      "sample_event_ids": [
-        "223da5e5f771340ff180"
-      ],
-      "sample_titles": [
-        "VRC 1989年以前爆誕会 第169回定例飲み会(12/12(土)22:00開場・22:05乾杯)の告知です。参加条件は1989年以前生まれ(自称)。 参加方法 は代表に Join 。代表へ…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "bar": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/NKYSKW_VRC/status/2129591405677076565",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/NKYSKW_VRC/status/2129591405677076565?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/NKYSKW_VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/orange_safari",
-      "organizer": "@orange_safari",
-      "official_x_url": "https://x.com/orange_safari",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZAFJ33a8AAH8Fq.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-14T12:50:00Z",
-      "sample_event_ids": [
-        "1a01a7b595f46e561ee4"
-      ],
-      "sample_titles": [
-        "💡イベント 『オレンジサファリパーク』 💡 ♻️フォロー＆RPで1名様にペア招待券プレゼント🎁 🎉グランド オープン 開催日決定🎉 12月14日(月) 21:50~23:00 🍊集合時間:21…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/orange_safari/status/2130208296359641128",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/orange_safari/status/2130208296359641128?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/orange_safari",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/oysm_vr",
-      "organizer": "@OYSM_VR",
-      "official_x_url": "https://x.com/OYSM_VR",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY5BT7JboAAkoq5.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T12:50:00Z",
-      "sample_event_ids": [
-        "ccb87d46418c2461b0dc"
-      ],
-      "sample_titles": [
-        "🙌 営業告知 🙌 寝る前の雑談を楽しむ VRC イベント『おやすみ前の隠れ家。』 事前抽選に加え、当日 リクイン 枠もご用意しております。 🕒開催日 12月12日(土)21:50~23:30 …"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/OYSM_VR/status/2129712360915181893",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/OYSM_VR/status/2129712360915181893?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/OYSM_VR",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/ravecho2026",
-      "organizer": "@RAVEcho2026",
-      "official_x_url": "https://x.com/RAVEcho2026",
-      "official_website_url": "https://forms.gle/Hppi2th58S8uQyDU7",
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T12:00:00Z",
-      "sample_event_ids": [
-        "268ccc2e0c4bdfdad6ad"
-      ],
-      "sample_titles": [
-        "📢【DJ 公募 】#RAVEcho ADMISSION!!! Vol.3 📅12/10(木) 21:00〜 📍 VRChat Group+ 🎧持ち時間30分／募集4名 ⏰ 締切 ：11/22(…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://x.com/RAVEcho2026/status/2112876649750630742?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScrd2IKAZ8tWeN701zNCklQ5IaKULzvtrsWSBaMD5clhujN6Q/viewform?usp=send_form",
-          "label": "応募・申込",
-          "kind": "application"
-        },
-        {
-          "url": "https://forms.gle/Hppi2th58S8uQyDU7",
-          "label": "応募・申込",
-          "kind": "application"
-        },
-        {
-          "url": "https://x.com/RAVEcho2026",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/rookies_tnm",
-      "organizer": "@rookies_tnm",
-      "official_x_url": "https://x.com/rookies_tnm",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZIRUcNacAAopsT.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T13:00:00Z",
-      "sample_event_ids": [
-        "f9ad19bc3182f6489ed6"
-      ],
-      "sample_titles": [
-        "📢 PROLOGUE事前 説明会 兼練習会のお知らせ 📅 本日 22:00～ 「PROLOGUE事前 説明会 兼練習会」を 開催 します！ 今回は、PROLOGUEのレギュレーションに沿って実…"
-      ],
-      "category_distribution": {
-        "learning": 1
-      },
-      "dominant_category": {
-        "value": "learning",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "orientation": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/rookies_tnm/status/2130784840303911307",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/rookies_tnm/status/2130784840303911307?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/rookies_tnm",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/saoribox_",
-      "organizer": "@saoribox_",
-      "official_x_url": "https://x.com/saoribox_",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZI0RTbaUAAzhxo.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T10:00:00Z",
-      "sample_event_ids": [
-        "43527505a95e3b6bd4bb"
-      ],
-      "sample_titles": [
-        "☕ 本日 も「喫茶モデ～ル」 営業 予定です！ 12/10（木）19:00〜21:00 📍 VRChat 「ギャラリー88」 グループパブリックインスタンスへの直接入室、または「さおりぼっくす…"
-      ],
-      "category_distribution": {
-        "art": 1
-      },
-      "dominant_category": {
-        "value": "art",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "exhibition": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/saoribox_/status/2130823051034218626",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/saoribox_/status/2130823051034218626?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/saoribox_",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/shikoku_vrchat",
-      "organizer": "@Shikoku_VRchat",
-      "official_x_url": "https://x.com/Shikoku_VRchat",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-19T13:00:00Z",
-      "sample_event_ids": [
-        "5331e7be37bdb58090a9"
-      ],
-      "sample_titles": [
-        "🎉12月19日（土）22:00～🎉 VRChat 四国集会を 開催 します! VRChat Group +にて 開催 ! 四国在住の方はもちろん、四国出身の方、四国にゆかりのある方、四国が好き…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://x.com/Shikoku_VRchat/status/2130648844627316930?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Shikoku_VRchat",
-          "label": "公式X",
-          "kind": "official_x"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_c338a263-76ac-480b-9743-0f840bc5dd8f",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/tad_exe_vrc",
-      "organizer": "@TAD_exe_VRC",
-      "official_x_url": "https://x.com/TAD_exe_VRC",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYNlIRbagAAJATJ.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T13:00:00Z",
-      "sample_event_ids": [
-        "9e123e744291ada67fb2"
-      ],
-      "sample_titles": [
-        "📶 イベント告知 📶 『 VRChat ロボっ娘アバター集会』やります。 日時:2026年12月12日(土)22:00～23:00 Group +インスタンスでの開催です。 ご参加の際は Gr…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/TAD_exe_VRC/status/2126654818467123482",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/TAD_exe_VRC/status/2126654818467123482?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/TAD_exe_VRC",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/tsukiyononesu",
-      "organizer": "@tsukiyononesu",
-      "official_x_url": "https://x.com/tsukiyononesu",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZBTf2paUAAEsh5.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T13:00:00Z",
-      "sample_event_ids": [
-        "687be25df3793c8d14c0"
-      ],
-      "sample_titles": [
-        "【おしらせ】 １２月９日（水）２２：００頃から生配信にて 「 VRCHAT 」の ワールド巡り をします。 今回は「廃墟系 ワールド巡り 」第３弾です！ 今回も VRC で私のフレンドの方はジ…"
-      ],
-      "category_distribution": {
-        "world_tour": 1
-      },
-      "dominant_category": {
-        "value": "world_tour",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "world_tour": 1
-      },
-      "event_mode_distribution": {
-        "hybrid": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/tsukiyononesu/status/2130294463247663181",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/tsukiyononesu/status/2130294463247663181?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/tsukiyononesu",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/tv_asahi_douga",
-      "organizer": "@tv_asahi_douga",
-      "official_x_url": "https://x.com/tv_asahi_douga",
-      "official_website_url": "https://www.tv-asahi.co.jp/douga_mv/asterisk/?utm_source=twitter&utm_medium=ppv&utm_campaign=asterisk",
-      "image_url": "https://pbs.twimg.com/media/HYqTFqjaAAAFW0U.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T09:00:00Z",
-      "sample_event_ids": [
-        "ccb623b54d938354aff0"
-      ],
-      "sample_titles": [
-        "⋰ ＊ASTERISK in Virtual Sanrio Puroland 配信チケット販売中🎫 ⋱ 🌟12/12(土)🌟 第1公演18:00～ / 第2公演 20:00～ #アップランド …"
-      ],
-      "category_distribution": {
-        "performance": 1
-      },
-      "dominant_category": {
-        "value": "performance",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "hybrid": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/tv_asahi_douga/status/2129123609478299843",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/tv_asahi_douga/status/2129123609478299843?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/tv_asahi_douga",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/virtual_market_",
-      "organizer": "@Virtual_Market_",
-      "official_x_url": "https://x.com/Virtual_Market_",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYgc8GubkAAcqu3.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-11T12:00:00Z",
-      "sample_event_ids": [
-        "640ebaa93026c721cb07"
-      ],
-      "sample_titles": [
-        "【 VRChat 同期会】✕ #Vket コラボ 2022年 VRC 同期会合同 交流会 の 開催日時 につきまして 正しくは【12/11 21:00】となります🙏 https://t.co/…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/Virtual_Market_/status/2128118737538846961",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Virtual_Market_/status/2128118737538846961?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Virtual_Market_",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/visk_ark",
-      "organizer": "@visk_ark",
-      "official_x_url": "https://x.com/visk_ark",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYqdbK3akAAz06f.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-20T12:00:00Z",
-      "sample_event_ids": [
-        "e08705809fbf6bebc133"
-      ],
-      "sample_titles": [
-        "[VRCDJ イベント告知 ] 🎵Re:IGNITEZ 🗓️2026/12/20(SUN) 21:00～(JST) 📍AZURE[indoor] 👥 Group + VRC 定期Hardsty…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "dj": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/visk_ark/status/2128686876278317411",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/visk_ark/status/2128686876278317411?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/visk_ark",
-          "label": "公式X",
-          "kind": "official_x"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_3747dc67-8956-4403-977f-ad81db0ee919",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_clubastre",
-      "organizer": "@VRC_ClubAsTre",
-      "official_x_url": "https://x.com/VRC_ClubAsTre",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T13:00:00Z",
-      "sample_event_ids": [
-        "b6503ed166567a25906c"
-      ],
-      "sample_titles": [
-        "新 VRC ホストイベント CLUB AsTre第3回プレ オープン 事前応募は12/10 22時まで募集中です！！ アフターのみ、男女問わずどなたでもお楽しみ頂けます♡ 一緒に素敵な夜を過ご…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_ClubAsTre/status/2129567682236408040",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_ClubAsTre/status/2130257045928784082?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_ClubAsTre",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_furuyoni",
-      "organizer": "@vrc_furuyoni",
-      "official_x_url": "https://x.com/vrc_furuyoni",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZEEGtvaYAEqQSR.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T13:00:00Z",
-      "sample_event_ids": [
-        "87c51ac2141636df718c"
-      ],
-      "sample_titles": [
-        "今日 は水曜日！ VRC ふるよに初中級者 交流会 です！ 対戦相手が欲しい人やふるよにで誰かと交流したい人におすすめです！ Steam版でふるよにを始めた方も大歓迎です！ 22時から VRC…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrc_furuyoni/status/2130497684431949897",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_furuyoni/status/2130497684431949897?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_furuyoni",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_kiokubu",
-      "organizer": "@VRC_kiokubu",
-      "official_x_url": "https://x.com/VRC_kiokubu",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZHiFQYbwAAGB7m.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T12:00:00Z",
-      "sample_event_ids": [
-        "347c2513d17c49a7fdc8"
-      ],
-      "sample_titles": [
-        "【次回 定期会のお知らせ】 開催日時 :2026年12月10日(木) 21:00～ 参加条件:写真が好きな方なら誰でもOK VRChat にて「# VRChat 記憶部」のグループへ入りインス…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_kiokubu/status/2130735406245388660",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_kiokubu/status/2130735406245388660?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_kiokubu",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_meteor",
-      "organizer": "@VRC_MeteoR",
-      "official_x_url": "https://x.com/VRC_MeteoR",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYxlD8fb0AABDIB.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T12:00:00Z",
-      "sample_event_ids": [
-        "0eb281cb00c7a268254d"
-      ],
-      "sample_titles": [
-        "【 告知 】 🎮MeteoR - VRC ポケモン対戦 交流会 ☕ 📅12/12(土)21:00～/22:00～ VRC 最大規模のポケモンバトルイベント✨ #ポケモンチャンピオンズ 最新ルー…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_MeteoR/status/2129187857562845518",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_MeteoR/status/2129187857562845518?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_MeteoR",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_miekenmin",
-      "organizer": "@VRC_Miekenmin",
-      "official_x_url": "https://x.com/VRC_Miekenmin",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T13:00:00Z",
-      "sample_event_ids": [
-        "f37d7bfdf42ed6d2a1b6"
-      ],
-      "sample_titles": [
-        "📢第6回の 開始 は 今日 の22時から 参加したい方は 「つか Tsuka」or「やなせ すい」へフレ申請又は VRC 三重県民集会↓に入って JOIN してね！！！ https://t.c…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_Miekenmin/status/2128051552296358144",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_Miekenmin/status/2130593475569840398?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_Miekenmin",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_mmtp",
-      "organizer": "@VRC_mmtp",
-      "official_x_url": "https://x.com/VRC_mmtp",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZAvPhwaQAAj23Y.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-11T13:00:00Z",
-      "sample_event_ids": [
-        "7b13494b6d8808594080"
-      ],
-      "sample_titles": [
-        "― VRC RP EVENT MELTY MERRY TEA PARTY― 2026.12.11 FRI & 12.13 SUN 22:00 OPEN この世界の【終わり】を決めるのは、あなた…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_mmtp/status/2130256071801422216",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_mmtp/status/2130256071801422216?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_mmtp",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_nayameeting",
-      "organizer": "@VRC_nayameeting",
-      "official_x_url": "https://x.com/VRC_nayameeting",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZBAEMhbAAA7Ygh.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T12:00:00Z",
-      "sample_event_ids": [
-        "d52c80590e4317d9a6d0"
-      ],
-      "sample_titles": [
-        "【 イベント告知 】 『 VRC 悩み〜ティング』開催します！ グループワークを通して悩みや苦労を分かち合いましょう！！ 第91回は12月9日(水) 『21:00〜22:30』 ※当イベントは…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_nayameeting/status/2130273072968298821",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_nayameeting/status/2130273072968298821?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_nayameeting",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_ringin",
-      "organizer": "@vrc_RingIn",
-      "official_x_url": "https://x.com/vrc_RingIn",
-      "official_website_url": "https://tempasta.booth.pm/items/8080363",
-      "image_url": "https://pbs.twimg.com/media/HXfkE3MbYAA6CBK.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-20T11:30:00Z",
-      "sample_event_ids": [
-        "72635cd8f3e93343fa76"
-      ],
-      "sample_titles": [
-        "🏀🔥 VRC バスケ大会 開催決定 🔥🏀 VRC バスケ交流会×Ring In 📅12月20日 20:30～｜3人1組 🏆優勝チーム：3D衣装 『Subwave』サブウェイブ(てんぱすおおもり…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrc_RingIn/status/2123416676654043309",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_RingIn/status/2123416676654043309?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScahsazqjlAwnPcLuxDJfduowA9EOMLn8inlb6mVi-p0aUP-A/viewform?usp=send_form",
-          "label": "応募・申込",
-          "kind": "application"
-        },
-        {
-          "url": "https://x.com/vrc_RingIn",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_skapare",
-      "organizer": "@VRC_skapare",
-      "official_x_url": "https://x.com/VRC_skapare",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T13:30:00Z",
-      "sample_event_ids": [
-        "occ_7605bd46d5b8c0bbda8b"
-      ],
-      "sample_titles": [
-        "【開催日時】 12月9日 (水) 22:30〜23:45 【 参加方法 】 下記の VRC アカウントに フレンド申請 の上、22:30になりましたら リクイン お願いします。 「https:…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://x.com/VRC_skapare/status/2128696737938497724?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_skapare/status/2130422175483961610?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_skapare",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_vvat",
-      "organizer": "@vrc_vvat",
-      "official_x_url": "https://x.com/vrc_vvat",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZFWqVHaoAAlViy.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T12:00:00Z",
-      "sample_event_ids": [
-        "62926ecc933952364303"
-      ],
-      "sample_titles": [
-        "【 イベント のお知らせ】 12月13日(日)21:00～より VRC 原神同好会Vワット group +インスタンスにて 『第39回 Vワット定期 交流会 』 を 開催 いたします！ Ver…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrc_vvat/status/2130603375968366800",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_vvat/status/2130603375968366800?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrc_vvat",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrc_warframe_jp",
-      "organizer": "@VRC_Warframe_JP",
-      "official_x_url": "https://x.com/VRC_Warframe_JP",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZKyYYlWIAAGlT7.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T12:00:00Z",
-      "sample_event_ids": [
-        "03e3be3a016bea24a7b4"
-      ],
-      "sample_titles": [
-        "#VRCwarframe 集会 【 イベント告知 】warframe雑談会を 開催 します！ 📅12月13日(日) 21:00〜23:00 Warframeのことをお話しする談話会です。 ※グ…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "hangout": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRC_Warframe_JP/status/2130961708441079877",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_Warframe_JP/status/2130961708441079877?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRC_Warframe_JP",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrcbowlingclub",
-      "organizer": "@VRCbowlingClub",
-      "official_x_url": "https://x.com/VRCbowlingClub",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY0bSrVbwAAQmpt.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-19T11:00:00Z",
-      "sample_event_ids": [
-        "5eebea011e4cd7a089b4"
-      ],
-      "sample_titles": [
-        "第17回 VRC ボウリング部 交流会 にご参加いただきありがとうございました‼️ また次回も 開催 予定がありますので、ぜひ遊びに来てください✨ 次回は12/19(土) 20:00～の予定で…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRCbowlingClub/status/2129388212074533296",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRCbowlingClub/status/2129388212074533296?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRCbowlingClub",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrcgm",
-      "organizer": "@vrcgm",
-      "official_x_url": "https://x.com/vrcgm",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY8YJIsbEAAAI92.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T12:00:00Z",
-      "sample_event_ids": [
-        "0151a7e21e1e7d78c406"
-      ],
-      "sample_titles": [
-        "【 VRC ゲーマーズ】交流イベント 開催 ！ 集会イベント向けワールド「#しゅーかいとれいん！」を使った少人数 交流会 を 開催 します！ ランダムに席替えをしながら、4人ずつで交流できます…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrcgm/status/2129947890173018437",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrcgm/status/2129947890173018437?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrcgm",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrchat_jp",
-      "organizer": "@VRChat_JP",
-      "official_x_url": "https://x.com/VRChat_JP",
-      "official_website_url": "https://vr.anique.jp/vrchat/gochiusa/",
-      "image_url": "https://pbs.twimg.com/media/HZKldKiaIAA5Sen.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-21T09:00:00Z",
-      "sample_event_ids": [
-        "0cc9cffcaa1765094106"
-      ],
-      "sample_titles": [
-        "ココアたちの街が、 VRChat に！ アニメ「ご注文はうさぎですか？」特別企画 『ご注文はVR木組みの街ですか？』 開催決定 ！ 12/21(月)18:00公開予定。入場無料！ 詳細：htt…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRChat_JP/status/2130950651450630587",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRChat_JP/status/2130950651450630587?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRChat_JP",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrckenjutu",
-      "organizer": "@VRCkenjutu",
-      "official_x_url": "https://x.com/VRCkenjutu",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY7LecMbwAAIxFy.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T13:00:00Z",
-      "sample_event_ids": [
-        "c6da7b76df7dcbdd6955"
-      ],
-      "sample_titles": [
-        "\"📅 本日 22時00分⏰”➡ # VRC 剣術研究会 開催 です❕ 今日 は”剣術”回です！ 本日 のテーマは⇊ ⚔相手の拍子に合わせる太刀の使い方！vol.5⚔ 心よりお待ちしております✨…"
-      ],
-      "category_distribution": {
-        "technology": 1
-      },
-      "dominant_category": {
-        "value": "technology",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "research": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/VRCkenjutu/status/2130595809469059137",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRCkenjutu/status/2130595809469059137?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRCkenjutu",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrctabletennisf",
-      "organizer": "@VRCTableTennisf",
-      "official_x_url": "https://x.com/VRCTableTennisf",
-      "official_website_url": "https://vttf.jp/?tournament=27",
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-10T14:59:00Z",
-      "sample_event_ids": [
-        "4fc2c7aeeb46ece3acdd"
-      ],
-      "sample_titles": [
-        "🏓 本日 12/10（木）23:59締切！ 12/12（土）21時 開催 の VRC 卓球 大会 「2026 Grand Final」は、初参加の方も予選に挑戦できます！ 予選を勝ち上がり、9…"
-      ],
-      "category_distribution": {
-        "recruitment_deadline": 1
-      },
-      "dominant_category": {
-        "value": "recruitment_deadline",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "deadline": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://x.com/VRCTableTennisf/status/2130950649273573693?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRCTableTennisf",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrctn_",
-      "organizer": "@vrctn_",
-      "official_x_url": "https://x.com/vrctn_",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYYT3wIa0AAB8cz.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-19T12:00:00Z",
-      "sample_event_ids": [
-        "22f2b13ee9bfd4413e5e"
-      ],
-      "sample_titles": [
-        "݁ VRCイベント告知 •*¨*•.¸¸♬︎ つんつく主催 電子sax プチ演奏会 INVITE IN WHITE 12/19(土) 、20(日) 21:00 会場 21:30 開演 📌 参加…"
-      ],
-      "category_distribution": {
-        "music": 1
-      },
-      "dominant_category": {
-        "value": "music",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "live_music": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vrctn_/status/2127417371136536674",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrctn_/status/2127417371136536674?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vrctn_",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vrmc0894",
-      "organizer": "@VRMC0894",
-      "official_x_url": "https://x.com/VRMC0894",
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T12:00:00Z",
-      "sample_event_ids": [
-        "6b0edb1879bdea969587"
-      ],
-      "sample_titles": [
-        "🪅 イベント告知 🪅 第１回 VRC リアル造形部バーチャル イベント開催 🥳 2026/12/13 9:00 PM - 10:00 PM JPT 内容： クリエイター交流 部室ワールドアイデ…"
-      ],
-      "category_distribution": {
-        "community": 1
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://x.com/VRMC0894/status/2130818000064491548?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/VRMC0894",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/vsp_vrc",
-      "organizer": "@vsp_vrc",
-      "official_x_url": "https://x.com/vsp_vrc",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY7_fOjbUAAqcFz.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-12T13:00:00Z",
-      "sample_event_ids": [
-        "9da785ab33b34bb9b8dd"
-      ],
-      "sample_titles": [
-        "【青空天井の朗読会】 宇宙や星空をテーマにした朗読イベント「青空天井の朗読会」を 開催 します。 青空文庫などフリーの作品から好きな詩や物語を持ち寄り、朗読したり、誰かの朗読に耳を傾けたりする…"
-      ],
-      "category_distribution": {
-        "performance": 1
-      },
-      "dominant_category": {
-        "value": "performance",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "reading": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/vsp_vrc/status/2129920691663462903",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vsp_vrc/status/2129920691663462903?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/vsp_vrc",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/wakaran_vrc",
-      "organizer": "@wakaran_vrc",
-      "official_x_url": "https://x.com/wakaran_vrc",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HYmeo1KaoAArGa3.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T13:00:00Z",
-      "sample_event_ids": [
-        "098e1df4d9e56ef5339f"
-      ],
-      "sample_titles": [
-        "第78回「アバター改変なんもわからん集会」 日時：12月09日(水) 22:00開場 内容：改変なんでも質問会 想定技術Lv：なんもわからん 参加方法 ： VRC グループへ JOIN ※講師…"
-      ],
-      "category_distribution": {
-        "technology": 1
-      },
-      "dominant_category": {
-        "value": "technology",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "engineering": 1
-      },
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/wakaran_vrc/status/2128444139960426989",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/wakaran_vrc/status/2128444139960426989?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/wakaran_vrc",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/warostudiogames",
-      "organizer": "@WAROSTUDIOGAMES",
-      "official_x_url": "https://x.com/WAROSTUDIOGAMES",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HY71MubbwAA3XQN.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-13T12:00:00Z",
-      "sample_event_ids": [
-        "occ_92b5da4acc1f517aa768"
-      ],
-      "sample_titles": [
-        "12/13(日) 21:00～ 開催 VRChatイベント 「Continue」第17回「星神エル」 開催 ！ 高難度な「メフィスト」「ノーザンクロス」を含む新曲15曲の大ボリュームステージ！…"
-      ],
-      "category_distribution": {
-        "game": 1
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/WAROSTUDIOGAMES/status/2130829851720319168",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://twitter.com/WAROSTUDIOGAMES/status/2130935556146442593",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/WAROSTUDIOGAMES",
-          "label": "公式X",
-          "kind": "official_x"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_1c33d9d0-4a9e-4fad-96f9-d5f8bc08c610/calendar/cal_420f2292-9b16-4d45-a4c4-e1658fe385f1",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "https://x.com/yakisaba918",
-      "organizer": "@Yakisaba918",
-      "official_x_url": "https://x.com/Yakisaba918",
-      "official_website_url": null,
-      "image_url": "https://pbs.twimg.com/media/HZESJwma0AA4t__.jpg?format=webp&name=small",
-      "image_kind": "post_media",
-      "observed_event_count": 1,
-      "latest_observed_start": "2026-12-09T12:30:00Z",
-      "sample_event_ids": [
-        "8fb2811d641b9e8764f7"
-      ],
-      "sample_titles": [
-        "VRChat の空で一対一のドッグファイト！ 観戦オンリーから初心者、超上級者まで、様々な方にお越しいただいています 観戦用マップ、簡易な解説、タグシステムも置いています お待ちしております！…"
-      ],
-      "category_distribution": {
-        "other": 1
-      },
-      "dominant_category": {
-        "value": "other",
-        "count": 1,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 1
-      },
-      "matched_ontology_ids": {},
-      "official_links": [
-        {
-          "url": "https://twitter.com/Yakisaba918/status/2130504263457763555",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Yakisaba918/status/2130504263457763555?utm_source=yjrealtime&utm_medium=search",
-          "label": "公式告知",
-          "kind": "announcement"
-        },
-        {
-          "url": "https://x.com/Yakisaba918",
-          "label": "公式X",
-          "kind": "official_x"
-        }
-      ]
     }
   ]
 }
