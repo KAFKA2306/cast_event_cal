@@ -2,50 +2,26 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 848,
-  "matched_events": 275,
+  "event_count": 850,
+  "matched_events": 276,
   "matched_series": {
-    "vrc-goita": 18,
-    "vrc-game-world-club": 18,
     "exploit-club": 18,
-    "yuruge-meet": 17,
-    "wednesday-quest-beginners": 17,
-    "ml-gathering": 17,
+    "yuruge-meet": 18,
+    "wednesday-quest-beginners": 18,
+    "ml-gathering": 18,
     "vrc-idle-gathering": 17,
     "vrc-beginner-world-tour": 17,
     "asmr-gathering": 34,
     "vrc-petting-zoo": 17,
     "en-jp-language-exchange": 34,
     "vrc-fit-boxing": 34,
-    "personally-match": 17
+    "personally-match": 17,
+    "vrc-goita": 17,
+    "vrc-game-world-club": 17
   },
-  "unmatched_events": 573,
+  "unmatched_events": 574,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "7ec9b6afd9e9d55b56b0",
-      "title": "VRCごいた会",
-      "status": "matched",
-      "ontology_id": "vrc-goita",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "93847fc62dd05ba09784",
-      "title": "VRCゲームワールド部 月曜イベント",
-      "status": "matched",
-      "ontology_id": "vrc-game-world-club",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "c7ef2e53e26c96a1181e",
       "title": "EXPLOIT部 定期対戦会",
@@ -3304,14 +3280,49 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "ef8f7b4e95dc5a9a1d0b",
+      "title": "ゆるゲMEET定期開催日",
+      "status": "matched",
+      "ontology_id": "yuruge-meet",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "80173d8f181edb7b423a",
+      "title": "水曜Quest初心者の集い",
+      "status": "matched",
+      "ontology_id": "wednesday-quest-beginners",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "964369b0a2afd83f57e9",
+      "title": "ML集会",
+      "status": "matched",
+      "ontology_id": "ml-gathering",
+      "evidence": [
+        "alias",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 848,
+    "event_count": 850,
     "category_breakdown": {
       "art": 121,
-      "community": 223,
+      "community": 225,
       "game": 105,
       "language_exchange": 34,
       "learning": 17,
@@ -3322,30 +3333,30 @@
       "world_tour": 17
     },
     "subcategory_breakdown": {
-      "ai": 17,
+      "ai": 18,
       "cafe": 16,
       "engineering": 165,
       "fitness": 34,
       "hangout": 59,
       "language_exchange": 34,
-      "mystery": 34,
+      "mystery": 35,
       "photography": 121,
-      "research": 64,
-      "social": 148,
-      "tabletop": 36,
+      "research": 63,
+      "social": 150,
+      "tabletop": 35,
       "workshop": 9,
       "world_tour": 17
     },
     "event_mode_breakdown": {
       "hybrid": 1,
-      "in_world": 843,
+      "in_world": 845,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 258,
+      "curated_ontology": 259,
       "fallback": 2,
       "keyword_rules": 373,
-      "legacy_and_keywords": 94,
+      "legacy_and_keywords": 95,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
