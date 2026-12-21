@@ -2,14 +2,12 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 845,
-  "matched_events": 276,
+  "event_count": 840,
+  "matched_events": 275,
   "matched_series": {
-    "en-jp-language-exchange": 35,
-    "vrc-fit-boxing": 35,
     "vrc-goita": 18,
     "vrc-game-world-club": 18,
-    "exploit-club": 17,
+    "exploit-club": 18,
     "yuruge-meet": 17,
     "wednesday-quest-beginners": 17,
     "ml-gathering": 17,
@@ -17,35 +15,13 @@
     "vrc-beginner-world-tour": 17,
     "asmr-gathering": 34,
     "vrc-petting-zoo": 17,
+    "en-jp-language-exchange": 34,
+    "vrc-fit-boxing": 34,
     "personally-match": 17
   },
-  "unmatched_events": 569,
+  "unmatched_events": 565,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "415506d899a794143e57",
-      "title": "EN-JP Language Exchange（日曜）",
-      "status": "matched",
-      "ontology_id": "en-jp-language-exchange",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "a90f5e6eb7b4e10d2666",
-      "title": "VRCフィットボクシング集会（日曜）",
-      "status": "matched",
-      "ontology_id": "vrc-fit-boxing",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "858ccb1e2c96d2701454",
       "title": "VRCごいた会",
@@ -3316,85 +3292,64 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "bfdf57616b32ee9666e7",
+      "title": "EXPLOIT部 定期対戦会",
+      "status": "matched",
+      "ontology_id": "exploit-club",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 845,
+    "event_count": 840,
     "category_breakdown": {
       "art": 121,
-      "community": 224,
-      "game": 104,
-      "language_exchange": 35,
-      "learning": 16,
+      "community": 221,
+      "game": 105,
+      "language_exchange": 34,
+      "learning": 15,
       "music": 4,
-      "other": 1,
-      "technology": 253,
-      "wellness": 70,
+      "technology": 254,
+      "wellness": 69,
       "world_tour": 17
     },
     "subcategory_breakdown": {
       "ai": 17,
       "cafe": 16,
-      "engineering": 165,
-      "fitness": 35,
-      "hangout": 61,
-      "language_exchange": 35,
+      "engineering": 164,
+      "fitness": 34,
+      "hangout": 58,
+      "language_exchange": 34,
       "mystery": 34,
       "photography": 121,
-      "research": 63,
+      "research": 64,
       "social": 147,
-      "tabletop": 35,
-      "workshop": 9,
+      "tabletop": 36,
+      "workshop": 8,
       "world_tour": 17
     },
     "event_mode_breakdown": {
-      "hybrid": 1,
-      "in_world": 840,
+      "in_world": 836,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 259,
-      "fallback": 1,
-      "keyword_rules": 369,
+      "curated_ontology": 258,
+      "keyword_rules": 366,
       "legacy_and_keywords": 95,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 34,
-    "audit_event_count": 34
+    "low_confidence_event_count": 32,
+    "audit_event_count": 32
   },
   "category_review_queue": [
-    {
-      "event_id": "d3b759f54502e4c468c9",
-      "title": "VR核融合コミュニティ Virtual Fusion Nexus",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 2,
-      "confidence": 0.35,
-      "source": "fallback",
-      "evidence": [],
-      "event_mode": "in_world",
-      "ambiguous_with": []
-    },
-    {
-      "event_id": "1bccecd2afa21f4ae29f",
-      "title": "VRC脳波技術集会",
-      "category": "technology",
-      "label": "技術・研究",
-      "subcategory": "engineering",
-      "score": 5,
-      "confidence": 0.58,
-      "source": "keyword_rules",
-      "evidence": [
-        "keyword:title:技術"
-      ],
-      "event_mode": "in_world",
-      "ambiguous_with": [
-        "community"
-      ]
-    },
     {
       "event_id": "8bc3c74b340581e3a9c2",
       "title": "SW_Arch ソフトウェアアーキテクチャ集会",
