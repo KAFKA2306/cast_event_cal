@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T01:22:07Z",
-  "status": "ok",
+  "generated_at": "2026-12-22T08:49:18Z",
+  "status": "degraded",
   "event_count": 366,
   "deduplicated_against_existing": 0,
   "sources": [
@@ -16,8 +16,9 @@
     {
       "name": "vrc_search_public_events",
       "source_type": "vrc_search_pages",
-      "status": "ok",
+      "status": "degraded",
       "count": 0,
+      "error": "HTTPStatusError: Server error '522 <none>' for url 'https://search.vrcwwt.com/de/events/music/next-month'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522",
       "stale_cache_count": 0,
       "source_page": "https://search.vrcwwt.com/events/",
       "policy_url": "https://search.vrcwwt.com/terms"
