@@ -1,8 +1,8 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-22T08:49:53Z",
-  "source_event_generated_at": "2026-12-22T08:49:40Z",
-  "source_event_count": 840,
+  "generated_at": "2026-12-22T16:42:45Z",
+  "source_event_generated_at": "2026-12-22T16:42:34Z",
+  "source_event_count": 852,
   "curated_schema_version": "2.0",
   "governance": {
     "curation_mode": "human_only",
@@ -40,40 +40,43 @@
     "other": "その他"
   },
   "category_breakdown": {
-    "technology": 254,
-    "community": 221,
+    "technology": 253,
+    "community": 224,
     "art": 121,
     "game": 105,
     "wellness": 69,
     "language_exchange": 34,
     "world_tour": 17,
-    "learning": 15,
+    "learning": 16,
+    "other": 9,
     "music": 4
   },
   "subcategory_breakdown": {
-    "engineering": 164,
-    "social": 147,
+    "engineering": 163,
+    "social": 150,
     "photography": 121,
-    "research": 64,
+    "research": 63,
     "hangout": 58,
-    "tabletop": 36,
+    "mystery": 35,
+    "tabletop": 35,
     "fitness": 34,
     "language_exchange": 34,
-    "mystery": 34,
-    "ai": 17,
+    "ai": 18,
     "world_tour": 17,
     "cafe": 16,
     "workshop": 8
   },
   "event_mode_breakdown": {
-    "in_world": 836,
+    "in_world": 839,
+    "hybrid": 9,
     "unknown": 4
   },
   "classification_source_breakdown": {
-    "keyword_rules": 366,
-    "curated_ontology": 258,
+    "keyword_rules": 367,
+    "curated_ontology": 260,
     "legacy_category": 121,
-    "legacy_and_keywords": 95
+    "legacy_and_keywords": 95,
+    "fallback": 9
   },
   "entries": [
     {
@@ -1211,76 +1214,74 @@
       ]
     },
     {
-      "entity_id": "vrcごいた会",
-      "organizer": "VRCごいた会",
+      "entity_id": "vrcでボーっとする会",
+      "organizer": "VRCでボーっとする会",
       "official_x_url": null,
       "official_website_url": null,
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 18,
-      "latest_observed_start": "2027-04-19T12:00:00Z",
+      "latest_observed_start": "2027-04-21T13:30:00Z",
       "sample_event_ids": [
-        "c65fb8d4afe030067ab5",
-        "b143ba4293fe2163849b",
-        "6af5c3f0add682836f08",
-        "64b27406a48c92a8158b",
-        "e24b16e1e9c0b871c199"
+        "51822510bd2f4027714d",
+        "46a56227eb8b7a9c8b9d",
+        "86c489e831fd1ed84b73",
+        "f39ff176351f152c8d0b",
+        "8337d04652d0c1c192dc"
       ],
       "sample_titles": [
-        "VRCごいた会",
-        "VRCごいた会",
-        "VRCごいた会"
+        "VRCでボーっとする会",
+        "VRCでボーっとする会",
+        "VRCでボーっとする会"
       ],
       "category_distribution": {
-        "game": 18
+        "wellness": 18
       },
       "dominant_category": {
-        "value": "game",
+        "value": "wellness",
         "count": 18,
         "share": 1.0
       },
-      "subcategory_distribution": {
-        "tabletop": 18
-      },
+      "subcategory_distribution": {},
       "event_mode_distribution": {
         "in_world": 18
       },
       "matched_ontology_ids": {
-        "vrc-goita": 18
+        "vrc-idle-gathering": 18
       },
       "official_links": [
         {
-          "url": "https://tokyo.goita.jp/sns/vrchat/",
-          "label": "能登ごいた保存会東京支部の案内",
-          "kind": "official_website"
+          "url": "https://x.com/VRC_bskai",
+          "label": "イベント公式X",
+          "kind": "official_x"
         },
         {
-          "url": "https://vrchat.com/home/group/grp_de0301b7-4742-4f77-a592-fc921ff1945c",
+          "url": "https://vrc.group/BSKAI.0397",
           "label": "VRChat Group",
           "kind": "vrchat_group"
         }
       ]
     },
     {
-      "entity_id": "vrcゲームワールド部",
-      "organizer": "VRCゲームワールド部",
+      "entity_id": "ゆるゲmeet",
+      "organizer": "ゆるゲMEET",
       "official_x_url": null,
       "official_website_url": null,
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 18,
-      "latest_observed_start": "2027-04-19T12:00:00Z",
+      "latest_observed_start": "2027-04-21T12:00:00Z",
       "sample_event_ids": [
-        "b54c7ed4d0662ab7a61b",
-        "77ad873b276bd455f79d",
-        "d17a3bce46a825dbdede",
-        "3ad55634f48084bc1ae4",
-        "31dcbb8dc468771b2f46"
+        "e79f89ef80c4cbc5d2d1",
+        "ef8f7b4e95dc5a9a1d0b",
+        "72510225c9e0ca1dac52",
+        "db636efe1a393be6bf8f",
+        "9b9ca67a51072e9f6a43"
       ],
       "sample_titles": [
-        "VRCゲームワールド部",
-        "VRCゲームワールド部",
-        "VRCゲームワールド部"
+        "ゆるゲMEET",
+        "ゆるゲMEET",
+        "ゆるゲMEET"
       ],
       "category_distribution": {
         "game": 18
@@ -1295,20 +1296,109 @@
         "in_world": 18
       },
       "matched_ontology_ids": {
-        "vrc-game-world-club": 18
+        "yuruge-meet": 18
       },
       "official_links": [
         {
-          "url": "https://x.com/VRC_GWC",
-          "label": "イベント公式X",
-          "kind": "official_x"
+          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5/calendar/cal_0cfc20f2-aba2-4c15-8628-59212d1dc53f",
+          "label": "公式カレンダー",
+          "kind": "participation_guide"
         },
         {
-          "url": "https://vrc.group/0913.3316",
+          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5",
           "label": "VRChat Group",
           "kind": "vrchat_group"
         }
       ]
+    },
+    {
+      "entity_id": "水曜quest初心者の集い",
+      "organizer": "水曜Quest初心者の集い",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 18,
+      "latest_observed_start": "2027-04-21T12:00:00Z",
+      "sample_event_ids": [
+        "0ebc508169689edb8b0b",
+        "80173d8f181edb7b423a",
+        "f5af77d1a960d20185c3",
+        "3404367832761c6fdbc4",
+        "0e89b4218dc43b883d0e"
+      ],
+      "sample_titles": [
+        "水曜Quest初心者の集い",
+        "水曜Quest初心者の集い",
+        "水曜Quest初心者の集い"
+      ],
+      "category_distribution": {
+        "community": 18
+      },
+      "dominant_category": {
+        "value": "community",
+        "count": 18,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "social": 18
+      },
+      "event_mode_distribution": {
+        "in_world": 18
+      },
+      "matched_ontology_ids": {
+        "wednesday-quest-beginners": 18
+      },
+      "official_links": [
+        {
+          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca/calendar/cal_ffabe2fa-029c-427e-a20e-ec19ebfacb5f",
+          "label": "公式カレンダー",
+          "kind": "participation_guide"
+        },
+        {
+          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca",
+          "label": "VRChat Group",
+          "kind": "vrchat_group"
+        }
+      ]
+    },
+    {
+      "entity_id": "謎めぐり",
+      "organizer": "謎めぐり",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 18,
+      "latest_observed_start": "2027-04-21T12:00:00Z",
+      "sample_event_ids": [
+        "5245b6c41c7ed3c41684",
+        "17b52f2b01167d07889b",
+        "da22400d85ec403bda83",
+        "7ccb8c948ac3bf85238b",
+        "15a45d18ff8a0465d25f"
+      ],
+      "sample_titles": [
+        "謎めぐり",
+        "謎めぐり",
+        "謎めぐり"
+      ],
+      "category_distribution": {
+        "game": 18
+      },
+      "dominant_category": {
+        "value": "game",
+        "count": 18,
+        "share": 1.0
+      },
+      "subcategory_distribution": {
+        "mystery": 18
+      },
+      "event_mode_distribution": {
+        "in_world": 18
+      },
+      "matched_ontology_ids": {},
+      "official_links": []
     },
     {
       "entity_id": "personally match 開催通知",
@@ -1400,49 +1490,51 @@
       "official_links": []
     },
     {
-      "entity_id": "vrcでボーっとする会",
-      "organizer": "VRCでボーっとする会",
+      "entity_id": "vrcごいた会",
+      "organizer": "VRCごいた会",
       "official_x_url": null,
       "official_website_url": null,
       "image_url": null,
       "image_kind": null,
       "observed_event_count": 17,
-      "latest_observed_start": "2027-04-14T13:30:00Z",
+      "latest_observed_start": "2027-04-19T12:00:00Z",
       "sample_event_ids": [
-        "46a56227eb8b7a9c8b9d",
-        "86c489e831fd1ed84b73",
-        "f39ff176351f152c8d0b",
-        "8337d04652d0c1c192dc",
-        "48d889fbcf742f0de5a0"
+        "c65fb8d4afe030067ab5",
+        "b143ba4293fe2163849b",
+        "6af5c3f0add682836f08",
+        "64b27406a48c92a8158b",
+        "e24b16e1e9c0b871c199"
       ],
       "sample_titles": [
-        "VRCでボーっとする会",
-        "VRCでボーっとする会",
-        "VRCでボーっとする会"
+        "VRCごいた会",
+        "VRCごいた会",
+        "VRCごいた会"
       ],
       "category_distribution": {
-        "wellness": 17
+        "game": 17
       },
       "dominant_category": {
-        "value": "wellness",
+        "value": "game",
         "count": 17,
         "share": 1.0
       },
-      "subcategory_distribution": {},
+      "subcategory_distribution": {
+        "tabletop": 17
+      },
       "event_mode_distribution": {
         "in_world": 17
       },
       "matched_ontology_ids": {
-        "vrc-idle-gathering": 17
+        "vrc-goita": 17
       },
       "official_links": [
         {
-          "url": "https://x.com/VRC_bskai",
-          "label": "イベント公式X",
-          "kind": "official_x"
+          "url": "https://tokyo.goita.jp/sns/vrchat/",
+          "label": "能登ごいた保存会東京支部の案内",
+          "kind": "official_website"
         },
         {
-          "url": "https://vrc.group/BSKAI.0397",
+          "url": "https://vrchat.com/home/group/grp_de0301b7-4742-4f77-a592-fc921ff1945c",
           "label": "VRChat Group",
           "kind": "vrchat_group"
         }
@@ -1500,6 +1592,55 @@
       ]
     },
     {
+      "entity_id": "vrcゲームワールド部",
+      "organizer": "VRCゲームワールド部",
+      "official_x_url": null,
+      "official_website_url": null,
+      "image_url": null,
+      "image_kind": null,
+      "observed_event_count": 17,
+      "latest_observed_start": "2027-04-19T12:00:00Z",
+      "sample_event_ids": [
+        "b54c7ed4d0662ab7a61b",
+        "77ad873b276bd455f79d",
+        "d17a3bce46a825dbdede",
+        "3ad55634f48084bc1ae4",
+        "31dcbb8dc468771b2f46"
+      ],
+      "sample_titles": [
+        "VRCゲームワールド部",
+        "VRCゲームワールド部",
+        "VRCゲームワールド部"
+      ],
+      "category_distribution": {
+        "game": 17
+      },
+      "dominant_category": {
+        "value": "game",
+        "count": 17,
+        "share": 1.0
+      },
+      "subcategory_distribution": {},
+      "event_mode_distribution": {
+        "in_world": 17
+      },
+      "matched_ontology_ids": {
+        "vrc-game-world-club": 17
+      },
+      "official_links": [
+        {
+          "url": "https://x.com/VRC_GWC",
+          "label": "イベント公式X",
+          "kind": "official_x"
+        },
+        {
+          "url": "https://vrc.group/0913.3316",
+          "label": "VRChat Group",
+          "kind": "vrchat_group"
+        }
+      ]
+    },
+    {
       "entity_id": "vrc初心者ワールドツアー",
       "organizer": "VRC初心者ワールドツアー",
       "official_x_url": null,
@@ -1551,55 +1692,6 @@
       ]
     },
     {
-      "entity_id": "ゆるゲmeet",
-      "organizer": "ゆるゲMEET",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 17,
-      "latest_observed_start": "2027-04-14T12:00:00Z",
-      "sample_event_ids": [
-        "ef8f7b4e95dc5a9a1d0b",
-        "72510225c9e0ca1dac52",
-        "db636efe1a393be6bf8f",
-        "9b9ca67a51072e9f6a43",
-        "03b7eed36cd8397fc241"
-      ],
-      "sample_titles": [
-        "ゆるゲMEET",
-        "ゆるゲMEET",
-        "ゆるゲMEET"
-      ],
-      "category_distribution": {
-        "game": 17
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 17,
-        "share": 1.0
-      },
-      "subcategory_distribution": {},
-      "event_mode_distribution": {
-        "in_world": 17
-      },
-      "matched_ontology_ids": {
-        "yuruge-meet": 17
-      },
-      "official_links": [
-        {
-          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5/calendar/cal_0cfc20f2-aba2-4c15-8628-59212d1dc53f",
-          "label": "公式カレンダー",
-          "kind": "participation_guide"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
       "entity_id": "居酒屋なぞとき",
       "organizer": "居酒屋なぞとき",
       "official_x_url": null,
@@ -1619,95 +1711,6 @@
         "居酒屋なぞとき",
         "居酒屋なぞとき",
         "居酒屋なぞとき"
-      ],
-      "category_distribution": {
-        "game": 17
-      },
-      "dominant_category": {
-        "value": "game",
-        "count": 17,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "mystery": 17
-      },
-      "event_mode_distribution": {
-        "in_world": 17
-      },
-      "matched_ontology_ids": {},
-      "official_links": []
-    },
-    {
-      "entity_id": "水曜quest初心者の集い",
-      "organizer": "水曜Quest初心者の集い",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 17,
-      "latest_observed_start": "2027-04-14T12:00:00Z",
-      "sample_event_ids": [
-        "80173d8f181edb7b423a",
-        "f5af77d1a960d20185c3",
-        "3404367832761c6fdbc4",
-        "0e89b4218dc43b883d0e",
-        "713d28f40a46916dfa6a"
-      ],
-      "sample_titles": [
-        "水曜Quest初心者の集い",
-        "水曜Quest初心者の集い",
-        "水曜Quest初心者の集い"
-      ],
-      "category_distribution": {
-        "community": 17
-      },
-      "dominant_category": {
-        "value": "community",
-        "count": 17,
-        "share": 1.0
-      },
-      "subcategory_distribution": {
-        "social": 17
-      },
-      "event_mode_distribution": {
-        "in_world": 17
-      },
-      "matched_ontology_ids": {
-        "wednesday-quest-beginners": 17
-      },
-      "official_links": [
-        {
-          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca/calendar/cal_ffabe2fa-029c-427e-a20e-ec19ebfacb5f",
-          "label": "公式カレンダー",
-          "kind": "participation_guide"
-        },
-        {
-          "url": "https://vrchat.com/home/group/grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca",
-          "label": "VRChat Group",
-          "kind": "vrchat_group"
-        }
-      ]
-    },
-    {
-      "entity_id": "謎めぐり",
-      "organizer": "謎めぐり",
-      "official_x_url": null,
-      "official_website_url": null,
-      "image_url": null,
-      "image_kind": null,
-      "observed_event_count": 17,
-      "latest_observed_start": "2027-04-14T12:00:00Z",
-      "sample_event_ids": [
-        "17b52f2b01167d07889b",
-        "da22400d85ec403bda83",
-        "7ccb8c948ac3bf85238b",
-        "15a45d18ff8a0465d25f",
-        "6673d2afc488e6cd5012"
-      ],
-      "sample_titles": [
-        "謎めぐり",
-        "謎めぐり",
-        "謎めぐり"
       ],
       "category_distribution": {
         "game": 17
@@ -1809,7 +1812,7 @@
       "official_website_url": null,
       "image_url": null,
       "image_kind": null,
-      "observed_event_count": 9,
+      "observed_event_count": 8,
       "latest_observed_start": "2027-04-19T13:00:00Z",
       "sample_event_ids": [
         "c4882afc86614a36a04b",
@@ -1824,18 +1827,18 @@
         "SW_Arch ソフトウェアアーキテクチャ集会（第3月曜）"
       ],
       "category_distribution": {
-        "technology": 9
+        "technology": 8
       },
       "dominant_category": {
         "value": "technology",
-        "count": 9,
+        "count": 8,
         "share": 1.0
       },
       "subcategory_distribution": {
-        "engineering": 9
+        "engineering": 8
       },
       "event_mode_distribution": {
-        "in_world": 9
+        "in_world": 8
       },
       "matched_ontology_ids": {},
       "official_links": [

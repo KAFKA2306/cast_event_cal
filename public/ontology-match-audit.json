@@ -2,50 +2,26 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 840,
-  "matched_events": 275,
+  "event_count": 852,
+  "matched_events": 277,
   "matched_series": {
-    "vrc-goita": 18,
-    "vrc-game-world-club": 18,
     "exploit-club": 18,
-    "yuruge-meet": 17,
-    "wednesday-quest-beginners": 17,
-    "ml-gathering": 17,
-    "vrc-idle-gathering": 17,
+    "yuruge-meet": 18,
+    "wednesday-quest-beginners": 18,
+    "ml-gathering": 18,
+    "vrc-idle-gathering": 18,
     "vrc-beginner-world-tour": 17,
     "asmr-gathering": 34,
     "vrc-petting-zoo": 17,
     "en-jp-language-exchange": 34,
     "vrc-fit-boxing": 34,
-    "personally-match": 17
+    "personally-match": 17,
+    "vrc-goita": 17,
+    "vrc-game-world-club": 17
   },
-  "unmatched_events": 565,
+  "unmatched_events": 575,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "858ccb1e2c96d2701454",
-      "title": "VRCごいた会",
-      "status": "matched",
-      "ontology_id": "vrc-goita",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "96b34097ef0b817c707d",
-      "title": "VRCゲームワールド部 月曜イベント",
-      "status": "matched",
-      "ontology_id": "vrc-game-world-club",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "1b14d3c09be1854168ab",
       "title": "EXPLOIT部 定期対戦会",
@@ -3304,68 +3280,114 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "e79f89ef80c4cbc5d2d1",
+      "title": "ゆるゲMEET定期開催日",
+      "status": "matched",
+      "ontology_id": "yuruge-meet",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "0ebc508169689edb8b0b",
+      "title": "水曜Quest初心者の集い",
+      "status": "matched",
+      "ontology_id": "wednesday-quest-beginners",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "881c97fb30b3b2f57fdf",
+      "title": "ML集会",
+      "status": "matched",
+      "ontology_id": "ml-gathering",
+      "evidence": [
+        "alias",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "51822510bd2f4027714d",
+      "title": "VRCでボーっとする会",
+      "status": "matched",
+      "ontology_id": "vrc-idle-gathering",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 840,
+    "event_count": 852,
     "category_breakdown": {
       "art": 121,
-      "community": 221,
+      "community": 224,
       "game": 105,
       "language_exchange": 34,
-      "learning": 15,
+      "learning": 16,
       "music": 4,
-      "technology": 254,
+      "other": 9,
+      "technology": 253,
       "wellness": 69,
       "world_tour": 17
     },
     "subcategory_breakdown": {
-      "ai": 17,
+      "ai": 18,
       "cafe": 16,
-      "engineering": 164,
+      "engineering": 163,
       "fitness": 34,
       "hangout": 58,
       "language_exchange": 34,
-      "mystery": 34,
+      "mystery": 35,
       "photography": 121,
-      "research": 64,
-      "social": 147,
-      "tabletop": 36,
+      "research": 63,
+      "social": 150,
+      "tabletop": 35,
       "workshop": 8,
       "world_tour": 17
     },
     "event_mode_breakdown": {
-      "in_world": 836,
+      "hybrid": 9,
+      "in_world": 839,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 258,
-      "keyword_rules": 366,
+      "curated_ontology": 260,
+      "fallback": 9,
+      "keyword_rules": 367,
       "legacy_and_keywords": 95,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 32,
-    "audit_event_count": 32
+    "low_confidence_event_count": 41,
+    "audit_event_count": 41
   },
   "category_review_queue": [
     {
-      "event_id": "8bc3c74b340581e3a9c2",
-      "title": "SW_Arch ソフトウェアアーキテクチャ集会",
-      "category": "technology",
-      "label": "技術・研究",
-      "subcategory": "engineering",
-      "score": 5,
-      "confidence": 0.58,
-      "source": "keyword_rules",
-      "evidence": [
-        "keyword:title:ソフトウェア"
-      ],
-      "event_mode": "in_world",
-      "ambiguous_with": [
-        "community"
-      ]
+      "event_id": "29f0fc29239e2402c75d",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
     },
     {
       "event_id": "f6b4fcf90dc5c57c3291",
@@ -3420,6 +3442,19 @@
       ]
     },
     {
+      "event_id": "7b8b3d8b3bc42b354983",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "e5dfcf70479b507c1bc9",
       "title": "分解技術集会",
       "category": "technology",
@@ -3470,6 +3505,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "71c3bafb9cd6dcff0d39",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
     },
     {
       "event_id": "5f7a2683e2e99f476711",
@@ -3540,6 +3588,19 @@
       ]
     },
     {
+      "event_id": "f3bfb0e55d5ab26141ac",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "b7d81aebb70df521bc82",
       "title": "分解技術集会",
       "category": "technology",
@@ -3590,6 +3651,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "545bdb7fc4eb962fede2",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
     },
     {
       "event_id": "5961be6f3da7b4ef6ff5",
@@ -3678,6 +3752,19 @@
       ]
     },
     {
+      "event_id": "42679231b1c34f2c6cd9",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "e330bfa8eb479345d820",
       "title": "分解技術集会",
       "category": "technology",
@@ -3730,6 +3817,19 @@
       ]
     },
     {
+      "event_id": "c896eb67e905b94cd91b",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "b04f5f8e8b55a1a5543d",
       "title": "VRC歴史集会",
       "category": "learning",
@@ -3780,6 +3880,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "abb8f025da8613b92a65",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
     },
     {
       "event_id": "9fb78825b18ae5f73930",
@@ -3851,6 +3964,19 @@
       ]
     },
     {
+      "event_id": "09aa433df5215e47b589",
+      "title": "C# Tokyo VRもくもく会",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "726f8403d1eda71607aa",
       "title": "分解技術集会",
       "category": "technology",
@@ -3896,6 +4022,23 @@
       "source": "keyword_rules",
       "evidence": [
         "keyword:title:ソフトウェア"
+      ],
+      "event_mode": "in_world",
+      "ambiguous_with": [
+        "community"
+      ]
+    },
+    {
+      "event_id": "f9f29b1695c99026a4af",
+      "title": "VRC歴史集会",
+      "category": "learning",
+      "label": "学習・講義",
+      "subcategory": null,
+      "score": 5,
+      "confidence": 0.58,
+      "source": "keyword_rules",
+      "evidence": [
+        "keyword:title:歴史"
       ],
       "event_mode": "in_world",
       "ambiguous_with": [
