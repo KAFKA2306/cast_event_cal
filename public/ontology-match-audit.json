@@ -2,38 +2,26 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 852,
+  "event_count": 886,
   "matched_events": 277,
   "matched_series": {
-    "exploit-club": 18,
     "yuruge-meet": 18,
     "wednesday-quest-beginners": 18,
     "ml-gathering": 18,
     "vrc-idle-gathering": 18,
-    "vrc-beginner-world-tour": 17,
+    "vrc-beginner-world-tour": 18,
     "asmr-gathering": 34,
     "vrc-petting-zoo": 17,
     "en-jp-language-exchange": 34,
     "vrc-fit-boxing": 34,
     "personally-match": 17,
     "vrc-goita": 17,
-    "vrc-game-world-club": 17
+    "vrc-game-world-club": 17,
+    "exploit-club": 17
   },
-  "unmatched_events": 575,
+  "unmatched_events": 609,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "1b14d3c09be1854168ab",
-      "title": "EXPLOIT部 定期対戦会",
-      "status": "matched",
-      "ontology_id": "exploit-club",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "b99e0ea6fc8966c2f7da",
       "title": "ゆるゲMEET定期開催日",
@@ -3327,58 +3315,70 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "49249b637b768b3032a7",
+      "title": "VRC初心者ワールドツアー",
+      "status": "matched",
+      "ontology_id": "vrc-beginner-world-tour",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 852,
+    "event_count": 886,
     "category_breakdown": {
       "art": 121,
-      "community": 224,
+      "community": 225,
       "game": 105,
       "language_exchange": 34,
       "learning": 16,
       "music": 4,
-      "other": 9,
+      "other": 41,
       "technology": 253,
       "wellness": 69,
-      "world_tour": 17
+      "world_tour": 18
     },
     "subcategory_breakdown": {
       "ai": 18,
       "cafe": 16,
       "engineering": 163,
       "fitness": 34,
-      "hangout": 58,
+      "hangout": 59,
       "language_exchange": 34,
-      "mystery": 35,
+      "mystery": 36,
       "photography": 121,
       "research": 63,
       "social": 150,
-      "tabletop": 35,
+      "tabletop": 34,
       "workshop": 8,
-      "world_tour": 17
+      "world_tour": 18
     },
     "event_mode_breakdown": {
-      "hybrid": 9,
-      "in_world": 839,
+      "hybrid": 8,
+      "in_world": 874,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 260,
-      "fallback": 9,
-      "keyword_rules": 367,
-      "legacy_and_keywords": 95,
+      "curated_ontology": 259,
+      "fallback": 41,
+      "keyword_rules": 368,
+      "legacy_and_keywords": 97,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 41,
-    "audit_event_count": 41
+    "low_confidence_event_count": 73,
+    "audit_event_count": 73
   },
   "category_review_queue": [
     {
-      "event_id": "29f0fc29239e2402c75d",
-      "title": "C# Tokyo VRもくもく会",
+      "event_id": "4bf3ed1908fe3aadf71f",
+      "title": "3DCG作業会ベリープア",
       "category": "other",
       "label": "その他",
       "subcategory": null,
@@ -3386,7 +3386,20 @@
       "confidence": 0.35,
       "source": "fallback",
       "evidence": [],
-      "event_mode": "hybrid",
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "2dc271f74b9f50676dd3",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
       "ambiguous_with": []
     },
     {
@@ -3455,6 +3468,19 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "56508d52f9cf3d235609",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "e5dfcf70479b507c1bc9",
       "title": "分解技術集会",
       "category": "technology",
@@ -3470,6 +3496,45 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "246f8882ae94ba6a2210",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "dd396829750ce7044e0e",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "ad6ce8fbe212d833988c",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "a92d7384884e11c40bbb",
@@ -3520,6 +3585,19 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "cdc3de695395ee57e8b2",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "5f7a2683e2e99f476711",
       "title": "VRC歴史集会",
       "category": "learning",
@@ -3552,6 +3630,45 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "182b00fd64924246d4b7",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "96cee47b6edcd7dad261",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "ff89c91a32ddd47363bd",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "d83177aeecad1cc4ca0b",
@@ -3601,6 +3718,19 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "938f80ea06684fa4554a",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "b7d81aebb70df521bc82",
       "title": "分解技術集会",
       "category": "technology",
@@ -3616,6 +3746,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "0e5421a99eccb16136e8",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "ac879a779717a26eaf43",
@@ -3634,6 +3777,32 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "0fd39f6f0dc2a2e64df0",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "feb81a716ab1f70f1eb4",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "f30c27ac646260f7193c",
@@ -3663,6 +3832,19 @@
       "source": "fallback",
       "evidence": [],
       "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "239342953b8622eccc6c",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
       "ambiguous_with": []
     },
     {
@@ -3700,6 +3882,19 @@
       ]
     },
     {
+      "event_id": "f58d2b2a54e3bca69417",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "4aa6b53ae50343e38250",
       "title": "「計算と自然」集会",
       "category": "technology",
@@ -3716,6 +3911,32 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "a064dfed414656896289",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "1542f90f636dad009adc",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "edb46e4a262e601397e5",
@@ -3765,6 +3986,19 @@
       "ambiguous_with": []
     },
     {
+      "event_id": "48370c5827bbbdece7b3",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "e330bfa8eb479345d820",
       "title": "分解技術集会",
       "category": "technology",
@@ -3780,6 +4014,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "48184ca673d512c39ebc",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "1293b77ec3f02d68fa3c",
@@ -3798,6 +4045,32 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "58ca9b053fee5c670256",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "69c6d8d3da20309c7a5b",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "81436cb2297551601e22",
@@ -3827,6 +4100,19 @@
       "source": "fallback",
       "evidence": [],
       "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "2ceb9823dd176789039c",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
       "ambiguous_with": []
     },
     {
@@ -3864,6 +4150,19 @@
       ]
     },
     {
+      "event_id": "8123c40e6ede6745b746",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "374282876a3b3986c56c",
       "title": "「計算と自然」集会",
       "category": "technology",
@@ -3882,6 +4181,32 @@
       ]
     },
     {
+      "event_id": "14e10d55946f797095aa",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "2e2da5ab165d08303a90",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "abb8f025da8613b92a65",
       "title": "C# Tokyo VRもくもく会",
       "category": "other",
@@ -3892,6 +4217,19 @@
       "source": "fallback",
       "evidence": [],
       "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "f87c3d3c12f59e5b2546",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
       "ambiguous_with": []
     },
     {
@@ -3910,6 +4248,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "5cee3e6299c447c64c9f",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "8ed0facd29dc3f98f23a",
@@ -3964,6 +4315,32 @@
       ]
     },
     {
+      "event_id": "e8ba216dc770d700e598",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "891f8102a2e2b58b124a",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
+    },
+    {
       "event_id": "09aa433df5215e47b589",
       "title": "C# Tokyo VRもくもく会",
       "category": "other",
@@ -3974,6 +4351,19 @@
       "source": "fallback",
       "evidence": [],
       "event_mode": "hybrid",
+      "ambiguous_with": []
+    },
+    {
+      "event_id": "66c374dbd067f4b8d098",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
       "ambiguous_with": []
     },
     {
@@ -3992,6 +4382,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "d717424043dbb52c5f21",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "eeb4edd1634e2c341d98",
@@ -4027,6 +4430,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "709b91052f121d20911f",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     },
     {
       "event_id": "f9f29b1695c99026a4af",
