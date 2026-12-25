@@ -2,38 +2,26 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 898,
-  "matched_events": 277,
+  "event_count": 906,
+  "matched_events": 278,
   "matched_series": {
-    "vrc-beginner-world-tour": 18,
     "asmr-gathering": 36,
     "vrc-petting-zoo": 18,
     "en-jp-language-exchange": 35,
-    "vrc-fit-boxing": 34,
-    "personally-match": 17,
+    "vrc-fit-boxing": 35,
+    "personally-match": 18,
     "vrc-goita": 17,
     "vrc-game-world-club": 17,
     "exploit-club": 17,
     "yuruge-meet": 17,
     "wednesday-quest-beginners": 17,
     "ml-gathering": 17,
-    "vrc-idle-gathering": 17
+    "vrc-idle-gathering": 17,
+    "vrc-beginner-world-tour": 17
   },
-  "unmatched_events": 621,
+  "unmatched_events": 628,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "1041c5208f49956458d3",
-      "title": "VRC初心者ワールドツアー",
-      "status": "matched",
-      "ontology_id": "vrc-beginner-world-tour",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "557c5046ccfce6539ff6",
       "title": "ASMR集会 初心者説明会",
@@ -3328,53 +3316,77 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "8eb6ad48767fa8a2eef4",
+      "title": "VRCフィットボクシング集会（土曜）",
+      "status": "matched",
+      "ontology_id": "vrc-fit-boxing",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "2d602e9ca0d47f722517",
+      "title": "Personally match",
+      "status": "matched",
+      "ontology_id": "personally-match",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 898,
+    "event_count": 906,
     "category_breakdown": {
       "art": 121,
-      "community": 233,
-      "game": 103,
+      "community": 237,
+      "game": 102,
       "language_exchange": 35,
       "learning": 16,
       "music": 4,
-      "other": 41,
-      "technology": 259,
-      "wellness": 68,
-      "world_tour": 18
+      "other": 42,
+      "technology": 263,
+      "wellness": 69,
+      "world_tour": 17
     },
     "subcategory_breakdown": {
       "ai": 17,
-      "cafe": 16,
-      "engineering": 165,
-      "fitness": 34,
+      "cafe": 18,
+      "engineering": 167,
+      "fitness": 35,
       "hangout": 64,
       "language_exchange": 35,
-      "mystery": 35,
+      "mystery": 34,
       "photography": 121,
-      "research": 68,
-      "social": 153,
+      "research": 70,
+      "social": 155,
       "tabletop": 34,
       "workshop": 8,
-      "world_tour": 18
+      "world_tour": 17
     },
     "event_mode_breakdown": {
       "hybrid": 8,
-      "in_world": 886,
+      "in_world": 894,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 259,
-      "fallback": 41,
-      "keyword_rules": 381,
+      "curated_ontology": 261,
+      "fallback": 42,
+      "keyword_rules": 386,
       "legacy_and_keywords": 96,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 73,
-    "audit_event_count": 73
+    "low_confidence_event_count": 74,
+    "audit_event_count": 74
   },
   "category_review_queue": [
     {
@@ -4461,6 +4473,19 @@
       "ambiguous_with": [
         "community"
       ]
+    },
+    {
+      "event_id": "531fe1ffed0a52e8c4a8",
+      "title": "3DCG作業会ベリープア",
+      "category": "other",
+      "label": "その他",
+      "subcategory": null,
+      "score": 2,
+      "confidence": 0.35,
+      "source": "fallback",
+      "evidence": [],
+      "event_mode": "in_world",
+      "ambiguous_with": []
     }
   ]
 }
