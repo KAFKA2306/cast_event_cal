@@ -1,16 +1,16 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-27T14:29:47Z",
+  "generated_at": "2026-12-27T19:41:59Z",
   "status": "degraded",
   "enabled_sources": 4,
   "successful_sources": 2,
   "failed_sources": 0,
-  "event_count": 898,
+  "event_count": 902,
   "sources": [
     {
       "name": "repository_manual_events",
       "status": "ok",
-      "count": 480,
+      "count": 476,
       "duration_ms": 0
     },
     {
@@ -18,7 +18,7 @@
       "status": "skipped",
       "count": 0,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-27T14:29:22Z",
+      "collection_generated_at": "2026-12-27T19:41:38Z",
       "reason": "VRCHAT_AUTH_COOKIE is not configured",
       "collection_event_count": 0
     },
@@ -27,17 +27,17 @@
       "status": "skipped",
       "count": 2,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-27T14:29:22Z",
+      "collection_generated_at": "2026-12-27T19:41:38Z",
       "reason": "X_BEARER_TOKEN is not configured; retained existing cache",
       "collection_event_count": 2
     },
     {
       "name": "external_calendar_events",
       "status": "ok",
-      "count": 424,
+      "count": 428,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-27T14:29:22Z",
-      "collection_event_count": 424
+      "collection_generated_at": "2026-12-27T19:41:39Z",
+      "collection_event_count": 428
     }
   ],
   "ontology": {
@@ -46,16 +46,16 @@
     "entries": 15,
     "matched_events": 276,
     "matched_series": 13,
-    "unmatched_events": 622,
+    "unmatched_events": 626,
     "ambiguous_events": 0,
     "status": "ok"
   },
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 898,
+    "event_count": 902,
     "category_breakdown": {
       "art": 121,
-      "community": 230,
+      "community": 234,
       "game": 104,
       "language_exchange": 35,
       "learning": 17,
@@ -70,7 +70,7 @@
       "cafe": 16,
       "engineering": 164,
       "fitness": 35,
-      "hangout": 65,
+      "hangout": 69,
       "language_exchange": 35,
       "mystery": 34,
       "photography": 121,
@@ -82,13 +82,13 @@
     },
     "event_mode_breakdown": {
       "hybrid": 8,
-      "in_world": 886,
+      "in_world": 890,
       "unknown": 4
     },
     "classification_source_breakdown": {
       "curated_ontology": 259,
       "fallback": 41,
-      "keyword_rules": 383,
+      "keyword_rules": 387,
       "legacy_and_keywords": 94,
       "legacy_category": 121
     },
@@ -96,7 +96,7 @@
     "low_confidence_event_count": 73,
     "audit_event_count": 73
   },
-  "normalized_event_count": 898,
+  "normalized_event_count": 902,
   "occurrence_dedup_policy": "canonical-occurrence.v1",
   "skipped_sources": 2,
   "degraded_sources": 0
