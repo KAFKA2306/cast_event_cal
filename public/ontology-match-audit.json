@@ -2,14 +2,13 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 904,
+  "event_count": 898,
   "matched_events": 276,
   "matched_series": {
-    "vrc-fit-boxing": 36,
-    "personally-match": 18,
     "en-jp-language-exchange": 35,
-    "vrc-goita": 17,
-    "vrc-game-world-club": 17,
+    "vrc-fit-boxing": 35,
+    "vrc-goita": 18,
+    "vrc-game-world-club": 18,
     "exploit-club": 17,
     "yuruge-meet": 17,
     "wednesday-quest-beginners": 17,
@@ -17,35 +16,12 @@
     "vrc-idle-gathering": 17,
     "vrc-beginner-world-tour": 17,
     "asmr-gathering": 34,
-    "vrc-petting-zoo": 17
+    "vrc-petting-zoo": 17,
+    "personally-match": 17
   },
-  "unmatched_events": 628,
+  "unmatched_events": 622,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "d442ff4b75ebb09df9b5",
-      "title": "VRCフィットボクシング集会（土曜）",
-      "status": "matched",
-      "ontology_id": "vrc-fit-boxing",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "3e5fb98d8cd2529a2d5c",
-      "title": "Personally match",
-      "status": "matched",
-      "ontology_id": "personally-match",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "1364510e6e9b70feb04f",
       "title": "EN-JP Language Exchange（日曜）",
@@ -3316,68 +3292,79 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "93e651564b39a3000c06",
+      "title": "VRCごいた会",
+      "status": "matched",
+      "ontology_id": "vrc-goita",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "ead80320becede9b33b8",
+      "title": "VRCゲームワールド部 月曜イベント",
+      "status": "matched",
+      "ontology_id": "vrc-game-world-club",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 904,
+    "event_count": 898,
     "category_breakdown": {
       "art": 121,
-      "community": 235,
-      "game": 102,
+      "community": 230,
+      "game": 104,
       "language_exchange": 35,
       "learning": 17,
       "music": 4,
-      "other": 42,
-      "technology": 261,
+      "other": 41,
+      "technology": 259,
       "wellness": 70,
       "world_tour": 17
     },
     "subcategory_breakdown": {
       "ai": 17,
-      "cafe": 18,
-      "engineering": 165,
-      "fitness": 36,
-      "hangout": 66,
+      "cafe": 16,
+      "engineering": 164,
+      "fitness": 35,
+      "hangout": 65,
       "language_exchange": 35,
       "mystery": 34,
       "photography": 121,
-      "research": 70,
-      "social": 151,
-      "tabletop": 34,
+      "research": 69,
+      "social": 149,
+      "tabletop": 35,
       "workshop": 9,
       "world_tour": 17
     },
     "event_mode_breakdown": {
       "hybrid": 8,
-      "in_world": 892,
+      "in_world": 886,
       "unknown": 4
     },
     "classification_source_breakdown": {
       "curated_ontology": 259,
-      "fallback": 42,
-      "keyword_rules": 386,
-      "legacy_and_keywords": 96,
+      "fallback": 41,
+      "keyword_rules": 383,
+      "legacy_and_keywords": 94,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 74,
-    "audit_event_count": 74
+    "low_confidence_event_count": 73,
+    "audit_event_count": 73
   },
   "category_review_queue": [
-    {
-      "event_id": "4bf3ed1908fe3aadf71f",
-      "title": "3DCG作業会ベリープア",
-      "category": "other",
-      "label": "その他",
-      "subcategory": null,
-      "score": 2,
-      "confidence": 0.35,
-      "source": "fallback",
-      "evidence": [],
-      "event_mode": "in_world",
-      "ambiguous_with": []
-    },
     {
       "event_id": "2dc271f74b9f50676dd3",
       "title": "3DCG作業会ベリープア",
