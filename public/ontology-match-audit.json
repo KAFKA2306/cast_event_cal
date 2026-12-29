@@ -2,50 +2,26 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 903,
-  "matched_events": 275,
+  "event_count": 909,
+  "matched_events": 277,
   "matched_series": {
-    "vrc-goita": 18,
-    "vrc-game-world-club": 18,
     "exploit-club": 18,
-    "yuruge-meet": 17,
-    "wednesday-quest-beginners": 17,
-    "ml-gathering": 17,
-    "vrc-idle-gathering": 17,
+    "yuruge-meet": 18,
+    "wednesday-quest-beginners": 18,
+    "ml-gathering": 18,
+    "vrc-idle-gathering": 18,
     "vrc-beginner-world-tour": 17,
     "asmr-gathering": 34,
     "vrc-petting-zoo": 17,
     "en-jp-language-exchange": 34,
     "vrc-fit-boxing": 34,
-    "personally-match": 17
+    "personally-match": 17,
+    "vrc-goita": 17,
+    "vrc-game-world-club": 17
   },
-  "unmatched_events": 628,
+  "unmatched_events": 632,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "18ae5e2081d45ded8483",
-      "title": "VRCごいた会",
-      "status": "matched",
-      "ontology_id": "vrc-goita",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "129d45c29377000b5069",
-      "title": "VRCゲームワールド部 月曜イベント",
-      "status": "matched",
-      "ontology_id": "vrc-game-world-club",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "bf40a3b8b942e01d6d13",
       "title": "EXPLOIT部 定期対戦会",
@@ -3304,48 +3280,95 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "6efde32521272fb126fc",
+      "title": "ゆるゲMEET定期開催日",
+      "status": "matched",
+      "ontology_id": "yuruge-meet",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "fe39beac0e0068b84119",
+      "title": "水曜Quest初心者の集い",
+      "status": "matched",
+      "ontology_id": "wednesday-quest-beginners",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "cf3f51ea7a4523c6d661",
+      "title": "ML集会",
+      "status": "matched",
+      "ontology_id": "ml-gathering",
+      "evidence": [
+        "alias",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "9605072a975aaf43ca50",
+      "title": "VRCでボーっとする会",
+      "status": "matched",
+      "ontology_id": "vrc-idle-gathering",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 903,
+    "event_count": 909,
     "category_breakdown": {
       "art": 121,
-      "community": 233,
+      "community": 236,
       "game": 105,
       "language_exchange": 34,
       "learning": 17,
       "music": 4,
       "other": 43,
-      "technology": 260,
+      "technology": 263,
       "wellness": 69,
       "world_tour": 17
     },
     "subcategory_breakdown": {
-      "ai": 17,
+      "ai": 18,
       "cafe": 16,
-      "engineering": 165,
+      "engineering": 166,
       "fitness": 34,
-      "hangout": 68,
+      "hangout": 69,
       "language_exchange": 34,
-      "mystery": 34,
+      "mystery": 35,
       "photography": 121,
-      "research": 69,
-      "social": 149,
-      "tabletop": 36,
+      "research": 70,
+      "social": 151,
+      "tabletop": 35,
       "workshop": 9,
       "world_tour": 17
     },
     "event_mode_breakdown": {
       "hybrid": 9,
-      "in_world": 890,
+      "in_world": 896,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 258,
+      "curated_ontology": 260,
       "fallback": 43,
-      "keyword_rules": 387,
-      "legacy_and_keywords": 94,
+      "keyword_rules": 390,
+      "legacy_and_keywords": 95,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
