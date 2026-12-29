@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-29T14:00:20Z",
+  "generated_at": "2026-12-29T16:34:02Z",
   "status": "degraded",
   "enabled_sources": 4,
   "successful_sources": 2,
   "failed_sources": 0,
-  "event_count": 909,
+  "event_count": 910,
   "sources": [
     {
       "name": "repository_manual_events",
@@ -18,7 +18,7 @@
       "status": "skipped",
       "count": 0,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-29T13:59:57Z",
+      "collection_generated_at": "2026-12-29T16:33:39Z",
       "reason": "VRCHAT_AUTH_COOKIE is not configured",
       "collection_event_count": 0
     },
@@ -27,17 +27,17 @@
       "status": "skipped",
       "count": 2,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-29T13:59:57Z",
+      "collection_generated_at": "2026-12-29T16:33:39Z",
       "reason": "X_BEARER_TOKEN is not configured; retained existing cache",
       "collection_event_count": 2
     },
     {
       "name": "external_calendar_events",
       "status": "ok",
-      "count": 434,
+      "count": 435,
       "duration_ms": 0,
-      "collection_generated_at": "2026-12-29T13:59:57Z",
-      "collection_event_count": 434
+      "collection_generated_at": "2026-12-29T16:33:39Z",
+      "collection_event_count": 435
     }
   ],
   "ontology": {
@@ -46,13 +46,13 @@
     "entries": 15,
     "matched_events": 277,
     "matched_series": 13,
-    "unmatched_events": 632,
+    "unmatched_events": 633,
     "ambiguous_events": 0,
     "status": "ok"
   },
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 909,
+    "event_count": 910,
     "category_breakdown": {
       "art": 121,
       "community": 236,
@@ -60,7 +60,7 @@
       "language_exchange": 34,
       "learning": 17,
       "music": 4,
-      "other": 43,
+      "other": 44,
       "technology": 263,
       "wellness": 69,
       "world_tour": 17
@@ -82,21 +82,21 @@
     },
     "event_mode_breakdown": {
       "hybrid": 9,
-      "in_world": 896,
+      "in_world": 897,
       "unknown": 4
     },
     "classification_source_breakdown": {
       "curated_ontology": 260,
-      "fallback": 43,
+      "fallback": 44,
       "keyword_rules": 390,
       "legacy_and_keywords": 95,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
-    "low_confidence_event_count": 75,
-    "audit_event_count": 75
+    "low_confidence_event_count": 76,
+    "audit_event_count": 76
   },
-  "normalized_event_count": 909,
+  "normalized_event_count": 910,
   "occurrence_dedup_policy": "canonical-occurrence.v1",
   "skipped_sources": 2,
   "degraded_sources": 0
