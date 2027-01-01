@@ -2,14 +2,13 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 909,
-  "matched_events": 276,
+  "event_count": 913,
+  "matched_events": 277,
   "matched_series": {
-    "vrc-beginner-world-tour": 18,
     "asmr-gathering": 36,
     "vrc-petting-zoo": 18,
-    "en-jp-language-exchange": 34,
-    "vrc-fit-boxing": 34,
+    "en-jp-language-exchange": 35,
+    "vrc-fit-boxing": 35,
     "personally-match": 17,
     "vrc-goita": 17,
     "vrc-game-world-club": 17,
@@ -17,23 +16,12 @@
     "yuruge-meet": 17,
     "wednesday-quest-beginners": 17,
     "ml-gathering": 17,
-    "vrc-idle-gathering": 17
+    "vrc-idle-gathering": 17,
+    "vrc-beginner-world-tour": 17
   },
-  "unmatched_events": 633,
+  "unmatched_events": 636,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "c7555593a483e2efc0c0",
-      "title": "VRC初心者ワールドツアー",
-      "status": "matched",
-      "ontology_id": "vrc-beginner-world-tour",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "20e4f844e4a5aca5cea1",
       "title": "ASMR集会 初心者説明会",
@@ -3316,48 +3304,72 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "c89eeacbf6fa93c1b851",
+      "title": "EN-JP Language Exchange（土曜）",
+      "status": "matched",
+      "ontology_id": "en-jp-language-exchange",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "4a46d7b207d9c025c327",
+      "title": "VRCフィットボクシング集会（土曜）",
+      "status": "matched",
+      "ontology_id": "vrc-fit-boxing",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 909,
+    "event_count": 913,
     "category_breakdown": {
       "art": 121,
-      "community": 237,
+      "community": 240,
       "game": 103,
-      "language_exchange": 34,
+      "language_exchange": 35,
       "learning": 17,
       "music": 4,
       "other": 43,
       "technology": 264,
-      "wellness": 68,
-      "world_tour": 18
+      "wellness": 69,
+      "world_tour": 17
     },
     "subcategory_breakdown": {
       "ai": 17,
       "cafe": 16,
       "engineering": 169,
-      "fitness": 34,
-      "hangout": 69,
-      "language_exchange": 34,
+      "fitness": 35,
+      "hangout": 71,
+      "language_exchange": 35,
       "mystery": 35,
       "photography": 121,
       "research": 70,
-      "social": 152,
+      "social": 153,
       "tabletop": 34,
       "workshop": 9,
-      "world_tour": 18
+      "world_tour": 17
     },
     "event_mode_breakdown": {
       "hybrid": 9,
-      "in_world": 896,
+      "in_world": 900,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 258,
+      "curated_ontology": 260,
       "fallback": 43,
-      "keyword_rules": 391,
-      "legacy_and_keywords": 96,
+      "keyword_rules": 394,
+      "legacy_and_keywords": 95,
       "legacy_category": 121
     },
     "organizer_profile_count": 19,
