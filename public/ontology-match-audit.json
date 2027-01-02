@@ -2,13 +2,11 @@
   "schema_version": "2.0",
   "ontology_entries": 15,
   "curation_mode": "human_only",
-  "event_count": 915,
-  "matched_events": 278,
+  "event_count": 910,
+  "matched_events": 277,
   "matched_series": {
-    "asmr-gathering": 36,
-    "vrc-petting-zoo": 18,
-    "en-jp-language-exchange": 35,
-    "vrc-fit-boxing": 35,
+    "en-jp-language-exchange": 36,
+    "vrc-fit-boxing": 36,
     "personally-match": 18,
     "vrc-goita": 17,
     "vrc-game-world-club": 17,
@@ -17,47 +15,13 @@
     "wednesday-quest-beginners": 17,
     "ml-gathering": 17,
     "vrc-idle-gathering": 17,
-    "vrc-beginner-world-tour": 17
+    "vrc-beginner-world-tour": 17,
+    "asmr-gathering": 34,
+    "vrc-petting-zoo": 17
   },
-  "unmatched_events": 637,
+  "unmatched_events": 633,
   "ambiguous_events": 0,
   "matches": [
-    {
-      "event_id": "20e4f844e4a5aca5cea1",
-      "title": "ASMR集会 初心者説明会",
-      "status": "matched",
-      "ontology_id": "asmr-gathering",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "26f0802a2254cd048392",
-      "title": "ASMR集会 本営業",
-      "status": "matched",
-      "ontology_id": "asmr-gathering",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
-    {
-      "event_id": "f80ca07457de77ff2260",
-      "title": "VRCふれあい動物園",
-      "status": "matched",
-      "ontology_id": "vrc-petting-zoo",
-      "evidence": [
-        "alias",
-        "organizer",
-        "required_patterns"
-      ],
-      "profile_attached": true
-    },
     {
       "event_id": "21527d15ecabf6b47a0c",
       "title": "EN-JP Language Exchange（土曜）",
@@ -3340,47 +3304,71 @@
         "required_patterns"
       ],
       "profile_attached": true
+    },
+    {
+      "event_id": "b67d440f5e408b0e994c",
+      "title": "EN-JP Language Exchange（日曜）",
+      "status": "matched",
+      "ontology_id": "en-jp-language-exchange",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
+    },
+    {
+      "event_id": "9cf69156df1fab0d0ebe",
+      "title": "VRCフィットボクシング集会（日曜）",
+      "status": "matched",
+      "ontology_id": "vrc-fit-boxing",
+      "evidence": [
+        "alias",
+        "organizer",
+        "required_patterns"
+      ],
+      "profile_attached": true
     }
   ],
   "category_classification": {
     "schema_version": "2.0",
-    "event_count": 915,
+    "event_count": 910,
     "category_breakdown": {
       "art": 121,
-      "community": 241,
+      "community": 238,
       "game": 102,
-      "language_exchange": 35,
+      "language_exchange": 36,
       "learning": 17,
-      "music": 4,
+      "music": 3,
       "other": 44,
-      "technology": 265,
-      "wellness": 69,
+      "technology": 262,
+      "wellness": 70,
       "world_tour": 17
     },
     "subcategory_breakdown": {
       "ai": 17,
       "cafe": 16,
-      "engineering": 168,
-      "fitness": 35,
-      "hangout": 71,
-      "language_exchange": 35,
+      "engineering": 165,
+      "fitness": 36,
+      "hangout": 72,
+      "language_exchange": 36,
       "mystery": 34,
       "photography": 121,
       "research": 72,
-      "social": 154,
+      "social": 150,
       "tabletop": 34,
       "workshop": 9,
       "world_tour": 17
     },
     "event_mode_breakdown": {
       "hybrid": 9,
-      "in_world": 902,
+      "in_world": 897,
       "unknown": 4
     },
     "classification_source_breakdown": {
-      "curated_ontology": 261,
+      "curated_ontology": 260,
       "fallback": 44,
-      "keyword_rules": 395,
+      "keyword_rules": 391,
       "legacy_and_keywords": 94,
       "legacy_category": 121
     },
